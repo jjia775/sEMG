@@ -121,3 +121,14 @@
 - 文件级参与者平均Balanced Accuracy：多数类0.500、LDA 0.656、Logistic Regression 0.663、Linear SVM 0.660。
 - Logistic Regression文件级Balanced Accuracy的参与者Bootstrap 95%区间为0.612–0.719；P09最高0.917，P14为0.500，显示明显个体差异。
 - 新增第四阶段报告、参与者结果图、汇总层级图、文件级混淆矩阵和验证JSON。
+
+## 2026-08-27：第五阶段抓握高级模型
+
+- 在与第四阶段相同的47,485个窗口、3,570个周期、714份文件和15名参与者上训练RBF-SVM、Extra Trees和Hist Gradient Boosting。
+- 继续使用15折外层LOSO、训练参与者内部5折GroupKFold和文件级Balanced Accuracy选参。
+- RBF-SVM每个训练参与者、每个类别最多确定性均匀抽取250个窗口；内部验证和外层测试使用全部样本。两个树模型使用全部训练窗口。
+- 完整性校验通过：15个唯一测试参与者，内外层参与者泄漏为0；142,455条窗口预测、10,710条周期预测和2,142条文件预测覆盖完整且ID无重复。
+- 文件级参与者平均Balanced Accuracy：RBF-SVM 0.668、Extra Trees 0.679、Hist Gradient Boosting 0.675。
+- Extra Trees相对最佳线性基线Logistic Regression提高0.016，但参与者Bootstrap 95%区间大幅重叠，暂不作确定性优胜结论。
+- P03、P11和P14仍接近机会水平，提示后续应优先分析参与者差异和稳健性，而不是继续无约束增加模型复杂度。
+- 新增第五阶段报告、高级模型参与者曲线、聚合层级图、文件级混淆矩阵和验证JSON。

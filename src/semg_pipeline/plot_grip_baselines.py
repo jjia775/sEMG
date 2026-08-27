@@ -14,12 +14,18 @@ MODEL_LABELS = {
     "lda": "LDA",
     "logistic_regression": "Logistic Regression",
     "linear_svm": "Linear SVM",
+    "rbf_svm": "RBF-SVM",
+    "extra_trees": "Extra Trees",
+    "hist_gradient_boosting": "Hist Gradient Boosting",
 }
 COLORS = {
     "majority": "#777777",
     "lda": "#2b6cb0",
     "logistic_regression": "#2f855a",
     "linear_svm": "#c05621",
+    "rbf_svm": "#805ad5",
+    "extra_trees": "#319795",
+    "hist_gradient_boosting": "#d53f8c",
 }
 
 
@@ -33,7 +39,8 @@ def plot_participant_metrics(rows: list[dict[str, str]], output: Path) -> None:
     participants = sorted({row["participant_id"] for row in rows})
     figure, axis = plt.subplots(figsize=(13, 5), constrained_layout=True)
     axis.axhline(0.5, color="#777777", linestyle="--", linewidth=1.2, label="Chance / majority")
-    for model in ("lda", "logistic_regression", "linear_svm"):
+    models = list(dict.fromkeys(row["model"] for row in rows if row["model"] != "majority"))
+    for model in models:
         lookup = {row["participant_id"]: float(row["balanced_accuracy"]) for row in rows if row["model"] == model}
         axis.plot(
             participants,
@@ -48,7 +55,7 @@ def plot_participant_metrics(rows: list[dict[str, str]], output: Path) -> None:
     axis.set_xlabel("Held-out participant")
     axis.set_title("Participant-independent grip classification")
     axis.grid(axis="y", alpha=0.25)
-    axis.legend(frameon=False, ncol=4)
+    axis.legend(frameon=False, ncol=min(4, len(models) + 1))
     figure.savefig(output, dpi=180)
     plt.close(figure)
 

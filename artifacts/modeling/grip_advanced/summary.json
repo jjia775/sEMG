@@ -1,0 +1,240 @@
+{
+  "generated_at_utc": "2026-08-27T04:31:17.833869+00:00",
+  "feature_file": "artifacts\\features\\features_500ms_50pct_overlap.csv",
+  "feature_file_sha256": "1de1f62a3dc74074b7172e43903dd0e1e30c7923a5c3c3fdd761f6a6654718f8",
+  "config": "configs\\modeling_grip_advanced.json",
+  "config_sha256": "ca80f4d6e950793ce0a266820841e6dd5759e1ccdea48a21495a8e0ca99d03d8",
+  "task": {
+    "name": "grip_binary_cuboid_cylinder_advanced",
+    "include_shapes": [
+      "cuboid",
+      "cylinder"
+    ],
+    "target_field": "grip",
+    "negative_label": "CYL",
+    "positive_label": "SPH",
+    "include_segmentation_status": [
+      "pass",
+      "warning"
+    ]
+  },
+  "random_seed": 20260827,
+  "outer_fold_count": 15,
+  "models": [
+    "rbf_svm",
+    "extra_trees",
+    "hist_gradient_boosting"
+  ],
+  "training_subsample": {
+    "rbf_svm": {
+      "max_windows_per_participant_class": 250,
+      "strategy": "deterministic_even_spacing"
+    }
+  },
+  "window_count": 47485,
+  "file_count": 714,
+  "participant_count": 15,
+  "window_class_counts": {
+    "CYL": 23923,
+    "SPH": 23562
+  },
+  "overall_participant_mean_metrics": {
+    "rbf_svm": {
+      "window": {
+        "accuracy": {
+          "mean": 0.637573468427319,
+          "ci_low": 0.5984675481971868,
+          "ci_high": 0.6739706774257919
+        },
+        "balanced_accuracy": {
+          "mean": 0.6368040450595378,
+          "ci_low": 0.5966288622129009,
+          "ci_high": 0.6738866032855051
+        },
+        "macro_f1": {
+          "mean": 0.6244218661672749,
+          "ci_low": 0.5746321286257655,
+          "ci_high": 0.6682874531298325
+        }
+      },
+      "cycle": {
+        "accuracy": {
+          "mean": 0.6603768761339271,
+          "ci_low": 0.6116337759085161,
+          "ci_high": 0.7078301858265985
+        },
+        "balanced_accuracy": {
+          "mean": 0.6591272565471651,
+          "ci_low": 0.6095073735062294,
+          "ci_high": 0.707042270531401
+        },
+        "macro_f1": {
+          "mean": 0.6428608841809001,
+          "ci_low": 0.5814273551783099,
+          "ci_high": 0.6994015978020479
+        }
+      },
+      "file": {
+        "accuracy": {
+          "mean": 0.6700560778492496,
+          "ci_low": 0.6222222222222222,
+          "ci_high": 0.7174054373522458
+        },
+        "balanced_accuracy": {
+          "mean": 0.6683161708619375,
+          "ci_low": 0.6191192315026696,
+          "ci_high": 0.7166666666666667
+        },
+        "macro_f1": {
+          "mean": 0.6503886620233883,
+          "ci_low": 0.5876318373796582,
+          "ci_high": 0.7077972064198877
+        },
+        "pooled_confusion_matrix": [
+          [
+            257,
+            102
+          ],
+          [
+            133,
+            222
+          ]
+        ]
+      }
+    },
+    "extra_trees": {
+      "window": {
+        "accuracy": {
+          "mean": 0.6563466259868574,
+          "ci_low": 0.6071933755604647,
+          "ci_high": 0.7050657102122477
+        },
+        "balanced_accuracy": {
+          "mean": 0.6566326730817047,
+          "ci_low": 0.6079132501540485,
+          "ci_high": 0.7049347119360931
+        },
+        "macro_f1": {
+          "mean": 0.6436480458166108,
+          "ci_low": 0.5878171976485502,
+          "ci_high": 0.6973472058162365
+        }
+      },
+      "cycle": {
+        "accuracy": {
+          "mean": 0.6737475947000936,
+          "ci_low": 0.6185969129693769,
+          "ci_high": 0.7277810283687942
+        },
+        "balanced_accuracy": {
+          "mean": 0.6741882786676838,
+          "ci_low": 0.6191731184846174,
+          "ci_high": 0.7281280193236714
+        },
+        "macro_f1": {
+          "mean": 0.6584116177310378,
+          "ci_low": 0.5920323660962815,
+          "ci_high": 0.7203873161924083
+        }
+      },
+      "file": {
+        "accuracy": {
+          "mean": 0.6783894111825829,
+          "ci_low": 0.6173097923195339,
+          "ci_high": 0.7402817637033372
+        },
+        "balanced_accuracy": {
+          "mean": 0.6793255784388508,
+          "ci_low": 0.6182748538011696,
+          "ci_high": 0.7415458937198067
+        },
+        "macro_f1": {
+          "mean": 0.660693451304129,
+          "ci_low": 0.587457305342196,
+          "ci_high": 0.731147901498852
+        },
+        "pooled_confusion_matrix": [
+          [
+            253,
+            106
+          ],
+          [
+            123,
+            232
+          ]
+        ]
+      }
+    },
+    "hist_gradient_boosting": {
+      "window": {
+        "accuracy": {
+          "mean": 0.6579525635174974,
+          "ci_low": 0.6122537607654656,
+          "ci_high": 0.7002332858464382
+        },
+        "balanced_accuracy": {
+          "mean": 0.6581524617051897,
+          "ci_low": 0.612679717885312,
+          "ci_high": 0.7004108491498633
+        },
+        "macro_f1": {
+          "mean": 0.6440410657736707,
+          "ci_low": 0.5899004893366531,
+          "ci_high": 0.6925668126632959
+        }
+      },
+      "cycle": {
+        "accuracy": {
+          "mean": 0.6741329924679751,
+          "ci_low": 0.621935723514212,
+          "ci_high": 0.7209253532354718
+        },
+        "balanced_accuracy": {
+          "mean": 0.6746942537503178,
+          "ci_low": 0.6228667683702009,
+          "ci_high": 0.7213613176964149
+        },
+        "macro_f1": {
+          "mean": 0.6598560349693051,
+          "ci_low": 0.5980818961459997,
+          "ci_high": 0.7134312556626659
+        }
+      },
+      "file": {
+        "accuracy": {
+          "mean": 0.675097586453351,
+          "ci_low": 0.6171099978008686,
+          "ci_high": 0.7291666666666666
+        },
+        "balanced_accuracy": {
+          "mean": 0.6750858123569795,
+          "ci_low": 0.616752479023646,
+          "ci_high": 0.7291688119755911
+        },
+        "macro_f1": {
+          "mean": 0.6589323072151312,
+          "ci_low": 0.5915318520233176,
+          "ci_high": 0.7191719861023078
+        },
+        "pooled_confusion_matrix": [
+          [
+            254,
+            105
+          ],
+          [
+            126,
+            229
+          ]
+        ]
+      }
+    }
+  },
+  "output_hashes": {
+    "window_predictions.csv.gz": "fc36f7d626fef18a3170b958a9cc732b829e7cc3275b5986be833172e55b9b70",
+    "outer_folds.csv": "3c72d6555eb6b43548fa9399f6f1e5f6d852f409424b18a2a2c22a7b3cb81696",
+    "inner_cv_results.csv": "2c4846aced51adeb85d779c2a077ca12286f73e67545719aca6de8b440fdc9a9",
+    "cycle_predictions.csv": "b19e5b9c2509affd26635fff965e12d34b946d6c017f61705018dcc933145b79",
+    "file_predictions.csv": "900b4f40512816f82b0099fc63f5939a1d4f302932a6e855b8e201419654bee2",
+    "participant_metrics.csv": "c4fd781fe48890038af5374a8798d7b585639118ba74a3a6eccb75fca7e5b2f1"
+  }
+}
