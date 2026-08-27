@@ -1,0 +1,36 @@
+{
+  "validated_at_utc": "2026-08-27T01:42:57.836744+00:00",
+  "feature_file": "artifacts\\features\\features_500ms_50pct_overlap.csv",
+  "feature_file_sha256": "1de1f62a3dc74074b7172e43903dd0e1e30c7923a5c3c3fdd761f6a6654718f8",
+  "segments_file": "artifacts\\segmentation\\segments.csv",
+  "segments_file_sha256": "5df0917df8ec1377a09a24639517ad5cd598b93e152a6f78556f7620a2764c4a",
+  "row_count": 59299,
+  "unique_window_ids": 59299,
+  "file_count": 893,
+  "segment_count": 4465,
+  "participant_count": 15,
+  "participants": [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "P07",
+    "P08",
+    "P09",
+    "P10",
+    "P11",
+    "P12",
+    "P13",
+    "P14",
+    "P15"
+  ],
+  "feature_count": 80,
+  "status_counts": {
+    "pass": 57723,
+    "warning": 1576
+  },
+  "issue_counts": {},
+  "validation_status": "pass"
+}

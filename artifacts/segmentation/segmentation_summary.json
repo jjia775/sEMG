@@ -1,0 +1,44 @@
+{
+  "file_qc_sha256": "f77a0a26af86d6797e1564184d77af6bc152f89d0f7a5b39af88e19d2e0ba7a4",
+  "file_status_counts": {
+    "pass": 808,
+    "warning": 85
+  },
+  "generated_at_utc": "2026-08-27T01:37:18.328031+00:00",
+  "generated_segments": 4465,
+  "manifest": "artifacts\\data_audit\\manifest_frozen.csv",
+  "manifest_sha256": "de905f4b8c87eb00338f92bf3110bc15ccedd437d6f31f4b5e45c2291099adee",
+  "offset_source_counts": {
+    "envelope": 3584,
+    "nominal_fallback": 92,
+    "protocol_end_fallback": 789
+  },
+  "onset_source_counts": {
+    "envelope": 4464,
+    "nominal_fallback": 1
+  },
+  "preprocessing_config": "configs\\preprocessing.json",
+  "preprocessing_config_sha256": "cedfb60d0987dc89ce0b8168e7fe5a3335d9f521ac62ed4365f1bcae09c4c56d",
+  "processed_files": 893,
+  "segment_flag_counts": {
+    "large_onset_deviation": 5,
+    "offset_not_detected": 92,
+    "onset_not_detected": 1,
+    "stable_region_too_short": 7,
+    "weak_hold_rest_separation": 24
+  },
+  "segment_status_counts": {
+    "pass": 4345,
+    "warning": 120
+  },
+  "segmentation_config": "configs\\segmentation.json",
+  "segmentation_config_sha256": "c229b6123fff071ccdfa0fe86308f115a70acb482e2c96a9ba8647bd4c01f1ac",
+  "segments_sha256": "5df0917df8ec1377a09a24639517ad5cd598b93e152a6f78556f7620a2764c4a",
+  "stable_duration_s": {
+    "maximum": 4.0,
+    "median": 3.737499999999997,
+    "minimum": 2.008333333333333,
+    "p01": 2.749333333333334,
+    "p99": 4.0
+  }
+}

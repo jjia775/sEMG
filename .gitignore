@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Large reproducible derived tables and temporary smoke-test outputs.
+artifacts/features/features_*.csv
+artifacts/features_smoke/
+artifacts/segmentation_smoke/
+artifacts/signal_qc_smoke/

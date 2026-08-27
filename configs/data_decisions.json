@@ -1,0 +1,38 @@
+{
+  "version": "0.1",
+  "updated_at": "2026-08-27",
+  "path_label_confirmations": {
+    "Data/Bipolar/P11/P11R/": {
+      "participant_corrected": "P11",
+      "hand_corrected": "R",
+      "decision_status": "confirmed",
+      "decision_reason": "confirmed_P11R_files_misnamed_as_P10"
+    }
+  },
+  "file_decisions": {
+    "Data/Bipolar/P04/P04L/P04_F_L_cuboid_70_CYL2026.07.07_15.29.38.hdf5": {
+      "include_main": false,
+      "include_sensitivity": false,
+      "decision_status": "confirmed",
+      "decision_reason": "recording_duration_issue_54.28s"
+    },
+    "Data/Bipolar/P05/P05L/P05_M_L_sphere_70_SPH2026.07.07_18.34.06.hdf5": {
+      "include_main": false,
+      "include_sensitivity": false,
+      "decision_status": "confirmed",
+      "decision_reason": "recording_duration_issue_40.68s"
+    },
+    "Data/Bipolar/P03/P03R/P03_M_R_cuboid_50_SPH2026.07.06_22.48.41.hdf5": {
+      "include_main": false,
+      "include_sensitivity": true,
+      "decision_status": "confirmed",
+      "decision_reason": "later_duplicate_excluded_from_main"
+    },
+    "Data/Bipolar/P03/P03R/P03_M_R_cuboid_70_SPH2026.07.06_22.45.46.hdf5": {
+      "include_main": false,
+      "include_sensitivity": true,
+      "decision_status": "confirmed",
+      "decision_reason": "later_duplicate_excluded_from_main"
+    }
+  }
+}

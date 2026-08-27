@@ -1,0 +1,17 @@
+[
+  {
+    "label": "representative_pass",
+    "relative_path": "Data/Bipolar/P05/P05L/P05_M_L_cylinder_30_SPH2026.07.07_18.48.33.hdf5",
+    "figure": "artifacts\\signal_qc\\figures\\representative_pass.png"
+  },
+  {
+    "label": "highest_residual_line_noise",
+    "relative_path": "Data/Bipolar/P04/P04R/P04_F_R_cylinder_60_CYL2026.07.07_14.33.42.hdf5",
+    "figure": "artifacts\\signal_qc\\figures\\highest_residual_line_noise.png"
+  },
+  {
+    "label": "weakest_activity_separation",
+    "relative_path": "Data/Bipolar/P04/P04R/P04_F_R_cuboid_80_SPH2026.07.07_14.55.22.hdf5",
+    "figure": "artifacts\\signal_qc\\figures\\weakest_activity_separation.png"
+  }
+]

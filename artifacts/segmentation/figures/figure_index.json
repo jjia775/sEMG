@@ -1,0 +1,26 @@
+[
+  {
+    "example": "Representative pass",
+    "segment_id": "df689a367e3d2c70_c03",
+    "relative_path": "Data/Bipolar/P01/P01L/P01_M_L_cylinder_60_CYL2026.07.09_00.49.45.hdf5",
+    "flags": ""
+  },
+  {
+    "example": "Offset fallback",
+    "segment_id": "5f58a28164503945_c01",
+    "relative_path": "Data/Bipolar/P02/P02R/P02_M_R_cylinder_30_SPH2026.07.06_20.39.47.hdf5",
+    "flags": "offset_not_detected"
+  },
+  {
+    "example": "Shortest stable region",
+    "segment_id": "5f5867da1dd4a724_c05",
+    "relative_path": "Data/Bipolar/P02/P02L/P02_M_L_cylinder_80_CYL2026.07.06_19.22.46.hdf5",
+    "flags": "stable_region_too_short"
+  },
+  {
+    "example": "Weakest hold/rest separation",
+    "segment_id": "e71a999e2c440e1f_c02",
+    "relative_path": "Data/Bipolar/P04/P04L/P04_F_L_cuboid_70_SPH2026.07.07_15.42.34.hdf5",
+    "flags": "weak_hold_rest_separation"
+  }
+]

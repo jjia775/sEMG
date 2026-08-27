@@ -1,0 +1,25 @@
+{
+  "version": "0.1",
+  "sampling_rate_hz": 1200.0,
+  "expected_channels": ["EDC", "FCR", "FDS", "FCU"],
+  "expected_unit": "uV",
+  "bandpass": {
+    "low_hz": 20.0,
+    "high_hz": 450.0,
+    "order": 4
+  },
+  "notch": {
+    "base_hz": 50.0,
+    "harmonics": [50.0, 100.0, 150.0, 200.0, 250.0, 300.0, 350.0, 400.0],
+    "strategy": "fixed_bandwidth",
+    "bandwidth_hz": 4.0,
+    "quality_factor_sensitivity": 30.0
+  },
+  "quality_thresholds": {
+    "device_limit_uv": 250000.0,
+    "near_limit_fraction": 0.98,
+    "max_clipped_fraction": 0.001,
+    "max_filtered_line_noise_ratio": 0.1,
+    "min_median_hold_rest_rms_ratio": 1.2
+  }
+}

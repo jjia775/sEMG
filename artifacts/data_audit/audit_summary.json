@@ -1,0 +1,52 @@
+{
+  "data_root": "C:\\Users\\Admin\\Documents\\Project\\sEMG\\sEMG\\Data\\Bipolar",
+  "duplicate_condition_count": 2,
+  "formal_participants": [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "P07",
+    "P08",
+    "P09",
+    "P10",
+    "P11",
+    "P12",
+    "P13",
+    "P14",
+    "P15"
+  ],
+  "generated_at_utc": "2026-08-26T06:25:16.844489+00:00",
+  "hdf5_files_found": 957,
+  "label_conflicts": 42,
+  "manifest_rows": 957,
+  "manifest_sha256": "fc3491f0e641c6423dec0cb59762df4af6aea4e859813da953e6273c38e7d463",
+  "missing_condition_count": 5,
+  "parse_errors": 0,
+  "participants_corrected": [
+    "P00",
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "P07",
+    "P08",
+    "P09",
+    "P10",
+    "P11",
+    "P12",
+    "P13",
+    "P14",
+    "P15"
+  ],
+  "pilot_files": 60,
+  "quality_status_counts": {
+    "pass": 909,
+    "warning": 48
+  },
+  "sampling_rate_hz": 1200.0
+}
