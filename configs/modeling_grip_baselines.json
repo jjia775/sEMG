@@ -1,0 +1,50 @@
+{
+  "version": "0.1",
+  "random_seed": 20260827,
+  "task": {
+    "name": "grip_binary_cuboid_cylinder",
+    "include_shapes": ["cuboid", "cylinder"],
+    "target_field": "grip",
+    "negative_label": "CYL",
+    "positive_label": "SPH",
+    "include_segmentation_status": ["pass", "warning"]
+  },
+  "validation": {
+    "outer_strategy": "leave_one_participant_out",
+    "inner_strategy": "group_k_fold_by_participant",
+    "inner_splits": 5,
+    "selection_level": "file",
+    "selection_metric": "balanced_accuracy"
+  },
+  "aggregation": {
+    "method": "mean_positive_score",
+    "decision_threshold": 0.5
+  },
+  "feature_selection": {
+    "method": "f_classif",
+    "candidate_k": [40, "all"]
+  },
+  "models": {
+    "majority": [{}],
+    "lda": [
+      {"k": "all"},
+      {"k": 40}
+    ],
+    "logistic_regression": [
+      {"C": 0.1, "k": "all"},
+      {"C": 1.0, "k": "all"},
+      {"C": 1.0, "k": 40},
+      {"C": 10.0, "k": "all"}
+    ],
+    "linear_svm": [
+      {"C": 0.1, "k": "all"},
+      {"C": 1.0, "k": "all"},
+      {"C": 1.0, "k": 40},
+      {"C": 10.0, "k": "all"}
+    ]
+  },
+  "bootstrap": {
+    "resamples": 10000,
+    "confidence_level": 0.95
+  }
+}

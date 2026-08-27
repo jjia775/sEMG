@@ -1,0 +1,16 @@
+{
+  "validated_at_utc": "2026-08-27T03:43:03.007264+00:00",
+  "validation_status": "pass",
+  "issue_counts": {},
+  "outer_fold_count": 15,
+  "unique_test_participants": 15,
+  "inner_cv_row_count": 825,
+  "model_count": 4,
+  "window_prediction_rows": 189940,
+  "unique_windows": 47485,
+  "cycle_prediction_rows": 14280,
+  "unique_cycles": 3570,
+  "file_prediction_rows": 2856,
+  "unique_files": 714,
+  "participant_metric_rows": 180
+}

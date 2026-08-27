@@ -1,0 +1,50 @@
+{
+  "version": "0.1",
+  "random_seed": 20260827,
+  "task": {
+    "name": "grip_binary_cuboid_cylinder_advanced",
+    "include_shapes": ["cuboid", "cylinder"],
+    "target_field": "grip",
+    "negative_label": "CYL",
+    "positive_label": "SPH",
+    "include_segmentation_status": ["pass", "warning"]
+  },
+  "validation": {
+    "outer_strategy": "leave_one_participant_out",
+    "inner_strategy": "group_k_fold_by_participant",
+    "inner_splits": 5,
+    "selection_level": "file",
+    "selection_metric": "balanced_accuracy"
+  },
+  "aggregation": {
+    "method": "mean_positive_score",
+    "decision_threshold": 0.5
+  },
+  "training_subsample": {
+    "rbf_svm": {
+      "max_windows_per_participant_class": 250,
+      "strategy": "deterministic_even_spacing"
+    }
+  },
+  "models": {
+    "rbf_svm": [
+      {"C": 1.0, "gamma": "scale", "k": "all"},
+      {"C": 10.0, "gamma": "scale", "k": "all"},
+      {"C": 10.0, "gamma": 0.01, "k": "all"}
+    ],
+    "extra_trees": [
+      {"n_estimators": 150, "max_features": "sqrt", "min_samples_leaf": 1, "k": "all"},
+      {"n_estimators": 150, "max_features": 0.5, "min_samples_leaf": 1, "k": "all"},
+      {"n_estimators": 150, "max_features": 0.5, "min_samples_leaf": 5, "k": "all"}
+    ],
+    "hist_gradient_boosting": [
+      {"learning_rate": 0.05, "max_leaf_nodes": 15, "l2_regularization": 1.0, "max_iter": 120, "k": "all"},
+      {"learning_rate": 0.1, "max_leaf_nodes": 15, "l2_regularization": 1.0, "max_iter": 120, "k": "all"},
+      {"learning_rate": 0.05, "max_leaf_nodes": 31, "l2_regularization": 1.0, "max_iter": 120, "k": "all"}
+    ]
+  },
+  "bootstrap": {
+    "resamples": 10000,
+    "confidence_level": 0.95
+  }
+}

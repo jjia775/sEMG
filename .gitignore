@@ -8,3 +8,5 @@ artifacts/features/features_*.csv
 artifacts/features_smoke/
 artifacts/segmentation_smoke/
 artifacts/signal_qc_smoke/
+artifacts/modeling_smoke/
+artifacts/modeling/**/window_predictions.csv.gz

@@ -1,0 +1,5 @@
+{
+  "participant_file_balanced_accuracy.png": "File-level balanced accuracy for each held-out participant.",
+  "aggregation_level_comparison.png": "Mean participant balanced accuracy at window, cycle and file levels.",
+  "file_confusion_matrices.png": "Pooled file-level CYL/SPH confusion matrices."
+}
