@@ -1,0 +1,22 @@
+{
+  "participant_5_file": "30-5-cube-commercial-M.hdf5",
+  "participant_10_file": "30-10-cube-commercial-M.hdf5",
+  "sha256_participant_5": "56d229d8ea5f9dd2dafe231276d8e1b54af18106694d5d9fd8381b2d9372dd9b",
+  "sha256_participant_10": "56d229d8ea5f9dd2dafe231276d8e1b54af18106694d5d9fd8381b2d9372dd9b",
+  "same_sha256": true,
+  "sample_shape": [
+    88104,
+    3
+  ],
+  "sampling_rate_hz": 1200.0,
+  "duration_s": 73.42,
+  "array_equal": true,
+  "different_sample_values": 0,
+  "max_absolute_difference_uv": 0.0,
+  "mean_absolute_difference_uv": 0.0,
+  "per_channel_max_absolute_difference_uv": [
+    0.0,
+    0.0,
+    0.0
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "variant": "envelope_dual",
+  "outer_folds": 15,
+  "mean_file_macro_f1": 0.37491072474801146,
+  "mean_file_balanced_accuracy": 0.4343434343434343
+}

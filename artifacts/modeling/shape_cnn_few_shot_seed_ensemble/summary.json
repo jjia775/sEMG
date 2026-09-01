@@ -1,0 +1,66 @@
+{
+  "evaluation_files": "Same 399 non-calibration files for every configuration",
+  "zero_shot_three_model_ensemble": {
+    "file_count": 399,
+    "accuracy": 0.46867167919799496,
+    "macro_f1": 0.4622010532787635,
+    "balanced_accuracy": 0.46785158178572783,
+    "participant_mean_accuracy": 0.46707243373910046,
+    "participant_mean_macro_f1": 0.4258286737479571,
+    "participant_mean_balanced_accuracy": 0.4696296296296297
+  },
+  "prototype_seed_20260829": {
+    "file_count": 399,
+    "accuracy": 0.45864661654135336,
+    "macro_f1": 0.46035766281536367,
+    "balanced_accuracy": 0.4590406744901447,
+    "participant_mean_accuracy": 0.4606578606578607,
+    "participant_mean_macro_f1": 0.4361685167755971,
+    "participant_mean_balanced_accuracy": 0.459320987654321
+  },
+  "prototype_seed_20260830": {
+    "file_count": 399,
+    "accuracy": 0.47869674185463656,
+    "macro_f1": 0.47753112651904867,
+    "balanced_accuracy": 0.47865633663742363,
+    "participant_mean_accuracy": 0.4805059138392471,
+    "participant_mean_macro_f1": 0.47071832461521523,
+    "participant_mean_balanced_accuracy": 0.4793827160493827
+  },
+  "prototype_seed_20260831": {
+    "file_count": 399,
+    "accuracy": 0.46867167919799496,
+    "macro_f1": 0.46850593458367307,
+    "balanced_accuracy": 0.46807945007785506,
+    "participant_mean_accuracy": 0.4717517050850385,
+    "participant_mean_macro_f1": 0.4614103731976931,
+    "participant_mean_balanced_accuracy": 0.46981481481481496
+  },
+  "prototype_three_seed_equal": {
+    "file_count": 399,
+    "accuracy": 0.47368421052631576,
+    "macro_f1": 0.47478687245779244,
+    "balanced_accuracy": 0.47362424518628227,
+    "participant_mean_accuracy": 0.47612880946214275,
+    "participant_mean_macro_f1": 0.45750810798443947,
+    "participant_mean_balanced_accuracy": 0.4744444444444444
+  },
+  "zero_plus_three_prototypes_equal_members": {
+    "file_count": 399,
+    "accuracy": 0.5012531328320802,
+    "macro_f1": 0.49810034139724607,
+    "balanced_accuracy": 0.5007595609737572,
+    "participant_mean_accuracy": 0.5025382025382025,
+    "participant_mean_macro_f1": 0.4799522967605706,
+    "participant_mean_balanced_accuracy": 0.5009876543209877
+  },
+  "zero_plus_prototype_ensemble_equal_systems": {
+    "file_count": 399,
+    "accuracy": 0.49624060150375937,
+    "macro_f1": 0.49040101828900645,
+    "balanced_accuracy": 0.4957844365956477,
+    "participant_mean_accuracy": 0.495640162306829,
+    "participant_mean_macro_f1": 0.464855504688681,
+    "participant_mean_balanced_accuracy": 0.4954320987654321
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "variant": "size_specific_heads",
+  "outer_folds": 15,
+  "file_count": 534,
+  "participant_mean_macro_f1": 0.411639094361753,
+  "participant_mean_balanced_accuracy": 0.4495791245791246,
+  "pooled_accuracy": 0.44756554307116103,
+  "pooled_macro_f1": 0.44512126244761663,
+  "pooled_balanced_accuracy": 0.44731885898087015,
+  "class_recall": [
+    0.3854748603351955,
+    0.4034090909090909,
+    0.553072625698324
+  ],
+  "confusion_matrix": [
+    [
+      69,
+      59,
+      51
+    ],
+    [
+      56,
+      71,
+      49
+    ],
+    [
+      39,
+      41,
+      99
+    ]
+  ]
+}

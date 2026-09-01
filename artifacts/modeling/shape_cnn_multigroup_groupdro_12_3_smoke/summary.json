@@ -1,0 +1,93 @@
+{
+  "protocol": "participant_grouped_5fold_12_train_3_test",
+  "training_seed": 20260830,
+  "epochs": 2,
+  "minimum_selection_epoch": 1,
+  "inner_folds": 3,
+  "selection_score": "mean_macro_f1-0.25*std_macro_f1",
+  "groupdro_rate": 0.01,
+  "variants": {
+    "multigroup_mixup": {
+      "protocol": "participant_grouped_5fold_12_train_3_test",
+      "training_seed": 20260830,
+      "variant": "multigroup_mixup",
+      "folds": 1,
+      "file_count": 108,
+      "selected_epochs": [
+        2
+      ],
+      "participant_mean_accuracy": 0.40740740740740744,
+      "participant_mean_macro_f1": 0.385317555735288,
+      "participant_mean_balanced_accuracy": 0.40740740740740744,
+      "pooled": {
+        "accuracy": 0.4074074074074074,
+        "balanced_accuracy": 0.40740740740740744,
+        "macro_f1": 0.3932344585067267,
+        "class_recall": [
+          0.6388888888888888,
+          0.2777777777777778,
+          0.3055555555555556
+        ],
+        "confusion_matrix": [
+          [
+            23,
+            7,
+            6
+          ],
+          [
+            20,
+            10,
+            6
+          ],
+          [
+            15,
+            10,
+            11
+          ]
+        ],
+        "sample_count": 108
+      }
+    },
+    "multigroup_groupdro": {
+      "protocol": "participant_grouped_5fold_12_train_3_test",
+      "training_seed": 20260830,
+      "variant": "multigroup_groupdro",
+      "folds": 1,
+      "file_count": 108,
+      "selected_epochs": [
+        2
+      ],
+      "participant_mean_accuracy": 0.3703703703703704,
+      "participant_mean_macro_f1": 0.34468362053216683,
+      "participant_mean_balanced_accuracy": 0.3703703703703704,
+      "pooled": {
+        "accuracy": 0.37037037037037035,
+        "balanced_accuracy": 0.3703703703703704,
+        "macro_f1": 0.3530496944540528,
+        "class_recall": [
+          0.6111111111111112,
+          0.2222222222222222,
+          0.2777777777777778
+        ],
+        "confusion_matrix": [
+          [
+            22,
+            6,
+            8
+          ],
+          [
+            23,
+            8,
+            5
+          ],
+          [
+            17,
+            9,
+            10
+          ]
+        ],
+        "sample_count": 108
+      }
+    }
+  }
+}

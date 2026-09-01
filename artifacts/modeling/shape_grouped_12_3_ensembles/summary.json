@@ -1,0 +1,405 @@
+{
+  "size_specific_mixup_extra_trees_equal": {
+    "file_count": 534,
+    "accuracy": 0.43820224719101125,
+    "macro_f1": 0.4281940881941537,
+    "balanced_accuracy": 0.437373031995937,
+    "participant_mean_accuracy": 0.43792285372930534,
+    "participant_mean_macro_f1": 0.3910162308704068,
+    "participant_mean_balanced_accuracy": 0.43989898989898996,
+    "class_recall": [
+      0.4134078212290503,
+      0.2897727272727273,
+      0.6089385474860335
+    ],
+    "confusion_matrix": [
+      [
+        74,
+        43,
+        62
+      ],
+      [
+        61,
+        51,
+        64
+      ],
+      [
+        42,
+        28,
+        109
+      ]
+    ]
+  },
+  "size_specific_mixup_histgb_equal": {
+    "file_count": 534,
+    "accuracy": 0.42696629213483145,
+    "macro_f1": 0.41731097219711843,
+    "balanced_accuracy": 0.4262315896394109,
+    "participant_mean_accuracy": 0.42646014678272753,
+    "participant_mean_macro_f1": 0.37630101831721346,
+    "participant_mean_balanced_accuracy": 0.4284511784511784,
+    "class_recall": [
+      0.37988826815642457,
+      0.29545454545454547,
+      0.6033519553072626
+    ],
+    "confusion_matrix": [
+      [
+        68,
+        48,
+        63
+      ],
+      [
+        56,
+        52,
+        68
+      ],
+      [
+        42,
+        29,
+        108
+      ]
+    ]
+  },
+  "ordinary_size_specific_mixup_histgb_equal": {
+    "file_count": 534,
+    "accuracy": 0.41760299625468167,
+    "macro_f1": 0.4073977844456567,
+    "balanced_accuracy": 0.4170158286778398,
+    "participant_mean_accuracy": 0.41679638163509125,
+    "participant_mean_macro_f1": 0.35924750645827885,
+    "participant_mean_balanced_accuracy": 0.4199494949494949,
+    "class_recall": [
+      0.329608938547486,
+      0.3125,
+      0.6089385474860335
+    ],
+    "confusion_matrix": [
+      [
+        59,
+        55,
+        65
+      ],
+      [
+        51,
+        55,
+        70
+      ],
+      [
+        36,
+        34,
+        109
+      ]
+    ]
+  },
+  "cnn_pair_all_classics_equal": {
+    "file_count": 534,
+    "accuracy": 0.4157303370786517,
+    "macro_f1": 0.4066665217028895,
+    "balanced_accuracy": 0.4150266632808532,
+    "participant_mean_accuracy": 0.415031575354156,
+    "participant_mean_macro_f1": 0.3521456968430246,
+    "participant_mean_balanced_accuracy": 0.417003367003367,
+    "class_recall": [
+      0.3687150837988827,
+      0.2897727272727273,
+      0.5865921787709497
+    ],
+    "confusion_matrix": [
+      [
+        66,
+        51,
+        62
+      ],
+      [
+        57,
+        51,
+        68
+      ],
+      [
+        42,
+        32,
+        105
+      ]
+    ]
+  },
+  "minirocket_size_mixup_extra_trees_equal": {
+    "file_count": 534,
+    "accuracy": 0.4438202247191011,
+    "macro_f1": 0.44016983989532726,
+    "balanced_accuracy": 0.44330878618588115,
+    "participant_mean_accuracy": 0.4436371394435911,
+    "participant_mean_macro_f1": 0.41685508175248986,
+    "participant_mean_balanced_accuracy": 0.443939393939394,
+    "class_recall": [
+      0.41899441340782123,
+      0.3522727272727273,
+      0.5586592178770949
+    ],
+    "confusion_matrix": [
+      [
+        75,
+        50,
+        54
+      ],
+      [
+        64,
+        62,
+        50
+      ],
+      [
+        45,
+        34,
+        100
+      ]
+    ]
+  },
+  "minirocket_size_old_best_equal_members": {
+    "file_count": 534,
+    "accuracy": 0.4344569288389513,
+    "macro_f1": 0.4255974446589505,
+    "balanced_accuracy": 0.433616895209074,
+    "participant_mean_accuracy": 0.4343778801843319,
+    "participant_mean_macro_f1": 0.3960820803508528,
+    "participant_mean_balanced_accuracy": 0.4346801346801347,
+    "class_recall": [
+      0.4301675977653631,
+      0.2840909090909091,
+      0.5865921787709497
+    ],
+    "confusion_matrix": [
+      [
+        77,
+        46,
+        56
+      ],
+      [
+        66,
+        50,
+        60
+      ],
+      [
+        47,
+        27,
+        105
+      ]
+    ]
+  },
+  "minirocket_shared_old_best_equal_members": {
+    "file_count": 534,
+    "accuracy": 0.42134831460674155,
+    "macro_f1": 0.4114334107658612,
+    "balanced_accuracy": 0.4204862874555612,
+    "participant_mean_accuracy": 0.42055299539170504,
+    "participant_mean_macro_f1": 0.3645654705907332,
+    "participant_mean_balanced_accuracy": 0.4225589225589225,
+    "class_recall": [
+      0.41899441340782123,
+      0.26704545454545453,
+      0.5754189944134078
+    ],
+    "confusion_matrix": [
+      [
+        75,
+        42,
+        62
+      ],
+      [
+        64,
+        47,
+        65
+      ],
+      [
+        50,
+        26,
+        103
+      ]
+    ]
+  },
+  "both_minirocket_old_best_equal_members": {
+    "file_count": 534,
+    "accuracy": 0.4363295880149813,
+    "macro_f1": 0.4273494737896238,
+    "balanced_accuracy": 0.43547909260199763,
+    "participant_mean_accuracy": 0.43607100187745357,
+    "participant_mean_macro_f1": 0.391594250927057,
+    "participant_mean_balanced_accuracy": 0.4377104377104377,
+    "class_recall": [
+      0.441340782122905,
+      0.2840909090909091,
+      0.5810055865921788
+    ],
+    "confusion_matrix": [
+      [
+        79,
+        39,
+        61
+      ],
+      [
+        66,
+        50,
+        60
+      ],
+      [
+        48,
+        27,
+        104
+      ]
+    ]
+  },
+  "minirocket_size_old_best_equal_systems": {
+    "file_count": 534,
+    "accuracy": 0.4419475655430712,
+    "macro_f1": 0.43703756017380696,
+    "balanced_accuracy": 0.4413513627899102,
+    "participant_mean_accuracy": 0.44189110769755935,
+    "participant_mean_macro_f1": 0.41301569098608404,
+    "participant_mean_balanced_accuracy": 0.4422558922558924,
+    "class_recall": [
+      0.41899441340782123,
+      0.3352272727272727,
+      0.5698324022346368
+    ],
+    "confusion_matrix": [
+      [
+        75,
+        50,
+        54
+      ],
+      [
+        63,
+        59,
+        54
+      ],
+      [
+        47,
+        30,
+        102
+      ]
+    ]
+  },
+  "minirocket_three_seed_equal": {
+    "file_count": 534,
+    "accuracy": 0.4400749063670412,
+    "macro_f1": 0.43893557422969187,
+    "balanced_accuracy": 0.43971135940409684,
+    "participant_mean_accuracy": 0.43998634579279744,
+    "participant_mean_macro_f1": 0.4228139450709158,
+    "participant_mean_balanced_accuracy": 0.44040404040404046,
+    "class_recall": [
+      0.4245810055865922,
+      0.375,
+      0.5195530726256983
+    ],
+    "confusion_matrix": [
+      [
+        76,
+        57,
+        46
+      ],
+      [
+        64,
+        66,
+        46
+      ],
+      [
+        45,
+        41,
+        93
+      ]
+    ]
+  },
+  "minirocket_three_seed_mixup_extra_trees_equal_members": {
+    "file_count": 534,
+    "accuracy": 0.44569288389513106,
+    "macro_f1": 0.4440191656841747,
+    "balanced_accuracy": 0.4453296935838835,
+    "participant_mean_accuracy": 0.44564772145417314,
+    "participant_mean_macro_f1": 0.42252878317896736,
+    "participant_mean_balanced_accuracy": 0.44595959595959594,
+    "class_recall": [
+      0.41899441340782123,
+      0.3806818181818182,
+      0.5363128491620112
+    ],
+    "confusion_matrix": [
+      [
+        75,
+        57,
+        47
+      ],
+      [
+        61,
+        67,
+        48
+      ],
+      [
+        46,
+        37,
+        96
+      ]
+    ]
+  },
+  "minirocket_three_seed_system_mixup_extra_trees_equal_systems": {
+    "file_count": 534,
+    "accuracy": 0.4307116104868914,
+    "macro_f1": 0.4266535299783519,
+    "balanced_accuracy": 0.4301464364313526,
+    "participant_mean_accuracy": 0.4309199522102748,
+    "participant_mean_macro_f1": 0.4007495591012133,
+    "participant_mean_balanced_accuracy": 0.4309764309764309,
+    "class_recall": [
+      0.4134078212290503,
+      0.32954545454545453,
+      0.547486033519553
+    ],
+    "confusion_matrix": [
+      [
+        74,
+        52,
+        53
+      ],
+      [
+        66,
+        58,
+        52
+      ],
+      [
+        47,
+        34,
+        98
+      ]
+    ]
+  },
+  "minirocket_three_seed_system_eegnet_mixup_extra_trees_equal_systems": {
+    "file_count": 534,
+    "accuracy": 0.4400749063670412,
+    "macro_f1": 0.43493070914077275,
+    "balanced_accuracy": 0.4394256813949551,
+    "participant_mean_accuracy": 0.43988052568697733,
+    "participant_mean_macro_f1": 0.41056932831361304,
+    "participant_mean_balanced_accuracy": 0.4402356902356902,
+    "class_recall": [
+      0.4245810055865922,
+      0.32386363636363635,
+      0.5698324022346368
+    ],
+    "confusion_matrix": [
+      [
+        76,
+        50,
+        53
+      ],
+      [
+        68,
+        57,
+        51
+      ],
+      [
+        43,
+        34,
+        102
+      ]
+    ]
+  }
+}

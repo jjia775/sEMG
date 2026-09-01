@@ -1,0 +1,2 @@
+﻿fold,test_group,validation_participants,selected_epoch,best_validation_macro_f1,accuracy,macro_f1,balanced_accuracy
+1,P01+P02+P08,"P04,P06,P10",9,0.4471281913142378,0.4166666666666667,0.39888894853732104,0.4166666666666667

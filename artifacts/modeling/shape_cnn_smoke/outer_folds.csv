@@ -1,0 +1,2 @@
+﻿outer_fold,test_participant,validation_participants,fit_window_count,validation_window_count,test_window_count,best_validation_file_macro_f1,test_file_macro_f1,test_file_balanced_accuracy,test_class_recall,test_confusion_matrix,epochs_run,runtime_s
+1,P01,"P04,P15",28229,4760,2387,0.45714285714285713,0.14492753623188406,0.2777777777777778,"[0.0,0.8333333333333334,0.0]","[[0,12,0],[2,10,0],[0,12,0]]",2,1.5111995999905048

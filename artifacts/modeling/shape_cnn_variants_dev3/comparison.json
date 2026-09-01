@@ -1,0 +1,32 @@
+[
+  {
+    "variant": "size_embedding",
+    "outer_folds": 3,
+    "mean_file_macro_f1": 0.3429902825327662,
+    "mean_file_balanced_accuracy": 0.39520202020202017
+  },
+  {
+    "variant": "multitask",
+    "outer_folds": 3,
+    "mean_file_macro_f1": 0.2853303802141012,
+    "mean_file_balanced_accuracy": 0.33754208754208753
+  },
+  {
+    "variant": "size_specific_heads",
+    "outer_folds": 3,
+    "mean_file_macro_f1": 0.3809127691480632,
+    "mean_file_balanced_accuracy": 0.4305555555555556
+  },
+  {
+    "variant": "dual_representation",
+    "outer_folds": 3,
+    "mean_file_macro_f1": 0.36811542837477235,
+    "mean_file_balanced_accuracy": 0.39604377104377103
+  },
+  {
+    "variant": "feature_fusion",
+    "outer_folds": 3,
+    "mean_file_macro_f1": 0.312192118226601,
+    "mean_file_balanced_accuracy": 0.37121212121212116
+  }
+]

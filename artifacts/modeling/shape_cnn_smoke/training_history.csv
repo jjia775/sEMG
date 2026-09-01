@@ -1,0 +1,3 @@
+﻿outer_fold,test_participant,epoch,train_loss,validation_file_macro_f1,validation_file_balanced_accuracy
+1,P01,1,1.0142206683889166,0.45714285714285713,0.5
+1,P01,2,0.941893744039106,0.33816425120772947,0.3333333333333333

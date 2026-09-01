@@ -1,0 +1,20 @@
+{
+  "evaluation": "strict_loso_few_shot_calibration",
+  "outer_folds": 15,
+  "seed": 20260831,
+  "calibration_seed": 20260829,
+  "shots": {
+    "3": {
+      "participant_mean_zero_accuracy": 0.4219718553051886,
+      "participant_mean_calibrated_accuracy": 0.4571958905292239,
+      "participant_mean_zero_macro_f1": 0.36120497009298524,
+      "participant_mean_calibrated_macro_f1": 0.4289530870815167,
+      "participant_mean_zero_balanced_accuracy": 0.4271604938271604,
+      "participant_mean_calibrated_balanced_accuracy": 0.4603703703703704,
+      "participant_mean_prototype_accuracy": 0.4717517050850385,
+      "participant_mean_prototype_macro_f1": 0.4614103731976931,
+      "participant_mean_prototype_balanced_accuracy": 0.46981481481481496,
+      "mean_evaluation_files_per_participant": 26.6
+    }
+  }
+}

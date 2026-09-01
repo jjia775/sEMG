@@ -1,0 +1,7 @@
+{
+  "variant": "stft_dual",
+  "seed": 20260829,
+  "outer_folds": 3,
+  "mean_file_macro_f1": 0.3798638118284216,
+  "mean_file_balanced_accuracy": 0.42213804713804715
+}

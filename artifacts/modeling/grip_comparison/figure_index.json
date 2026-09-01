@@ -1,0 +1,4 @@
+{
+  "model_performance_comparison.png": "Seven-model file-level balanced accuracy comparison with participant-bootstrap intervals.",
+  "participant_model_heatmap.png": "Six learned models compared across every held-out participant, with per-participant winners."
+}

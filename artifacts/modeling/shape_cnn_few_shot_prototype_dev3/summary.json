@@ -1,0 +1,43 @@
+{
+  "evaluation": "strict_loso_few_shot_calibration",
+  "outer_folds": 3,
+  "seed": 20260829,
+  "shots": {
+    "1": {
+      "participant_mean_zero_accuracy": 0.30735930735930733,
+      "participant_mean_calibrated_accuracy": 0.33116883116883117,
+      "participant_mean_zero_macro_f1": 0.23231794845571932,
+      "participant_mean_calibrated_macro_f1": 0.28083376955925976,
+      "participant_mean_zero_balanced_accuracy": 0.33434343434343433,
+      "participant_mean_calibrated_balanced_accuracy": 0.35555555555555557,
+      "participant_mean_prototype_accuracy": 0.35858585858585856,
+      "participant_mean_prototype_macro_f1": 0.33758045273745757,
+      "participant_mean_prototype_balanced_accuracy": 0.36623376623376624,
+      "mean_evaluation_files_per_participant": 31.333333333333332
+    },
+    "2": {
+      "participant_mean_zero_accuracy": 0.30444444444444446,
+      "participant_mean_calibrated_accuracy": 0.31555555555555553,
+      "participant_mean_zero_macro_f1": 0.23590880796763147,
+      "participant_mean_calibrated_macro_f1": 0.2987179487179487,
+      "participant_mean_zero_balanced_accuracy": 0.3345679012345679,
+      "participant_mean_calibrated_balanced_accuracy": 0.33827160493827163,
+      "participant_mean_prototype_accuracy": 0.4511111111111111,
+      "participant_mean_prototype_macro_f1": 0.4174872912127814,
+      "participant_mean_prototype_balanced_accuracy": 0.4543209876543209,
+      "mean_evaluation_files_per_participant": 28.333333333333332
+    },
+    "3": {
+      "participant_mean_zero_accuracy": 0.2732884399551066,
+      "participant_mean_calibrated_accuracy": 0.3131313131313131,
+      "participant_mean_zero_macro_f1": 0.20394396523428782,
+      "participant_mean_calibrated_macro_f1": 0.30046102046102047,
+      "participant_mean_zero_balanced_accuracy": 0.30864197530864196,
+      "participant_mean_calibrated_balanced_accuracy": 0.3358024691358024,
+      "participant_mean_prototype_accuracy": 0.4713804713804713,
+      "participant_mean_prototype_macro_f1": 0.4284320617653951,
+      "participant_mean_prototype_balanced_accuracy": 0.4679012345679012,
+      "mean_evaluation_files_per_participant": 25.333333333333332
+    }
+  }
+}

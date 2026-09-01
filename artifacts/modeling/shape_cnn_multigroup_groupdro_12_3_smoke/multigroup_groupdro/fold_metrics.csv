@@ -1,0 +1,2 @@
+﻿fold,test_group,inner_validation_groups,selected_epoch,selection_mean_macro_f1,selection_std_macro_f1,selection_score,final_group_weight_min,final_group_weight_max,accuracy,balanced_accuracy,macro_f1,class_recall,confusion_matrix,sample_count
+1,P01+P02+P08,"P03,P07,P09,P10|P04,P11,P12,P13|P05,P06,P14,P15",2,0.41563469254660007,0.03076717511808476,0.4079428987670789,9.902806574757506e-09,0.10646013170480728,0.37037037037037035,0.3703703703703704,0.3530496944540528,"[0.6111111111111112, 0.2222222222222222, 0.2777777777777778]","[[22, 6, 8], [23, 8, 5], [17, 9, 10]]",108

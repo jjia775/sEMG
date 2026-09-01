@@ -1,0 +1,40 @@
+{
+  "protocol": "participant_grouped_5fold_12_train_3_test",
+  "variant": "eegnet_mixup",
+  "folds": 5,
+  "file_count": 534,
+  "fold_mean_accuracy": 0.43044238776477234,
+  "fold_mean_macro_f1": 0.4072752263826085,
+  "fold_mean_balanced_accuracy": 0.4294907407407408,
+  "participant_mean_accuracy": 0.4302696705922513,
+  "participant_mean_macro_f1": 0.3966906517792443,
+  "participant_mean_balanced_accuracy": 0.43190235690235695,
+  "pooled": {
+    "accuracy": 0.4307116104868914,
+    "balanced_accuracy": 0.4299242424242424,
+    "macro_f1": 0.4240124999690962,
+    "class_recall": [
+      0.441340782122905,
+      0.2897727272727273,
+      0.5586592178770949
+    ],
+    "confusion_matrix": [
+      [
+        79,
+        45,
+        55
+      ],
+      [
+        74,
+        51,
+        51
+      ],
+      [
+        42,
+        37,
+        100
+      ]
+    ],
+    "sample_count": 534
+  }
+}

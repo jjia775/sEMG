@@ -1,0 +1,40 @@
+{
+  "evaluation": "within_participant_file_level_5fold_cv",
+  "variant": "size_embedding",
+  "outer_development_fraction": 0.8,
+  "outer_test_fraction": 0.2,
+  "participant_count": 15,
+  "file_count": 534,
+  "participant_mean_accuracy": 0.5649035671616318,
+  "participant_mean_macro_f1": 0.5571799743479696,
+  "participant_mean_balanced_accuracy": 0.5634680134680135,
+  "pooled": {
+    "accuracy": 0.5655430711610487,
+    "balanced_accuracy": 0.5652403927543592,
+    "macro_f1": 0.5664237426616862,
+    "class_recall": [
+      0.5363128491620112,
+      0.5113636363636364,
+      0.6480446927374302
+    ],
+    "confusion_matrix": [
+      [
+        96,
+        60,
+        23
+      ],
+      [
+        55,
+        90,
+        31
+      ],
+      [
+        34,
+        29,
+        116
+      ]
+    ],
+    "sample_count": 534
+  },
+  "seed": 20260829
+}

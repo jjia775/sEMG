@@ -1,0 +1,8 @@
+[
+  {
+    "variant": "size_specific_groupnorm",
+    "outer_folds": 15,
+    "mean_file_macro_f1": 0.4068222470530557,
+    "mean_file_balanced_accuracy": 0.43434343434343436
+  }
+]

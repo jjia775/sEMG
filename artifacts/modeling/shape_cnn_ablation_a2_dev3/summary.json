@@ -1,0 +1,30 @@
+{
+  "task": {
+    "name": "shape_cnn_ablation_a2_joint_rms_augmentation",
+    "include_grip": "SPH",
+    "labels": [
+      "cuboid",
+      "cylinder",
+      "sphere"
+    ],
+    "include_segmentation_status": [
+      "pass",
+      "warning"
+    ]
+  },
+  "labels": [
+    "cuboid",
+    "cylinder",
+    "sphere"
+  ],
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "torch_version": "2.11.0+cu128",
+  "cuda_version": "12.8",
+  "window_count": 35376,
+  "file_count": 534,
+  "participant_count": 15,
+  "outer_folds_run": 3,
+  "mean_file_macro_f1": 0.3498694034939669,
+  "mean_file_balanced_accuracy": 0.37121212121212116
+}

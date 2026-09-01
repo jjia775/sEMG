@@ -1,0 +1,14 @@
+[
+  {
+    "variant": "size_specific_heads",
+    "outer_folds": 3,
+    "mean_file_macro_f1": 0.3325072437817357,
+    "mean_file_balanced_accuracy": 0.3728956228956229
+  },
+  {
+    "variant": "dual_representation",
+    "outer_folds": 3,
+    "mean_file_macro_f1": 0.2580724696666725,
+    "mean_file_balanced_accuracy": 0.3249158249158249
+  }
+]

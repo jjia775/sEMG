@@ -1,0 +1,327 @@
+{
+  "evaluation": "strict_loso_few_shot_calibration",
+  "outer_folds": 15,
+  "shots": {
+    "1": {
+      "calibration_files_per_participant": 3,
+      "mean_evaluation_files_per_participant": 32.6,
+      "participant_mean": {
+        "zero_shot": {
+          "accuracy": 0.4237824675324674,
+          "macro_f1": 0.36807445098585134,
+          "balanced_accuracy": 0.42848484848484847
+        },
+        "calibrated": {
+          "accuracy": 0.42431457431457426,
+          "macro_f1": 0.38013934435264646,
+          "balanced_accuracy": 0.42868686868686867
+        },
+        "prototype": {
+          "accuracy": 0.42815656565656557,
+          "macro_f1": 0.41719022739404205,
+          "balanced_accuracy": 0.42961038961038955
+        }
+      },
+      "pooled": {
+        "zero_shot": {
+          "accuracy": 0.42535787321063395,
+          "balanced_accuracy": 0.42560470635762265,
+          "macro_f1": 0.4281080035945175,
+          "class_recall": [
+            0.40853658536585363,
+            0.4658385093167702,
+            0.4024390243902439
+          ],
+          "confusion_matrix": [
+            [
+              67,
+              74,
+              23
+            ],
+            [
+              56,
+              75,
+              30
+            ],
+            [
+              37,
+              61,
+              66
+            ]
+          ],
+          "sample_count": 489
+        },
+        "calibrated": {
+          "accuracy": 0.42535787321063395,
+          "balanced_accuracy": 0.42552896025854664,
+          "macro_f1": 0.4285093222809486,
+          "class_recall": [
+            0.39634146341463417,
+            0.453416149068323,
+            0.4268292682926829
+          ],
+          "confusion_matrix": [
+            [
+              65,
+              73,
+              26
+            ],
+            [
+              59,
+              73,
+              29
+            ],
+            [
+              37,
+              57,
+              70
+            ]
+          ],
+          "sample_count": 489
+        },
+        "prototype": {
+          "accuracy": 0.4274028629856851,
+          "balanced_accuracy": 0.4276750997323638,
+          "macro_f1": 0.4243095097299033,
+          "class_recall": [
+            0.3231707317073171,
+            0.4720496894409938,
+            0.4878048780487805
+          ],
+          "confusion_matrix": [
+            [
+              53,
+              57,
+              54
+            ],
+            [
+              39,
+              76,
+              46
+            ],
+            [
+              40,
+              44,
+              80
+            ]
+          ],
+          "sample_count": 489
+        }
+      }
+    },
+    "2": {
+      "calibration_files_per_participant": 6,
+      "mean_evaluation_files_per_participant": 29.6,
+      "participant_mean": {
+        "zero_shot": {
+          "accuracy": 0.4215785440613028,
+          "macro_f1": 0.36844189099448,
+          "balanced_accuracy": 0.4269135802469136
+        },
+        "calibrated": {
+          "accuracy": 0.42824521072796934,
+          "macro_f1": 0.39840504267445226,
+          "balanced_accuracy": 0.4323456790123457
+        },
+        "prototype": {
+          "accuracy": 0.4486130268199233,
+          "macro_f1": 0.42680743714862907,
+          "balanced_accuracy": 0.4493827160493827
+        }
+      },
+      "pooled": {
+        "zero_shot": {
+          "accuracy": 0.42342342342342343,
+          "balanced_accuracy": 0.423661548833931,
+          "macro_f1": 0.42609769741552683,
+          "class_recall": [
+            0.40939597315436244,
+            0.4589041095890411,
+            0.40268456375838924
+          ],
+          "confusion_matrix": [
+            [
+              61,
+              66,
+              22
+            ],
+            [
+              52,
+              67,
+              27
+            ],
+            [
+              35,
+              54,
+              60
+            ]
+          ],
+          "sample_count": 444
+        },
+        "calibrated": {
+          "accuracy": 0.43018018018018017,
+          "balanced_accuracy": 0.4302350525573841,
+          "macro_f1": 0.4331073896863371,
+          "class_recall": [
+            0.4228187919463087,
+            0.4383561643835616,
+            0.42953020134228187
+          ],
+          "confusion_matrix": [
+            [
+              63,
+              62,
+              24
+            ],
+            [
+              55,
+              64,
+              27
+            ],
+            [
+              37,
+              48,
+              64
+            ]
+          ],
+          "sample_count": 444
+        },
+        "prototype": {
+          "accuracy": 0.44819819819819817,
+          "balanced_accuracy": 0.44794827004995247,
+          "macro_f1": 0.44842883137820017,
+          "class_recall": [
+            0.4899328859060403,
+            0.410958904109589,
+            0.4429530201342282
+          ],
+          "confusion_matrix": [
+            [
+              73,
+              41,
+              35
+            ],
+            [
+              57,
+              60,
+              29
+            ],
+            [
+              49,
+              34,
+              66
+            ]
+          ],
+          "sample_count": 444
+        }
+      }
+    },
+    "3": {
+      "calibration_files_per_participant": 9,
+      "mean_evaluation_files_per_participant": 26.6,
+      "participant_mean": {
+        "zero_shot": {
+          "accuracy": 0.40840887507554174,
+          "macro_f1": 0.3558526368240856,
+          "balanced_accuracy": 0.4148148148148148
+        },
+        "calibrated": {
+          "accuracy": 0.44116377449710775,
+          "macro_f1": 0.4226668584371652,
+          "balanced_accuracy": 0.4455555555555554
+        },
+        "prototype": {
+          "accuracy": 0.46559613226279883,
+          "macro_f1": 0.4503941805360043,
+          "balanced_accuracy": 0.4648765432098765
+        }
+      },
+      "pooled": {
+        "zero_shot": {
+          "accuracy": 0.41102756892230574,
+          "balanced_accuracy": 0.41120732216778705,
+          "macro_f1": 0.4135401996918859,
+          "class_recall": [
+            0.41044776119402987,
+            0.4351145038167939,
+            0.3880597014925373
+          ],
+          "confusion_matrix": [
+            [
+              55,
+              59,
+              20
+            ],
+            [
+              48,
+              57,
+              26
+            ],
+            [
+              34,
+              48,
+              52
+            ]
+          ],
+          "sample_count": 399
+        },
+        "calibrated": {
+          "accuracy": 0.44360902255639095,
+          "balanced_accuracy": 0.44365956477156204,
+          "macro_f1": 0.4468216200163147,
+          "class_recall": [
+            0.4253731343283582,
+            0.45038167938931295,
+            0.4552238805970149
+          ],
+          "confusion_matrix": [
+            [
+              57,
+              55,
+              22
+            ],
+            [
+              50,
+              59,
+              22
+            ],
+            [
+              35,
+              38,
+              61
+            ]
+          ],
+          "sample_count": 399
+        },
+        "prototype": {
+          "accuracy": 0.46365914786967416,
+          "balanced_accuracy": 0.46316129277277734,
+          "macro_f1": 0.464507026886841,
+          "class_recall": [
+            0.5,
+            0.3969465648854962,
+            0.4925373134328358
+          ],
+          "confusion_matrix": [
+            [
+              67,
+              43,
+              24
+            ],
+            [
+              53,
+              52,
+              26
+            ],
+            [
+              43,
+              25,
+              66
+            ]
+          ],
+          "sample_count": 399
+        }
+      }
+    }
+  }
+}

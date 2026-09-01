@@ -51,6 +51,11 @@ Extra Trees得到本轮最高平均值，但三个高级模型与Logistic Regres
 
 本阶段验收通过。Extra Trees暂定为高级经典模型代表，Logistic Regression保留为更简单、表现接近的线性参照。下一阶段应优先开展数据质量纳入规则、手侧、滤波、窗口长度和通道组合的稳健性分析，并重点检查P03、P11和P14。
 
+## 7. 直观参考图
+
+- `artifacts/modeling/grip_comparison/model_performance_comparison.png`：将7个模型放在同一坐标轴上比较平均性能和95%区间，适合说明Extra Trees均值最高，但各模型区间重叠明显。
+- `artifacts/modeling/grip_comparison/participant_model_heatmap.png`：同时展示6个学习模型在15名参与者上的结果，适合定位P03、P11和P14等困难参与者，并观察每名参与者表现最好的模型。
+
 ## 术语简表
 
 - **RBF-SVM**：使用径向基函数描述非线性分类边界的支持向量机。

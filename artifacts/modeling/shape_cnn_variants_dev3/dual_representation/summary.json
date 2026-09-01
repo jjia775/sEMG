@@ -1,0 +1,6 @@
+{
+  "variant": "dual_representation",
+  "outer_folds": 3,
+  "mean_file_macro_f1": 0.36811542837477235,
+  "mean_file_balanced_accuracy": 0.39604377104377103
+}

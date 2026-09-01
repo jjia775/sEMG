@@ -1,0 +1,6 @@
+{
+  "variant": "multitask",
+  "outer_folds": 3,
+  "mean_file_macro_f1": 0.2853303802141012,
+  "mean_file_balanced_accuracy": 0.33754208754208753
+}

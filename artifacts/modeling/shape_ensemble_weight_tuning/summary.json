@@ -1,0 +1,45 @@
+{
+  "weight_order": [
+    "size_specific_cnn",
+    "size_specific_mixup_cnn",
+    "extra_trees"
+  ],
+  "selected_weights": [
+    0.0,
+    1.0,
+    0.0
+  ],
+  "selection_rule": "Maximize participant-mean Macro-F1 on P01-P06; break ties with participant-mean balanced accuracy.",
+  "development_p01_p06": {
+    "file_count": 210,
+    "accuracy": 0.40476190476190477,
+    "macro_f1": 0.405550454849884,
+    "balanced_accuracy": 0.40527478597072636,
+    "participant_mean_macro_f1": 0.3786935207437612,
+    "participant_mean_balanced_accuracy": 0.4086700336700337
+  },
+  "held_out_confirmation_p07_p15": {
+    "file_count": 324,
+    "accuracy": 0.4783950617283951,
+    "macro_f1": 0.45883508063138684,
+    "balanced_accuracy": 0.478395061728395,
+    "participant_mean_macro_f1": 0.44364694022557627,
+    "participant_mean_balanced_accuracy": 0.478395061728395
+  },
+  "descriptive_all_p01_p15": {
+    "file_count": 534,
+    "accuracy": 0.449438202247191,
+    "macro_f1": 0.44339717666273365,
+    "balanced_accuracy": 0.4488001523616048,
+    "participant_mean_macro_f1": 0.4176655724328502,
+    "participant_mean_balanced_accuracy": 0.4505050505050506
+  },
+  "equal_weight_confirmation_p07_p15": {
+    "file_count": 324,
+    "accuracy": 0.49074074074074076,
+    "macro_f1": 0.4721001803467895,
+    "balanced_accuracy": 0.49074074074074076,
+    "participant_mean_macro_f1": 0.45209276557857225,
+    "participant_mean_balanced_accuracy": 0.49074074074074076
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "protocol": "participant_grouped_5fold_12_train_3_test",
+  "folds": 1,
+  "file_count": 108,
+  "teacher": "3x size-specific MiniROCKET + MixUp CNN + Extra Trees",
+  "hard_weight": 0.6,
+  "temperatures": [
+    2.0,
+    3.0,
+    4.0
+  ],
+  "variants": {
+    "distilled": {
+      "accuracy": 0.42592592592592593,
+      "balanced_accuracy": 0.425925925925926,
+      "macro_f1": 0.42037899968934456,
+      "class_recall": [
+        0.5833333333333334,
+        0.3888888888888889,
+        0.3055555555555556
+      ],
+      "confusion_matrix": [
+        [
+          21,
+          12,
+          3
+        ],
+        [
+          17,
+          14,
+          5
+        ],
+        [
+          13,
+          12,
+          11
+        ]
+      ],
+      "sample_count": 108,
+      "participant_mean_accuracy": 0.4259259259259259,
+      "participant_mean_macro_f1": 0.4144101694932896,
+      "participant_mean_balanced_accuracy": 0.4259259259259259
+    },
+    "distilled_swa": {
+      "accuracy": 0.3888888888888889,
+      "balanced_accuracy": 0.3888888888888889,
+      "macro_f1": 0.3874274107925957,
+      "class_recall": [
+        0.3888888888888889,
+        0.4722222222222222,
+        0.3055555555555556
+      ],
+      "confusion_matrix": [
+        [
+          14,
+          16,
+          6
+        ],
+        [
+          14,
+          17,
+          5
+        ],
+        [
+          11,
+          14,
+          11
+        ]
+      ],
+      "sample_count": 108,
+      "participant_mean_accuracy": 0.3888888888888889,
+      "participant_mean_macro_f1": 0.37602947477201526,
+      "participant_mean_balanced_accuracy": 0.3888888888888889
+    }
+  }
+}

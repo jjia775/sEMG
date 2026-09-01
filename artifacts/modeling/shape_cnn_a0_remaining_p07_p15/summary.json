@@ -1,0 +1,58 @@
+{
+  "task": {
+    "name": "shape_cnn_ablation_a0",
+    "include_grip": "SPH",
+    "labels": [
+      "cuboid",
+      "cylinder",
+      "sphere"
+    ],
+    "include_segmentation_status": [
+      "pass",
+      "warning"
+    ]
+  },
+  "labels": [
+    "cuboid",
+    "cylinder",
+    "sphere"
+  ],
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "torch_version": "2.11.0+cu128",
+  "cuda_version": "12.8",
+  "window_count": 35376,
+  "file_count": 534,
+  "participant_count": 15,
+  "outer_folds_run": 9,
+  "mean_file_macro_f1": 0.3845254739184876,
+  "mean_file_balanced_accuracy": 0.4598765432098766,
+  "pooled_file_metrics": {
+    "accuracy": 0.45987654320987653,
+    "balanced_accuracy": 0.4598765432098766,
+    "macro_f1": 0.4544657560786593,
+    "class_recall": [
+      0.3055555555555556,
+      0.5,
+      0.5740740740740741
+    ],
+    "confusion_matrix": [
+      [
+        33,
+        50,
+        25
+      ],
+      [
+        27,
+        54,
+        27
+      ],
+      [
+        18,
+        28,
+        62
+      ]
+    ],
+    "sample_count": 324
+  }
+}

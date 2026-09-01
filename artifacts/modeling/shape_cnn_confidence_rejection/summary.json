@@ -1,0 +1,67 @@
+{
+  "source_predictions": "artifacts\\modeling\\shape_cnn_size_specific_heads_loso\\file_predictions.csv",
+  "file_count": 534,
+  "selection_note": "Descriptive OOF risk-coverage curve; threshold is ranked on all strict-LOSO OOF confidences.",
+  "coverage_metrics": [
+    {
+      "requested_coverage": 1.0,
+      "actual_coverage": 1.0,
+      "retained_files": 534,
+      "rejected_files": 0,
+      "confidence_threshold": 0.34432053565979004,
+      "accuracy": 0.44756554307116103,
+      "macro_f1": 0.44512126244761663,
+      "balanced_accuracy": 0.44731885898087015
+    },
+    {
+      "requested_coverage": 0.9,
+      "actual_coverage": 0.900749063670412,
+      "retained_files": 481,
+      "rejected_files": 53,
+      "confidence_threshold": 0.4128648340702057,
+      "accuracy": 0.4573804573804574,
+      "macro_f1": 0.45436704871541495,
+      "balanced_accuracy": 0.4578800760928643
+    },
+    {
+      "requested_coverage": 0.8,
+      "actual_coverage": 0.799625468164794,
+      "retained_files": 427,
+      "rejected_files": 107,
+      "confidence_threshold": 0.4586954414844513,
+      "accuracy": 0.47306791569086654,
+      "macro_f1": 0.46715043695380776,
+      "balanced_accuracy": 0.470275394095889
+    },
+    {
+      "requested_coverage": 0.7,
+      "actual_coverage": 0.700374531835206,
+      "retained_files": 374,
+      "rejected_files": 160,
+      "confidence_threshold": 0.514918863773346,
+      "accuracy": 0.47593582887700536,
+      "macro_f1": 0.4696988672733851,
+      "balanced_accuracy": 0.47319549314083414
+    },
+    {
+      "requested_coverage": 0.6,
+      "actual_coverage": 0.599250936329588,
+      "retained_files": 320,
+      "rejected_files": 214,
+      "confidence_threshold": 0.5581702589988708,
+      "accuracy": 0.5,
+      "macro_f1": 0.49196263117610334,
+      "balanced_accuracy": 0.493965766418265
+    },
+    {
+      "requested_coverage": 0.5,
+      "actual_coverage": 0.5,
+      "retained_files": 267,
+      "rejected_files": 267,
+      "confidence_threshold": 0.6030198335647583,
+      "accuracy": 0.5280898876404494,
+      "macro_f1": 0.5159441583685264,
+      "balanced_accuracy": 0.5183304017677245
+    }
+  ]
+}

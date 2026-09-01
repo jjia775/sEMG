@@ -1,0 +1,43 @@
+{
+  "evaluation": "strict_loso_few_shot_calibration",
+  "outer_folds": 9,
+  "seed": 20260829,
+  "shots": {
+    "1": {
+      "participant_mean_zero_accuracy": 0.48821548821548816,
+      "participant_mean_calibrated_accuracy": 0.5016835016835017,
+      "participant_mean_zero_macro_f1": 0.43739901123032576,
+      "participant_mean_calibrated_macro_f1": 0.4645409288031733,
+      "participant_mean_zero_balanced_accuracy": 0.48821548821548816,
+      "participant_mean_calibrated_balanced_accuracy": 0.5016835016835017,
+      "participant_mean_prototype_accuracy": 0.4444444444444444,
+      "participant_mean_prototype_macro_f1": 0.43256159597760724,
+      "participant_mean_prototype_balanced_accuracy": 0.4444444444444444,
+      "mean_evaluation_files_per_participant": 33.0
+    },
+    "2": {
+      "participant_mean_zero_accuracy": 0.48518518518518516,
+      "participant_mean_calibrated_accuracy": 0.5111111111111111,
+      "participant_mean_zero_macro_f1": 0.43537420101620455,
+      "participant_mean_calibrated_macro_f1": 0.47927195273839807,
+      "participant_mean_zero_balanced_accuracy": 0.48518518518518516,
+      "participant_mean_calibrated_balanced_accuracy": 0.5111111111111111,
+      "participant_mean_prototype_accuracy": 0.4740740740740741,
+      "participant_mean_prototype_macro_f1": 0.4531376922604103,
+      "participant_mean_prototype_balanced_accuracy": 0.4740740740740741,
+      "mean_evaluation_files_per_participant": 30.0
+    },
+    "3": {
+      "participant_mean_zero_accuracy": 0.48148148148148145,
+      "participant_mean_calibrated_accuracy": 0.5390946502057612,
+      "participant_mean_zero_macro_f1": 0.4324723643781839,
+      "participant_mean_calibrated_macro_f1": 0.5201440647612428,
+      "participant_mean_zero_balanced_accuracy": 0.48148148148148145,
+      "participant_mean_calibrated_balanced_accuracy": 0.5390946502057612,
+      "participant_mean_prototype_accuracy": 0.4938271604938272,
+      "participant_mean_prototype_macro_f1": 0.4823500324230068,
+      "participant_mean_prototype_balanced_accuracy": 0.4938271604938272,
+      "mean_evaluation_files_per_participant": 27.0
+    }
+  }
+}

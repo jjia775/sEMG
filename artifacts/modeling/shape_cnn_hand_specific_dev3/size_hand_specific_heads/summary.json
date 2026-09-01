@@ -1,0 +1,6 @@
+{
+  "variant": "size_hand_specific_heads",
+  "outer_folds": 3,
+  "mean_file_macro_f1": 0.3519184277354212,
+  "mean_file_balanced_accuracy": 0.39520202020202017
+}

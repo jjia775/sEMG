@@ -1,0 +1,6 @@
+{
+  "variant": "size_hand_embedding",
+  "outer_folds": 3,
+  "mean_file_macro_f1": 0.2648212856171778,
+  "mean_file_balanced_accuracy": 0.3249158249158249
+}

@@ -1,0 +1,6 @@
+{
+  "variant": "size_specific_mixup",
+  "outer_folds": 9,
+  "mean_file_macro_f1": 0.44364694022557627,
+  "mean_file_balanced_accuracy": 0.478395061728395
+}

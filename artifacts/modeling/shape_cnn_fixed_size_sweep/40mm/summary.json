@@ -1,0 +1,61 @@
+{
+  "task": {
+    "name": "shape_three_class_sph_fixed_40mm",
+    "include_grip": "SPH",
+    "include_sizes_mm": [
+      40
+    ],
+    "labels": [
+      "cuboid",
+      "cylinder",
+      "sphere"
+    ],
+    "include_segmentation_status": [
+      "pass",
+      "warning"
+    ]
+  },
+  "labels": [
+    "cuboid",
+    "cylinder",
+    "sphere"
+  ],
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "torch_version": "2.11.0+cu128",
+  "cuda_version": "12.8",
+  "window_count": 5899,
+  "file_count": 89,
+  "participant_count": 15,
+  "outer_folds_run": 15,
+  "mean_file_macro_f1": 0.41470899470899475,
+  "mean_file_balanced_accuracy": 0.5111111111111111,
+  "pooled_file_metrics": {
+    "accuracy": 0.5056179775280899,
+    "balanced_accuracy": 0.503448275862069,
+    "macro_f1": 0.4967690239867659,
+    "class_recall": [
+      0.5666666666666667,
+      0.3103448275862069,
+      0.6333333333333333
+    ],
+    "confusion_matrix": [
+      [
+        17,
+        8,
+        5
+      ],
+      [
+        12,
+        9,
+        8
+      ],
+      [
+        5,
+        6,
+        19
+      ]
+    ],
+    "sample_count": 89
+  }
+}

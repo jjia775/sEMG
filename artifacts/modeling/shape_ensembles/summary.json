@@ -1,0 +1,122 @@
+{
+  "cnn500_extra_trees_equal": {
+    "file_count": 534,
+    "accuracy": 0.44756554307116103,
+    "macro_f1": 0.4432163267688966,
+    "balanced_accuracy": 0.44719189097680717,
+    "participant_mean_macro_f1": 0.41164174261677056,
+    "participant_mean_balanced_accuracy": 0.4495791245791246,
+    "class_recall": [
+      0.37988826815642457,
+      0.3806818181818182,
+      0.5810055865921788
+    ],
+    "confusion_matrix": [
+      [
+        68,
+        55,
+        56
+      ],
+      [
+        56,
+        67,
+        53
+      ],
+      [
+        42,
+        33,
+        104
+      ]
+    ]
+  },
+  "cnn250_500_1000_extra_trees_equal": {
+    "file_count": 534,
+    "accuracy": 0.43258426966292135,
+    "macro_f1": 0.42535706755820607,
+    "balanced_accuracy": 0.43191340782122906,
+    "participant_mean_macro_f1": 0.40096491746339197,
+    "participant_mean_balanced_accuracy": 0.43493265993266,
+    "class_recall": [
+      0.4022346368715084,
+      0.3125,
+      0.5810055865921788
+    ],
+    "confusion_matrix": [
+      [
+        72,
+        49,
+        58
+      ],
+      [
+        54,
+        55,
+        67
+      ],
+      [
+        45,
+        30,
+        104
+      ]
+    ]
+  },
+  "cnn500_mixup_equal": {
+    "file_count": 534,
+    "accuracy": 0.43820224719101125,
+    "macro_f1": 0.4336078211854884,
+    "balanced_accuracy": 0.43778567800914164,
+    "participant_mean_macro_f1": 0.3976743256835849,
+    "participant_mean_balanced_accuracy": 0.4401515151515152,
+    "class_recall": [
+      0.37988826815642457,
+      0.36363636363636365,
+      0.5698324022346368
+    ],
+    "confusion_matrix": [
+      [
+        68,
+        55,
+        56
+      ],
+      [
+        54,
+        64,
+        58
+      ],
+      [
+        41,
+        36,
+        102
+      ]
+    ]
+  },
+  "cnn500_mixup_extra_trees_equal": {
+    "file_count": 534,
+    "accuracy": 0.45880149812734083,
+    "macro_f1": 0.4534368807227051,
+    "balanced_accuracy": 0.45823810733028614,
+    "participant_mean_macro_f1": 0.41917123651828836,
+    "participant_mean_balanced_accuracy": 0.4605218855218856,
+    "class_recall": [
+      0.41899441340782123,
+      0.35795454545454547,
+      0.5977653631284916
+    ],
+    "confusion_matrix": [
+      [
+        75,
+        48,
+        56
+      ],
+      [
+        57,
+        63,
+        56
+      ],
+      [
+        45,
+        27,
+        107
+      ]
+    ]
+  }
+}

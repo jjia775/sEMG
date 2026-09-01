@@ -1,0 +1,7 @@
+{
+  "variant": "size_specific_mixup",
+  "seed": 20260830,
+  "outer_folds": 3,
+  "mean_file_macro_f1": 0.35465077874597933,
+  "mean_file_balanced_accuracy": 0.3783670033670034
+}

@@ -1,0 +1,6 @@
+{
+  "variant": "phase_dual",
+  "outer_folds": 15,
+  "mean_file_macro_f1": 0.3848736597526556,
+  "mean_file_balanced_accuracy": 0.43787878787878787
+}

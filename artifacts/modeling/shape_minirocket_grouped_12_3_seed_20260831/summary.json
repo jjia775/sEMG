@@ -1,0 +1,41 @@
+{
+  "protocol": "participant_grouped_5fold_12_train_3_test",
+  "n_kernels": 5000,
+  "training_seed": 20260831,
+  "folds": 5,
+  "window_count": 35376,
+  "file_count": 534,
+  "variants": {
+    "size_specific": {
+      "accuracy": 0.46254681647940077,
+      "balanced_accuracy": 0.46218469612324364,
+      "macro_f1": 0.46151762867305396,
+      "class_recall": [
+        0.44692737430167595,
+        0.3977272727272727,
+        0.5418994413407822
+      ],
+      "confusion_matrix": [
+        [
+          80,
+          55,
+          44
+        ],
+        [
+          63,
+          70,
+          43
+        ],
+        [
+          42,
+          40,
+          97
+        ]
+      ],
+      "sample_count": 534,
+      "participant_mean_accuracy": 0.4622085680150197,
+      "participant_mean_macro_f1": 0.44384444360730885,
+      "participant_mean_balanced_accuracy": 0.46262626262626266
+    }
+  }
+}

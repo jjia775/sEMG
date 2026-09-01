@@ -1,0 +1,6 @@
+{
+  "variant": "feature_fusion",
+  "outer_folds": 3,
+  "mean_file_macro_f1": 0.312192118226601,
+  "mean_file_balanced_accuracy": 0.37121212121212116
+}

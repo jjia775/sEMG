@@ -1,0 +1,7 @@
+{
+  "variant": "file_ssl_pretrain",
+  "seed": 20260829,
+  "outer_folds": 3,
+  "mean_file_macro_f1": 0.3793759730403205,
+  "mean_file_balanced_accuracy": 0.40993265993265987
+}

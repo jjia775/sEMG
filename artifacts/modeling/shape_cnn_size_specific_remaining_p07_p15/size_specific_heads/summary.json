@@ -1,0 +1,6 @@
+{
+  "variant": "size_specific_heads",
+  "outer_folds": 9,
+  "mean_file_macro_f1": 0.44825848629298876,
+  "mean_file_balanced_accuracy": 0.48148148148148157
+}

@@ -1,0 +1,8 @@
+[
+  {
+    "variant": "size_group_experts",
+    "outer_folds": 15,
+    "mean_file_macro_f1": 0.3867962160191831,
+    "mean_file_balanced_accuracy": 0.42878787878787883
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "variant": "size_hand_film",
+  "outer_folds": 3,
+  "mean_file_macro_f1": 0.367537027789332,
+  "mean_file_balanced_accuracy": 0.41750841750841755
+}

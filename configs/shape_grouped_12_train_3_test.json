@@ -1,0 +1,12 @@
+{
+  "protocol": "participant_grouped_5fold_12_train_3_test",
+  "random_seed": 20260830,
+  "selection_rule": "Shuffle the 15 sorted participant IDs once with NumPy default_rng(20260830), then split into five consecutive groups of three.",
+  "folds": [
+    {"fold": 1, "test_participants": ["P01", "P02", "P08"]},
+    {"fold": 2, "test_participants": ["P12", "P11", "P03"]},
+    {"fold": 3, "test_participants": ["P05", "P13", "P04"]},
+    {"fold": 4, "test_participants": ["P15", "P10", "P06"]},
+    {"fold": 5, "test_participants": ["P14", "P07", "P09"]}
+  ]
+}

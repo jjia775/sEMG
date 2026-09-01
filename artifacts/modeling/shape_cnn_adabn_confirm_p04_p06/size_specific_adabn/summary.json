@@ -1,0 +1,6 @@
+{
+  "variant": "size_specific_adabn",
+  "outer_folds": 3,
+  "mean_file_macro_f1": 0.31600307380101694,
+  "mean_file_balanced_accuracy": 0.3476430976430976
+}

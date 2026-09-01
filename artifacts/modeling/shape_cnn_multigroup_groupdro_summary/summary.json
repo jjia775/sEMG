@@ -1,0 +1,76 @@
+{
+  "protocol": "participant_grouped_5fold_12_train_3_test",
+  "file_count": 534,
+  "participant_count": 15,
+  "fold_count": 5,
+  "seeds": [
+    20260830,
+    20260831,
+    20260832
+  ],
+  "baseline_size_specific_mixup_cnn": {
+    "accuracy": 0.4307116104868914,
+    "macro_f1": 0.4218214417549966,
+    "balanced_accuracy": 0.42979727442017945
+  },
+  "seed_results": [
+    {
+      "seed": 20260830,
+      "accuracy": 0.4550561797752809,
+      "macro_f1": 0.45391368967543017,
+      "balanced_accuracy": 0.4548946165566277,
+      "cuboid_recall": 0.41899441340782123,
+      "cylinder_recall": 0.42613636363636365,
+      "sphere_recall": 0.5195530726256983,
+      "selected_epochs": "18,5,37,9,31"
+    },
+    {
+      "seed": 20260831,
+      "accuracy": 0.4307116104868914,
+      "macro_f1": 0.4304903144066949,
+      "balanced_accuracy": 0.43046385644151003,
+      "cuboid_recall": 0.43575418994413406,
+      "cylinder_recall": 0.38636363636363635,
+      "sphere_recall": 0.4692737430167598,
+      "selected_epochs": "30,12,13,23,30"
+    },
+    {
+      "seed": 20260832,
+      "accuracy": 0.44569288389513106,
+      "macro_f1": 0.43865765228987064,
+      "balanced_accuracy": 0.44507575757575757,
+      "cuboid_recall": 0.39664804469273746,
+      "cylinder_recall": 0.3352272727272727,
+      "sphere_recall": 0.6033519553072626,
+      "selected_epochs": "14,30,9,7,21"
+    }
+  ],
+  "three_seed_mean": {
+    "accuracy": 0.44382022471910115,
+    "macro_f1": 0.44102055212399854,
+    "balanced_accuracy": 0.44347807685796514
+  },
+  "three_seed_population_std": {
+    "accuracy": 0.010026453435835837,
+    "macro_f1": 0.009707423240819068,
+    "balanced_accuracy": 0.010037594257178383
+  },
+  "delta_from_baseline": {
+    "accuracy": 0.01310861423220977,
+    "macro_f1": 0.01919911036900196,
+    "balanced_accuracy": 0.013680802437785688
+  },
+  "three_seed_class_recall_mean": {
+    "cuboid": 0.4171322160148976,
+    "cylinder": 0.38257575757575757,
+    "sphere": 0.5307262569832402
+  },
+  "three_seed_class_recall_population_std": {
+    "cuboid": 0.016019227685368002,
+    "cylinder": 0.03721000512194793,
+    "sphere": 0.05530444098665736
+  },
+  "acceptance_rule": "mean Accuracy +0.5 pp or mean Macro-F1 +1.0 pp versus the original MixUp CNN",
+  "accepted": true,
+  "prediction_universe_validated": true
+}

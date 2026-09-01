@@ -1,0 +1,32 @@
+{
+  "participant_mean_macro_f1": 0.3787441140760429,
+  "participant_mean_balanced_accuracy": 0.4124579124579124,
+  "participant_mean_accuracy": 0.41164533196791264,
+  "pooled": {
+    "accuracy": 0.41198501872659177,
+    "macro_f1": 0.407794051301601,
+    "balanced_accuracy": 0.4117466565092263,
+    "class_recall": [
+      0.329608938547486,
+      0.3693181818181818,
+      0.5363128491620112
+    ],
+    "confusion_matrix": [
+      [
+        59,
+        66,
+        54
+      ],
+      [
+        49,
+        65,
+        62
+      ],
+      [
+        39,
+        44,
+        96
+      ]
+    ]
+  }
+}
