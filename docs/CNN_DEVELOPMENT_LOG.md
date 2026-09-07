@@ -376,3 +376,107 @@
 - shape为名义类别，不存在有意义的线性顺序；图中的0/1/2只用于显示spread，不报告线性回归指标。
 - 完整分析见`docs/reports/phase_20_shape_groupdro_confusion_distribution.md`。
 - 按无序分类任务重新生成推荐四面板图：归一化混淆矩阵、三输出概率分布、one-vs-rest ROC和参与者×类别Recall热力图；原0/1/2对角spread仅保留为说明性产物。
+
+### 2026-09-02：Participant GroupDRO第一轮嵌套调参
+
+- 保持相同534个`SPH`文件、固定5个12人训练/3人测试fold和种子20260830；外部测试参与者不参与选参。
+- 在每个外层训练集内使用3折参与者互斥验证，搜索GroupDRO rate `{0.003, 0.01, 0.03}`与MixUp alpha `{0.1, 0.2, 0.4}`的9种组合，并联合选择epoch。
+- 调参结果为Accuracy 44.01%、Macro-F1 43.20%、BAcc 43.92%，低于固定参数GroupDRO基线45.51%/45.39%/45.49%。
+- cuboid和sphere recall分别提高7.26和2.79 pp，但cylinder recall下降14.77 pp至27.84%，是总体退化主因。
+- 五折选择了四种不同组合，内部选择得分未显示与外部Macro-F1正相关；小样本内层验证对参与者组合较敏感。
+- 未达到Accuracy `+0.5 pp`或Macro-F1 `+1.0 pp`的继续门槛，因此停止学习率、weight decay、dropout第二轮搜索及多种子扩展。
+- 固定参数GroupDRO继续作为首选单CNN训练方法；完整记录见`docs/reports/phase_24_shape_groupdro_hyperparameter_tuning.md`。
+
+### 2026-09-04：参与者×左右手独立CNN
+
+- 将15名参与者的左右手完全拆开，形成30个独立任务；每组按文件执行5折80%/20%，共训练150个评估CNN。
+- 同一文件窗口不跨训练与测试；采用共享size-embedding CNN、固定20 epochs，不使用在单人单手场景中无意义的GroupDRO。
+- 文件级pooled Accuracy 65.73%、Macro-F1 65.76%、Balanced Accuracy 65.76%。
+- 相对原参与者独立但双手合并CNN的56.55%/56.64%/56.52%，分别提高9.18/9.12/9.23 pp。
+- 左手Accuracy 69.14%，右手62.26%；左右手配对检验`p=0.209`，不足以断言左手普遍更容易。
+- 15名参与者中11名提高、4名下降；参与者配对Accuracy提升Wilcoxon `p=0.00585`，相同534文件exact McNemar `p=0.000202`。
+- 拆手后cylinder Recall提高到70.45%，cuboid以56.42%成为主要短板；说明手侧域差异是重要误差来源，但不能解释P12等困难参与者的全部问题。
+- 该结果需要目标参与者每只手约80%的标注数据，属于强个性化模型，不是零校准性能。完整记录见`docs/reports/phase_25_shape_participant_hand_specific_cnn.md`。
+
+### 2026-09-04：参与者×手CNN全量过拟合审计
+
+- 534个测试预测对应534个唯一文件，无重复；文件先划分再展开窗口，没有发现同文件窗口泄漏。
+- 20 epochs首种子训练文件Accuracy 93.26%、测试65.73%，差距27.53 pp；150折中69.33%的模型训练文件Accuracy达到100%。
+- 5/20/40/80 epochs测试Accuracy为56.37%/65.73%/68.91%/71.16%，训练Accuracy为80.20%/93.26%/95.88%/96.86%。
+- 确认小样本容量过拟合存在，但截至80 epochs没有出现测试性能随训练轮数增加而下降，因此20 epochs并非已证实的训练过度点。
+- 20 epochs三种子Accuracy均值66.29%±0.68%，Macro-F1 66.36%±0.72%，训练—测试差距均值26.94%±0.61%；结果和过拟合现象均稳定。
+- 29/30个参与者×手组合在同一日期采集，采集跨度中位数约33分钟，无法验证跨天重新佩戴电极后的泛化。
+- 完整审计见`docs/reports/phase_26_shape_participant_hand_overfitting_audit.md`。
+
+### 2026-09-04：80 epochs三随机种子复验
+
+- 在不改变534个文件、30个参与者×手任务、文件级5折80%/20%或模型结构的前提下，将训练轮数固定为80，并运行种子20260829/30/31。
+- 三个种子的测试Accuracy为71.16%/71.54%/71.91%，均值71.54%±0.37%；Macro-F1均值71.50%±0.37%。
+- 相对各自同种子20-epoch结果，Accuracy分别提高5.43/4.49/5.81 pp，平均提高5.24±0.68 pp，没有随机种子下降。
+- 80 epochs平均训练Accuracy为96.38%，训练—测试差距仍有24.84±0.95 pp，因此小样本过拟合依旧明确；但差距小于20 epochs的26.94 pp，没有证据表明训练到80轮加重了测试泛化问题。
+- 文件级成对比较的精确McNemar p值为0.018/0.053/0.009；提升方向一致，第二个种子单独看略高于0.05。
+- 80 epochs可作为当前同session个性化协议的新候选设置，但最初由首种子epoch趋势选出，且没有跨session外部验证，不能解释为完全无偏的最终部署性能。
+
+### 2026-09-04：P00原始数据处理与左右手单次训练
+
+- 更正参与者为原始数据中的真实`P00`；该参与者原本标记为pilot，未进入正式P01–P15分段和建模。
+- 独立处理60个HDF5：全部可读且无NaN/Inf/恒定通道；常规QC warning仅因ChannelName为空。
+- 通过与正式数据相同的逻辑通道`5/7/13/15`，显式恢复为EDC/FCR/FDS/FCU顺序。滤波后谐波噪声、量程和hold/rest分离均通过阈值。
+- 生成300个周期；shape任务所用36个SPH文件、180个周期全部pass，共2,501个500 ms窗口。
+- 左右手分别训练一次80 epochs CNN：左手15/3文件划分，测试Accuracy 33.33%、Macro-F1 16.67%；右手14/4划分，Accuracy 75.00%、Macro-F1 77.78%。
+- 合并7个测试文件Accuracy 57.14%、Macro-F1 55.56%；两手训练Accuracy均为100%，左手明显过拟合。
+- 单次测试集很小，结果只能描述本次划分；完整记录见`docs/reports/phase_28_shape_P00_raw_processing_single_split.md`。
+
+### 2026-09-07：P16＋P17训练、P00测试的跨session CNN
+
+- 确认P16、P17、P00是同一名真实参与者的三个采集session；P16/P17采集日期分别为2026-08-31和2026-09-04，P00为2026-06-29。
+- 数据目录检查发现`Data/Bipolar/P16`中嵌套了一套P16和一套P17副本；合计120个多余路径。训练manifest只使用规范P16/P17各60文件，未删除原始副本。
+- P16/P17规范数据共120文件全部通过QC；本次使用的72个训练SPH文件和36个P00测试SPH文件全部通过分段。
+- 左右手分别训练size-embedding CNN，P16＋P17共36文件/手训练，P00共18文件/手完整留出测试；归一化仅使用训练session，固定80 epochs。
+- 三种子合并Accuracy为38.89%/38.89%/30.56%，均值36.11%±4.81%；Macro-F1均值31.50%±2.52%。
+- 最好单次seed 20260908为Accuracy 38.89%、Macro-F1 34.26%；cuboid/cylinder/sphere Recall为41.67%/8.33%/66.67%，cylinder跨session迁移几乎失败。
+- 左手训练Accuracy始终100%而测试均值40.74%，右手训练Accuracy在41.67%–86.11%之间波动，分别表现出跨session过拟合与优化不稳定。
+- 信号QC未发现坏文件；预处理后通道RMS在三个session之间存在明显漂移，结果主要指向重新佩戴电极后的session domain shift。
+- 完整记录见`docs/reports/phase_29_P16_P17_train_P00_cross_session_shape.md`。
+
+### 2026-09-07：跨session early stopping
+
+- 为P16＋P17 → P00实验加入双向跨session早停：P16训练/P17验证与P17训练/P16验证，使用两方向文件级Macro-F1均值选epoch；P00完全不参与选择。
+- 最小选择epoch为5、patience为10、min delta为1e-4、最大上限80 epochs；选好epoch后用完整P16＋P17从头训练最终模型。
+- 三种子左手选出8–18 epochs，右手6–15 epochs；早停均在16–28 epochs触发。
+- 测试Accuracy为33.33%/36.11%/36.11%，均值35.19%±1.60%；Macro-F1均值30.02%±1.94%。
+- 相对固定80 epochs，Accuracy下降0.93 pp、Macro-F1下降1.48 pp；训练—测试Accuracy差距由46.30 pp降至25.46 pp。
+- 差距缩小主要来自训练Accuracy下降，属于偏保守早停/欠拟合，而非P00泛化改善；早停实现保留，但当前不替换固定80 epochs性能基线。
+- 完整记录见`docs/reports/phase_30_P16_P17_cross_session_early_stopping.md`。
+
+### 2026-09-07：跨session优化方案逐项测试
+
+- 在固定P16＋P17训练、P00测试、左右手独立和三随机种子协议下，依次测试输入归一化、session增强、平衡采样、GroupNorm、小模型正则化、经典模型、MiniROCKET、CORAL和群体预训练。
+- 逐通道Robust Scaling是主要突破：Accuracy由36.11%±4.81%提高到49.07%±1.60%，Macro-F1由31.50%提高到40.62%。
+- Robust＋GroupNorm进一步达到Accuracy 50.00%±2.78%、Macro-F1 41.31%±4.62%，成为当前Accuracy最佳方案；单次最高52.78%仅作为观测上限。
+- 联合RMS、逐通道RMS、强session增强、带放回平衡采样、半宽正则化CNN和CORAL均下降，不保留。
+- 五类手工特征经典模型最佳仅38.89%；MiniROCKET shared稳定为47.22%，size-specific Macro-F1为43.13%±7.06%，可作为类别均衡备选。
+- P01–P15预训练后P16/P17微调为46.30%±1.60%，未超过从头训练；cylinder仍失败。
+- Robust＋GroupNorm早停出现55.56%单次高分，但三种子均值47.22%±10.02%，波动过大，不保留。
+- 当前最佳CNN的平均Recall为cuboid 19.44%、cylinder 33.33%、sphere 97.22%；50% Accuracy主要由sphere贡献，仍未实现稳定三类分离。
+- P00已被反复用于方案比较，后续应视为开发测试集；严谨的下一步是冻结方案并采集P18作为一次性最终测试。
+- 完整记录见`docs/reports/phase_31_cross_session_sequential_optimization.md`。
+
+### 2026-09-07：P00＋P16训练、P17测试
+
+- 使用当前最佳逐通道Robust＋GroupNorm size-embedding CNN，左右手独立、固定80 epochs，完成三个随机种子。
+- 合并Accuracy为55.56%/55.56%/63.89%，均值58.33%±4.81%；Macro-F1为47.89%±3.49%。
+- 左手Accuracy 59.26%±3.21%，右手57.41%±8.49%；训练Accuracy分别为92.59%和88.89%。
+- 三种子平均cuboid/cylinder/sphere Recall为0.00%/88.89%/86.11%；三个模型均完全不预测cuboid。
+- 相比P16＋P17→P00，Accuracy提高8.33 pp、Macro-F1提高6.58 pp，但提升来自cylinder，不能解释为三类整体改善。
+- P17全部文件此前已通过QC/分段；目前更像shape相关的session shift，而非文件损坏。
+- 完整记录见`docs/reports/phase_32_P00_P16_train_P17_cross_session_shape.md`。
+
+### 2026-09-07：P00 / P16 / P17跨session数据可视化
+
+- 对同一人的三个session采用相同SPH清洗结果，以文件内稳定抓握窗口的80特征中位数作为统计单位，共108个严格配对文件。
+- 相同hand×shape×size条件留一验证的session识别Accuracy达到97.22%，而两session训练、一session测试的线性shape诊断仅46.30%。
+- 同shape跨session特征距离中位数为8.462，同session跨shape为6.048；session距离是shape距离的1.40倍。
+- 绝对幅值、通道比例/相关性、频谱和时间事件特征单独识别session均达到81.48%–96.30%，证明偏移不是简单统一增益。
+- P17-cuboid在历史session质心中最接近P16-cylinder，但受强session shift影响，不能据此单独判定标签错误。
+- 结论：跨session域偏移已得到定量确认，是当前shape准确率的主要瓶颈；详细报告见`docs/reports/phase_33_P00_P16_P17_cross_session_data_visualization.md`。

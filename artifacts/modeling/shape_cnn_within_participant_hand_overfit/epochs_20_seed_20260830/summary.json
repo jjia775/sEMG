@@ -1,0 +1,115 @@
+{
+  "evaluation": "within_participant_hand_file_level_5fold_cv",
+  "variant": "size_embedding",
+  "outer_development_fraction": 0.8,
+  "outer_test_fraction": 0.2,
+  "participant_count": 15,
+  "participant_hand_group_count": 30,
+  "file_count": 534,
+  "fold_count": 5,
+  "epochs": 20,
+  "participant_hand_mean_accuracy": 0.6716105245517011,
+  "participant_hand_mean_macro_f1": 0.6664705120587473,
+  "participant_hand_mean_balanced_accuracy": 0.6725925925925927,
+  "weighted_training_file_metrics": {
+    "accuracy": 0.9400749063670412,
+    "macro_f1": 0.9310548907696363,
+    "balanced_accuracy": 0.9396769662921348
+  },
+  "training_test_gap": {
+    "accuracy": 0.2696629213483146,
+    "macro_f1": 0.25945108197835287,
+    "balanced_accuracy": 0.269169517502563
+  },
+  "hand_results": [
+    {
+      "hand": "L",
+      "file_count": 269,
+      "accuracy": 0.6579925650557621,
+      "balanced_accuracy": 0.6578443612151478,
+      "macro_f1": 0.6588578772385661,
+      "class_recall": [
+        0.6666666666666666,
+        0.6888888888888889,
+        0.6179775280898876
+      ],
+      "confusion_matrix": [
+        [
+          60,
+          21,
+          9
+        ],
+        [
+          17,
+          62,
+          11
+        ],
+        [
+          13,
+          21,
+          55
+        ]
+      ],
+      "sample_count": 269
+    },
+    {
+      "hand": "R",
+      "file_count": 265,
+      "accuracy": 0.6830188679245283,
+      "balanced_accuracy": 0.682864442702436,
+      "macro_f1": 0.6842253700057168,
+      "class_recall": [
+        0.6292134831460674,
+        0.686046511627907,
+        0.7333333333333333
+      ],
+      "confusion_matrix": [
+        [
+          56,
+          21,
+          12
+        ],
+        [
+          22,
+          59,
+          5
+        ],
+        [
+          15,
+          9,
+          66
+        ]
+      ],
+      "sample_count": 265
+    }
+  ],
+  "pooled": {
+    "accuracy": 0.6704119850187266,
+    "balanced_accuracy": 0.6705074487895718,
+    "macro_f1": 0.6716038087912835,
+    "class_recall": [
+      0.6480446927374302,
+      0.6875,
+      0.6759776536312849
+    ],
+    "confusion_matrix": [
+      [
+        116,
+        42,
+        21
+      ],
+      [
+        39,
+        121,
+        16
+      ],
+      [
+        28,
+        30,
+        121
+      ]
+    ],
+    "sample_count": 534
+  },
+  "seed": 20260830
+}

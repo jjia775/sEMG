@@ -1,0 +1,7 @@
+target,reference,distance
+P17-cuboid,P16-cylinder,3.703622488844736
+P17-cuboid,P16-sphere,4.13745045759259
+P17-cuboid,P16-cuboid,4.343312722530476
+P17-cuboid,P00-cuboid,5.367735640444954
+P17-cuboid,P00-cylinder,5.456662484178435
+P17-cuboid,P00-sphere,5.9678718608559596

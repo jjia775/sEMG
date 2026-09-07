@@ -1,0 +1,16 @@
+feature,session_median_range_robust_scaled
+FCU__bandpower_20_60_rel,1.5877346845967635
+FCU__median_frequency_hz,1.5
+FDS__bandpower_60_150_rel,1.278860216561064
+FDS__waveform_length_uv,1.2188699005347787
+FCU__bandpower_60_150_rel,1.1569531131702648
+pair__FCR_FCU__log_rms_ratio,1.1068317624485324
+FCU__spectral_entropy,1.0657773056087292
+FCU__zero_crossing_rate,1.0606060606060637
+FCU__waveform_length_uv,1.0061065184214926
+FCU__willison_rate,1.0
+pair__FCR_FCU__correlation,0.9977843697890395
+pair__FCR_FDS__correlation,0.9849676364689344
+FCU__mean_frequency_hz,0.9684402227536102
+FCU__bandpower_150_250_rel,0.9592144908343674
+EDC__bandpower_20_60_rel,0.9576069255646037

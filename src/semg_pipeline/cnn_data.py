@@ -173,6 +173,7 @@ def materialize_windows(
     preprocessing_config_path: Path,
     expected_channels: tuple[str, ...],
     apply_notch: bool,
+    unnamed_logical_channels: tuple[int, ...] | None = None,
 ) -> tuple[np.ndarray, np.ndarray]:
     _, preprocessing_config = load_preprocessing_config(preprocessing_config_path)
     selected = [int(index) for index in indices]
@@ -186,7 +187,12 @@ def materialize_windows(
     for file_rows in grouped.values():
         first = file_rows[0][1]
         samples, metadata = load_recording(project_root / first.relative_path)
-        if metadata.channel_names != expected_channels:
+        unnamed_mapping_matches = (
+            unnamed_logical_channels is not None
+            and metadata.channel_names == tuple("" for _ in expected_channels)
+            and metadata.logical_channels == unnamed_logical_channels
+        )
+        if metadata.channel_names != expected_channels and not unnamed_mapping_matches:
             raise ValueError(f"Channel mismatch in {first.relative_path}: {metadata.channel_names}")
         processed = preprocess(samples, preprocessing_config, apply_notch=apply_notch)
         for output_position, record in file_rows:
@@ -220,3 +226,28 @@ def apply_window_joint_rms_normalization(x: np.ndarray, epsilon: float = 1e-6) -
     if np.any(rms <= epsilon) or not np.isfinite(rms).all():
         raise ValueError("Invalid joint RMS encountered during window normalization")
     return (x / rms.astype(np.float32)).astype(np.float32, copy=False)
+
+
+def apply_window_channel_rms_normalization(x: np.ndarray, epsilon: float = 1e-6) -> np.ndarray:
+    """Scale every channel in every window to unit RMS."""
+    if x.ndim != 3:
+        raise ValueError(f"Expected [window, channel, time], got {x.shape}")
+    rms = np.sqrt(np.mean(np.square(x), axis=2, keepdims=True, dtype=np.float64))
+    if np.any(rms <= epsilon) or not np.isfinite(rms).all():
+        raise ValueError("Invalid channel RMS encountered during window normalization")
+    return (x / rms.astype(np.float32)).astype(np.float32, copy=False)
+
+
+def apply_window_channel_robust_normalization(
+    x: np.ndarray, epsilon: float = 1e-6
+) -> np.ndarray:
+    """Median-center and IQR-scale every channel in every window."""
+    if x.ndim != 3:
+        raise ValueError(f"Expected [window, channel, time], got {x.shape}")
+    median = np.median(x, axis=2, keepdims=True)
+    q25 = np.quantile(x, 0.25, axis=2, keepdims=True)
+    q75 = np.quantile(x, 0.75, axis=2, keepdims=True)
+    scale = q75 - q25
+    if np.any(scale <= epsilon) or not np.isfinite(median).all() or not np.isfinite(scale).all():
+        raise ValueError("Invalid channel IQR encountered during window normalization")
+    return ((x - median) / scale).astype(np.float32, copy=False)

@@ -1,0 +1,83 @@
+{
+  "evaluation": "cross_session_hand_specific_train_sessions_test_session",
+  "train_participants_as_sessions": [
+    "P16",
+    "P17"
+  ],
+  "test_participant_as_session": "P00",
+  "same_physical_participant": true,
+  "variant": "size_embedding",
+  "maximum_epochs": 80,
+  "early_stopping": {
+    "validation": "bidirectional_leave_one_training_session_out_mean_macro_f1",
+    "minimum_selection_epoch": 5,
+    "patience": 10,
+    "minimum_delta": 0.0001,
+    "test_session_used_for_selection": false
+  },
+  "seed": 20260907,
+  "train_file_count": 72,
+  "test_file_count": 36,
+  "hand_results": [
+    {
+      "hand": "L",
+      "train_participants": "P16+P17",
+      "test_participant": "P00",
+      "train_files": 36,
+      "test_files": 18,
+      "train_accuracy": 0.75,
+      "train_macro_f1": 0.7090909090909091,
+      "selected_epoch": 18,
+      "early_stopped_epoch": 28,
+      "best_cross_session_validation_macro_f1": 0.5351037851037851,
+      "accuracy": 0.4444444444444444,
+      "macro_f1": 0.36309523809523814,
+      "balanced_accuracy": 0.4444444444444445,
+      "accuracy_gap": 0.3055555555555556
+    },
+    {
+      "hand": "R",
+      "train_participants": "P16+P17",
+      "test_participant": "P00",
+      "train_files": 36,
+      "test_files": 18,
+      "train_accuracy": 0.3888888888888889,
+      "train_macro_f1": 0.2691511387163561,
+      "selected_epoch": 15,
+      "early_stopped_epoch": 25,
+      "best_cross_session_validation_macro_f1": 0.5007936507936508,
+      "accuracy": 0.2222222222222222,
+      "macro_f1": 0.12121212121212122,
+      "balanced_accuracy": 0.2222222222222222,
+      "accuracy_gap": 0.16666666666666669
+    }
+  ],
+  "pooled": {
+    "accuracy": 0.3333333333333333,
+    "balanced_accuracy": 0.3333333333333333,
+    "macro_f1": 0.2894736842105263,
+    "class_recall": [
+      0.4166666666666667,
+      0.5833333333333334,
+      0.0
+    ],
+    "confusion_matrix": [
+      [
+        5,
+        7,
+        0
+      ],
+      [
+        3,
+        7,
+        2
+      ],
+      [
+        0,
+        12,
+        0
+      ]
+    ],
+    "sample_count": 36
+  }
+}

@@ -9,6 +9,8 @@ import numpy as np
 from src.semg_pipeline.cnn_data import (
     WindowRecord,
     apply_channel_normalization,
+    apply_window_channel_rms_normalization,
+    apply_window_channel_robust_normalization,
     apply_window_joint_rms_normalization,
     choose_validation_participants,
     fit_channel_normalization,
@@ -18,9 +20,22 @@ from src.semg_pipeline.cnn_data import (
     participant_group_folds,
 )
 from src.semg_pipeline.run_shape_within_participant_cv import _condition_balanced_test_folds
+from src.semg_pipeline.run_shape_within_participant_hand_cv import _balanced_shape_test_folds
 
 
 class CNNDataTests(unittest.TestCase):
+    def test_participant_hand_folds_cover_files_and_retain_shapes(self) -> None:
+        shapes = np.repeat(np.arange(3), 6)
+        sizes = np.tile(np.arange(6), 3)
+        folds = _balanced_shape_test_folds(shapes, sizes, seed=17, fold_count=5)
+        combined = np.concatenate(folds)
+        self.assertEqual(sorted(combined.tolist()), list(range(18)))
+        self.assertEqual(len(np.unique(combined)), 18)
+        all_positions = np.arange(18)
+        for test_positions in folds:
+            fit_positions = np.setdiff1d(all_positions, test_positions)
+            self.assertEqual(set(np.unique(shapes[fit_positions])), {0, 1, 2})
+
     def test_grouped_outer_folds_cover_participants_once(self) -> None:
         records = [
             WindowRecord(str(index), str(index), str(index), "", f"P{index:02d}", "L", "cuboid", 30, "SPH", 1, 0, 1)
@@ -128,6 +143,19 @@ class CNNDataTests(unittest.TestCase):
         normalized = apply_window_joint_rms_normalization(x)
         self.assertAlmostEqual(float(np.sqrt(np.mean(normalized**2))), 1.0, places=6)
         self.assertAlmostEqual(float(normalized[0, 1, 0] / normalized[0, 0, 0]), 2.0)
+
+    def test_channel_rms_normalization_scales_every_channel(self) -> None:
+        x = np.asarray([[[1.0, -1.0], [2.0, -2.0]]], dtype=np.float32)
+        normalized = apply_window_channel_rms_normalization(x)
+        channel_rms = np.sqrt(np.mean(normalized**2, axis=2))
+        np.testing.assert_allclose(channel_rms, np.ones((1, 2)), atol=1e-6)
+
+    def test_channel_robust_normalization_centers_and_scales_iqr(self) -> None:
+        x = np.asarray([[[1.0, 2.0, 3.0, 4.0], [10.0, 20.0, 30.0, 40.0]]], dtype=np.float32)
+        normalized = apply_window_channel_robust_normalization(x)
+        np.testing.assert_allclose(np.median(normalized, axis=2), 0.0, atol=1e-6)
+        iqr = np.quantile(normalized, 0.75, axis=2) - np.quantile(normalized, 0.25, axis=2)
+        np.testing.assert_allclose(iqr, 1.0, atol=1e-6)
 
 
 if __name__ == "__main__":

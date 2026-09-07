@@ -1,0 +1,87 @@
+{
+  "evaluation": "cross_session_hand_specific_train_sessions_test_session",
+  "train_participants_as_sessions": [
+    "P16",
+    "P17"
+  ],
+  "test_participant_as_session": "P00",
+  "same_physical_participant": true,
+  "variant": "size_embedding",
+  "normalization_mode": "window_channel_robust_then_training_channel_zscore",
+  "epoch_selection": "fixed",
+  "augmentation": "none",
+  "sampling": "session_shape_size_balanced",
+  "maximum_epochs": 80,
+  "early_stopping": {
+    "validation": "bidirectional_leave_one_training_session_out_mean_macro_f1",
+    "minimum_selection_epoch": 5,
+    "patience": 10,
+    "minimum_delta": 0.0001,
+    "test_session_used_for_selection": false
+  },
+  "seed": 20260907,
+  "train_file_count": 72,
+  "test_file_count": 36,
+  "hand_results": [
+    {
+      "hand": "L",
+      "train_participants": "P16+P17",
+      "test_participant": "P00",
+      "train_files": 36,
+      "test_files": 18,
+      "train_accuracy": 0.9444444444444444,
+      "train_macro_f1": 0.9453734671125975,
+      "selected_epoch": 80,
+      "early_stopped_epoch": 80,
+      "best_cross_session_validation_macro_f1": null,
+      "accuracy": 0.3333333333333333,
+      "macro_f1": 0.17391304347826086,
+      "balanced_accuracy": 0.3333333333333333,
+      "accuracy_gap": 0.6111111111111112
+    },
+    {
+      "hand": "R",
+      "train_participants": "P16+P17",
+      "test_participant": "P00",
+      "train_files": 36,
+      "test_files": 18,
+      "train_accuracy": 1.0,
+      "train_macro_f1": 1.0,
+      "selected_epoch": 80,
+      "early_stopped_epoch": 80,
+      "best_cross_session_validation_macro_f1": null,
+      "accuracy": 0.3333333333333333,
+      "macro_f1": 0.16666666666666666,
+      "balanced_accuracy": 0.3333333333333333,
+      "accuracy_gap": 0.6666666666666667
+    }
+  ],
+  "pooled": {
+    "accuracy": 0.3333333333333333,
+    "balanced_accuracy": 0.3333333333333333,
+    "macro_f1": 0.271264367816092,
+    "class_recall": [
+      0.5,
+      0.0,
+      0.5
+    ],
+    "confusion_matrix": [
+      [
+        6,
+        0,
+        6
+      ],
+      [
+        6,
+        0,
+        6
+      ],
+      [
+        5,
+        1,
+        6
+      ]
+    ],
+    "sample_count": 36
+  }
+}

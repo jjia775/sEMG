@@ -115,6 +115,7 @@ def _train_epoch(
     device: torch.device,
     group_weights: torch.Tensor | None,
     groupdro_rate: float,
+    mixup_alpha: float = 0.2,
 ) -> tuple[float, float]:
     model.train()
     loss_total = 0.0
@@ -126,7 +127,7 @@ def _train_epoch(
         shape = shape.to(device)
         participant = participant.to(device)
         permutation = _mixup_permutation(size)
-        mixing = float(np.random.beta(0.2, 0.2))
+        mixing = float(np.random.beta(mixup_alpha, mixup_alpha))
         mixed = mixing * raw_batch + (1.0 - mixing) * raw_batch[permutation]
         optimizer.zero_grad(set_to_none=True)
         with torch.autocast("cuda", dtype=torch.float16):
@@ -203,6 +204,10 @@ def main() -> None:
     parser.add_argument("--inner-folds", type=int, default=3)
     parser.add_argument("--stability-penalty", type=float, default=0.25)
     parser.add_argument("--groupdro-rate", type=float, default=0.01)
+    parser.add_argument("--mixup-alpha", type=float, default=0.2)
+    parser.add_argument("--learning-rate", type=float, default=1e-3)
+    parser.add_argument("--weight-decay", type=float, default=1e-4)
+    parser.add_argument("--dropout", type=float, default=0.3)
     parser.add_argument("--batch-size", type=int, default=256)
     parser.add_argument("--seed", type=int)
     parser.add_argument("--fold-limit", type=int)
@@ -246,6 +251,10 @@ def main() -> None:
         "inner_folds": args.inner_folds,
         "selection_score": f"mean_macro_f1-{args.stability_penalty}*std_macro_f1",
         "groupdro_rate": args.groupdro_rate,
+        "mixup_alpha": args.mixup_alpha,
+        "learning_rate": args.learning_rate,
+        "weight_decay": args.weight_decay,
+        "dropout": args.dropout,
         "variants": {},
     }
     for variant_position, variant in enumerate(args.variants):
@@ -272,8 +281,10 @@ def main() -> None:
                 validation_loader = _loader(
                     raw, validation_idx, mean, std, size_y, shape_y, participant_y, False, args.batch_size
                 )
-                model = ShapeVariantModel("size_specific_mixup").to(device)
-                optimizer = torch.optim.AdamW(model.parameters(), lr=1e-3, weight_decay=1e-4)
+                model = ShapeVariantModel("size_specific_mixup", dropout=args.dropout).to(device)
+                optimizer = torch.optim.AdamW(
+                    model.parameters(), lr=args.learning_rate, weight_decay=args.weight_decay
+                )
                 scaler = torch.amp.GradScaler("cuda")
                 group_weights = (
                     _initial_group_weights(participant_y[fit_idx], len(participant_names), device)
@@ -283,7 +294,8 @@ def main() -> None:
                 scores: list[float] = []
                 for epoch in range(1, args.epochs + 1):
                     training_loss, training_accuracy = _train_epoch(
-                        model, fit_loader, optimizer, scaler, device, group_weights, args.groupdro_rate
+                        model, fit_loader, optimizer, scaler, device, group_weights,
+                        args.groupdro_rate, args.mixup_alpha,
                     )
                     probability = _predict(model, validation_loader, device)
                     result, _ = _file_result(records, validation_idx, probability)
@@ -329,8 +341,10 @@ def main() -> None:
             test_loader = _loader(
                 raw, test_idx, full_mean, full_std, size_y, shape_y, participant_y, False, args.batch_size
             )
-            final_model = ShapeVariantModel("size_specific_mixup").to(device)
-            final_optimizer = torch.optim.AdamW(final_model.parameters(), lr=1e-3, weight_decay=1e-4)
+            final_model = ShapeVariantModel("size_specific_mixup", dropout=args.dropout).to(device)
+            final_optimizer = torch.optim.AdamW(
+                final_model.parameters(), lr=args.learning_rate, weight_decay=args.weight_decay
+            )
             final_scaler = torch.amp.GradScaler("cuda")
             final_group_weights = (
                 _initial_group_weights(participant_y[outer_train], len(participant_names), device)
@@ -339,7 +353,7 @@ def main() -> None:
             for _ in range(best_epoch):
                 _train_epoch(
                     final_model, full_loader, final_optimizer, final_scaler, device,
-                    final_group_weights, args.groupdro_rate,
+                    final_group_weights, args.groupdro_rate, args.mixup_alpha,
                 )
             probability = _predict(final_model, test_loader, device)
             result, rows = _file_result(records, test_idx, probability)

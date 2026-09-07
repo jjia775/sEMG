@@ -1,0 +1,118 @@
+{
+  "evaluation": "within_participant_hand_single_file_split",
+  "variant": "size_embedding",
+  "outer_development_fraction": 0.8,
+  "outer_test_fraction": 0.2,
+  "participant_count": 1,
+  "participant_hand_group_count": 2,
+  "file_count": 7,
+  "fold_count": 5,
+  "partition_fold_count": 5,
+  "executed_fold_count": 1,
+  "selected_fold": 1,
+  "epochs": 80,
+  "participant_hand_mean_accuracy": 0.5416666666666666,
+  "participant_hand_mean_macro_f1": 0.47222222222222215,
+  "participant_hand_mean_balanced_accuracy": 0.5833333333333334,
+  "weighted_training_file_metrics": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "balanced_accuracy": 1.0
+  },
+  "training_test_gap": {
+    "accuracy": 0.4285714285714286,
+    "macro_f1": 0.44444444444444453,
+    "balanced_accuracy": 0.38888888888888895
+  },
+  "hand_results": [
+    {
+      "hand": "L",
+      "file_count": 3,
+      "accuracy": 0.3333333333333333,
+      "balanced_accuracy": 0.3333333333333333,
+      "macro_f1": 0.16666666666666666,
+      "class_recall": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "confusion_matrix": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "sample_count": 3
+    },
+    {
+      "hand": "R",
+      "file_count": 4,
+      "accuracy": 0.75,
+      "balanced_accuracy": 0.8333333333333334,
+      "macro_f1": 0.7777777777777777,
+      "class_recall": [
+        0.5,
+        1.0,
+        1.0
+      ],
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "sample_count": 4
+    }
+  ],
+  "pooled": {
+    "accuracy": 0.5714285714285714,
+    "balanced_accuracy": 0.611111111111111,
+    "macro_f1": 0.5555555555555555,
+    "class_recall": [
+      0.3333333333333333,
+      1.0,
+      0.5
+    ],
+    "confusion_matrix": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ]
+    ],
+    "sample_count": 7
+  },
+  "seed": 20260829
+}

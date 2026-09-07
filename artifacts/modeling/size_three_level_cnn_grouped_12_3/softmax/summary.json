@@ -1,0 +1,45 @@
+{
+  "protocol": "participant_grouped_5fold_12_train_3_test",
+  "variant": "softmax",
+  "folds": 5,
+  "file_count": 534,
+  "selected_epochs": [
+    5,
+    7,
+    5,
+    16,
+    14
+  ],
+  "participant_mean_accuracy": 0.43820276497695854,
+  "participant_mean_macro_f1": 0.3819018022041592,
+  "pooled": {
+    "accuracy": 0.43820224719101125,
+    "macro_f1": 0.4203842940685045,
+    "balanced_accuracy": 0.4387775861557392,
+    "mean_absolute_group_error": 0.7172284644194756,
+    "within_one_group": 0.8445692883895131,
+    "opposite_group_error": 0.15543071161048688,
+    "recall": [
+      0.4971751412429379,
+      0.18994413407821228,
+      0.6292134831460674
+    ],
+    "confusion": [
+      [
+        88,
+        31,
+        58
+      ],
+      [
+        52,
+        34,
+        93
+      ],
+      [
+        25,
+        41,
+        112
+      ]
+    ]
+  }
+}

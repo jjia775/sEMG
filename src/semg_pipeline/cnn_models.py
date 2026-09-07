@@ -333,14 +333,26 @@ class ShapeVariantModel(nn.Module):
         elif variant == "inceptiontime_mixup":
             self.raw_encoder = InceptionTimeEncoder(input_channels=input_channels)
         else:
+            small_groupnorm = variant == "size_embedding_small_groupnorm"
             self.raw_encoder = SmallCNNEncoder(
                 input_channels=input_channels,
-                normalization="group" if variant == "size_specific_groupnorm" else "batch",
+                widths=(16, 32, 64) if small_groupnorm else (32, 64, 128),
+                normalization="group"
+                if variant in {
+                    "size_specific_groupnorm",
+                    "size_embedding_groupnorm",
+                    "size_embedding_small_groupnorm",
+                    "size_embedding_groupnorm_coral",
+                }
+                else "batch",
             )
         width = self.raw_encoder.output_dim
         if variant == "ordinary":
             self.shape_head = nn.Sequential(nn.Dropout(dropout), nn.Linear(width, 3))
-        elif variant == "size_embedding":
+        elif variant in {
+            "size_embedding", "size_embedding_groupnorm", "size_embedding_small_groupnorm",
+            "size_embedding_groupnorm_coral",
+        }:
             self.size_embedding = nn.Embedding(6, 8)
             self.shape_head = nn.Sequential(nn.Dropout(dropout), nn.Linear(width + 8, 3))
         elif variant in {"size_film", "size_hand_film"}:
@@ -403,8 +415,13 @@ class ShapeVariantModel(nn.Module):
         auxiliary = None
         if self.variant == "ordinary":
             logits = self.shape_head(embedding)
-        elif self.variant == "size_embedding":
+        elif self.variant in {
+            "size_embedding", "size_embedding_groupnorm", "size_embedding_small_groupnorm",
+            "size_embedding_groupnorm_coral",
+        }:
             logits = self.shape_head(torch.cat([embedding, self.size_embedding(size_index)], dim=1))
+            if self.variant == "size_embedding_groupnorm_coral":
+                auxiliary = embedding
         elif self.variant in {"size_film", "size_hand_film"}:
             if self.variant == "size_hand_film":
                 if hand_index is None:

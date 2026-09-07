@@ -1,0 +1,89 @@
+{
+  "evaluation": "cross_session_hand_specific_train_sessions_test_session",
+  "train_participants_as_sessions": [
+    "P16",
+    "P17"
+  ],
+  "test_participant_as_session": "P00",
+  "same_physical_participant": true,
+  "variant": "size_embedding_small_groupnorm",
+  "normalization_mode": "window_channel_robust_then_training_channel_zscore",
+  "epoch_selection": "fixed",
+  "augmentation": "none",
+  "sampling": "shuffle",
+  "dropout": 0.4,
+  "label_smoothing": 0.05,
+  "maximum_epochs": 80,
+  "early_stopping": {
+    "validation": "bidirectional_leave_one_training_session_out_mean_macro_f1",
+    "minimum_selection_epoch": 5,
+    "patience": 10,
+    "minimum_delta": 0.0001,
+    "test_session_used_for_selection": false
+  },
+  "seed": 20260908,
+  "train_file_count": 72,
+  "test_file_count": 36,
+  "hand_results": [
+    {
+      "hand": "L",
+      "train_participants": "P16+P17",
+      "test_participant": "P00",
+      "train_files": 36,
+      "test_files": 18,
+      "train_accuracy": 0.7777777777777778,
+      "train_macro_f1": 0.75,
+      "selected_epoch": 80,
+      "early_stopped_epoch": 80,
+      "best_cross_session_validation_macro_f1": null,
+      "accuracy": 0.3888888888888889,
+      "macro_f1": 0.34422657952069713,
+      "balanced_accuracy": 0.3888888888888889,
+      "accuracy_gap": 0.3888888888888889
+    },
+    {
+      "hand": "R",
+      "train_participants": "P16+P17",
+      "test_participant": "P00",
+      "train_files": 36,
+      "test_files": 18,
+      "train_accuracy": 1.0,
+      "train_macro_f1": 1.0,
+      "selected_epoch": 80,
+      "early_stopped_epoch": 80,
+      "best_cross_session_validation_macro_f1": null,
+      "accuracy": 0.3333333333333333,
+      "macro_f1": 0.16666666666666666,
+      "balanced_accuracy": 0.3333333333333333,
+      "accuracy_gap": 0.6666666666666667
+    }
+  ],
+  "pooled": {
+    "accuracy": 0.3611111111111111,
+    "balanced_accuracy": 0.3611111111111111,
+    "macro_f1": 0.30654369784804564,
+    "class_recall": [
+      0.4166666666666667,
+      0.0,
+      0.6666666666666666
+    ],
+    "confusion_matrix": [
+      [
+        5,
+        0,
+        7
+      ],
+      [
+        6,
+        0,
+        6
+      ],
+      [
+        0,
+        4,
+        8
+      ]
+    ],
+    "sample_count": 36
+  }
+}

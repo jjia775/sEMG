@@ -1,0 +1,121 @@
+{
+  "input_features": "artifacts\\p00_p16_p17_processing\\features\\features_500ms_50pct_overlap.csv",
+  "participants": [
+    "P00",
+    "P16",
+    "P17"
+  ],
+  "grip": "SPH",
+  "n_windows_input": 12528,
+  "n_windows_used": 7522,
+  "n_file_level_samples": 108,
+  "n_features": 80,
+  "aggregation": "median of all stable-grip windows within each file",
+  "classification_diagnostics": {
+    "session_classifier": {
+      "protocol": "leave-one-matched-condition-out (hand x shape x size)",
+      "accuracy": 0.9722222222222222,
+      "balanced_accuracy": 0.9722222222222222,
+      "chance_level": 0.3333333333333333,
+      "confusion_matrix": [
+        [
+          36,
+          0,
+          0
+        ],
+        [
+          1,
+          34,
+          1
+        ],
+        [
+          0,
+          1,
+          35
+        ]
+      ]
+    },
+    "shape_classifier": {
+      "protocol": "leave-one-session-out",
+      "accuracy": 0.46296296296296297,
+      "balanced_accuracy": 0.46296296296296297,
+      "chance_level": 0.3333333333333333,
+      "confusion_matrix": [
+        [
+          8,
+          17,
+          11
+        ],
+        [
+          12,
+          15,
+          9
+        ],
+        [
+          5,
+          4,
+          27
+        ]
+      ]
+    }
+  },
+  "feature_group_separability": [
+    {
+      "feature_group": "all_80_features",
+      "n_features": 80,
+      "session_accuracy": 0.9722222222222222,
+      "shape_loso_accuracy": 0.46296296296296297
+    },
+    {
+      "feature_group": "absolute_magnitude",
+      "n_features": 24,
+      "session_accuracy": 0.8148148148148148,
+      "shape_loso_accuracy": 0.4537037037037037
+    },
+    {
+      "feature_group": "channel_balance",
+      "n_features": 16,
+      "session_accuracy": 0.9444444444444444,
+      "shape_loso_accuracy": 0.37962962962962965
+    },
+    {
+      "feature_group": "spectral_shape",
+      "n_features": 28,
+      "session_accuracy": 0.9629629629629629,
+      "shape_loso_accuracy": 0.4444444444444444
+    },
+    {
+      "feature_group": "temporal_events",
+      "n_features": 12,
+      "session_accuracy": 0.8796296296296297,
+      "shape_loso_accuracy": 0.4722222222222222
+    }
+  ],
+  "distance_diagnostics": {
+    "same_shape_cross_session_median": 8.461555400742753,
+    "same_shape_cross_session_mean": 8.493038703063228,
+    "cross_shape_same_session_median": 6.04848316541759,
+    "cross_shape_same_session_mean": 6.5321978555901685,
+    "median_distance_ratio_session_over_shape": 1.398954939499871,
+    "centroid_keys": [
+      "P00-cuboid",
+      "P00-cylinder",
+      "P00-sphere",
+      "P16-cuboid",
+      "P16-cylinder",
+      "P16-sphere",
+      "P17-cuboid",
+      "P17-cylinder",
+      "P17-sphere"
+    ]
+  },
+  "pca": {
+    "pca_pc1_explained_variance": 0.36003024752293217,
+    "pca_pc2_explained_variance": 0.1866731630949472
+  },
+  "p17_cuboid_nearest_reference": {
+    "target": "P17-cuboid",
+    "reference": "P16-cylinder",
+    "distance": 3.703622488844736
+  }
+}

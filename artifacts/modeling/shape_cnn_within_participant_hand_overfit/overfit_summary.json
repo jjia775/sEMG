@@ -1,0 +1,77 @@
+{
+  "protocol": "within_participant_hand_file_level_5fold_cv",
+  "file_count": 534,
+  "participant_hand_groups": 30,
+  "model_parameters": 62219,
+  "epoch_diagnostic_seed": 20260829,
+  "epoch_results": [
+    {"epochs": 5, "train_accuracy": 0.8019662921, "test_accuracy": 0.5636704120, "accuracy_gap": 0.2382958801},
+    {"epochs": 20, "train_accuracy": 0.9325842697, "test_accuracy": 0.6573033708, "accuracy_gap": 0.2752808989},
+    {"epochs": 40, "train_accuracy": 0.9588014981, "test_accuracy": 0.6891385768, "accuracy_gap": 0.2696629213},
+    {"epochs": 80, "train_accuracy": 0.9686329588, "test_accuracy": 0.7116104869, "accuracy_gap": 0.2570224719}
+  ],
+  "twenty_epoch_seed_results": [
+    {"seed": 20260829, "test_accuracy": 0.6573033708, "test_macro_f1": 0.6575857785, "train_accuracy": 0.9325842697},
+    {"seed": 20260830, "test_accuracy": 0.6704119850, "test_macro_f1": 0.6716038088, "train_accuracy": 0.9400749064},
+    {"seed": 20260831, "test_accuracy": 0.6610486891, "test_macro_f1": 0.6617099900, "train_accuracy": 0.9241573034}
+  ],
+  "twenty_epoch_mean_accuracy": 0.6629213483,
+  "twenty_epoch_sample_std_accuracy": 0.00675197,
+  "twenty_epoch_mean_macro_f1": 0.6636331924,
+  "twenty_epoch_sample_std_macro_f1": 0.00720419,
+  "twenty_epoch_mean_train_test_gap": 0.2693508115,
+  "eighty_epoch_seed_results": [
+    {
+      "seed": 20260829,
+      "test_accuracy": 0.7116104869,
+      "test_macro_f1": 0.7114577590,
+      "train_accuracy": 0.9686329588,
+      "train_test_gap": 0.2570224719,
+      "accuracy_gain_over_20_epochs": 0.0543071161,
+      "macro_f1_gain_over_20_epochs": 0.0538719805,
+      "20_wrong_80_right": 85,
+      "20_right_80_wrong": 56,
+      "paired_exact_p": 0.0180561451
+    },
+    {
+      "seed": 20260830,
+      "test_accuracy": 0.7153558052,
+      "test_macro_f1": 0.7147079344,
+      "train_accuracy": 0.9653558052,
+      "train_test_gap": 0.2500000000,
+      "accuracy_gain_over_20_epochs": 0.0449438202,
+      "macro_f1_gain_over_20_epochs": 0.0431041256,
+      "20_wrong_80_right": 83,
+      "20_right_80_wrong": 59,
+      "paired_exact_p": 0.0532084069
+    },
+    {
+      "seed": 20260831,
+      "test_accuracy": 0.7191011236,
+      "test_macro_f1": 0.7188668339,
+      "train_accuracy": 0.9573970037,
+      "train_test_gap": 0.2382958801,
+      "accuracy_gain_over_20_epochs": 0.0580524345,
+      "macro_f1_gain_over_20_epochs": 0.0571568439,
+      "20_wrong_80_right": 81,
+      "20_right_80_wrong": 50,
+      "paired_exact_p": 0.0085113698
+    }
+  ],
+  "eighty_epoch_mean_accuracy": 0.7153558052,
+  "eighty_epoch_sample_std_accuracy": 0.0037453184,
+  "eighty_epoch_mean_macro_f1": 0.7150108425,
+  "eighty_epoch_sample_std_macro_f1": 0.0037138138,
+  "eighty_epoch_mean_train_accuracy": 0.9637952559,
+  "eighty_epoch_sample_std_train_accuracy": 0.0057782486,
+  "eighty_epoch_mean_train_test_gap": 0.2484394507,
+  "eighty_epoch_sample_std_train_test_gap": 0.0094603274,
+  "paired_80_minus_20_mean_accuracy_gain": 0.0524344569,
+  "paired_80_minus_20_sample_std_accuracy_gain": 0.0067519687,
+  "paired_80_minus_20_mean_macro_f1_gain": 0.0513776500,
+  "paired_80_minus_20_sample_std_macro_f1_gain": 0.0073509174,
+  "same_calendar_date_groups": 29,
+  "total_groups": 30,
+  "median_collection_span_hours": 0.5502777778,
+  "conclusion": "Clear train-test overfitting exists: at 80 epochs mean training accuracy is 96.38% while mean held-out-file accuracy is 71.54%. However, 80 epochs improves accuracy over the paired 20-epoch runs by 5.24 +/- 0.68 percentage points across all three seeds and reduces rather than enlarges the mean train-test gap. The current estimate measures same-session personalized generalization and cannot establish cross-session robustness."
+}

@@ -1,0 +1,39 @@
+{
+  "file_qc_sha256": "a5369ea2deea1bc269ddac141fb2cba5ee5c4ce23c967e218ef3849c837cbd43",
+  "file_status_counts": {
+    "pass": 59,
+    "warning": 1
+  },
+  "generated_at_utc": "2026-09-04T06:30:13.850157+00:00",
+  "generated_segments": 300,
+  "manifest": "artifacts\\p00_processing\\manifest_p00.csv",
+  "manifest_sha256": "cc4787452fdd59668ce412b2a1d7b10ac5776f0084239e3a5161ccd7598ca54a",
+  "offset_source_counts": {
+    "envelope": 239,
+    "nominal_fallback": 1,
+    "protocol_end_fallback": 60
+  },
+  "onset_source_counts": {
+    "envelope": 300
+  },
+  "preprocessing_config": "configs\\preprocessing.json",
+  "preprocessing_config_sha256": "cedfb60d0987dc89ce0b8168e7fe5a3335d9f521ac62ed4365f1bcae09c4c56d",
+  "processed_files": 60,
+  "segment_flag_counts": {
+    "offset_not_detected": 1
+  },
+  "segment_status_counts": {
+    "pass": 299,
+    "warning": 1
+  },
+  "segmentation_config": "configs\\segmentation.json",
+  "segmentation_config_sha256": "c229b6123fff071ccdfa0fe86308f115a70acb482e2c96a9ba8647bd4c01f1ac",
+  "segments_sha256": "c1920f000b9ee5d77e4341bf29a69b6e6d39d48bd0f02e4066482be79e9b1b4a",
+  "stable_duration_s": {
+    "maximum": 4.0,
+    "median": 3.854166666666666,
+    "minimum": 3.463333333333331,
+    "p01": 3.496525000000003,
+    "p99": 4.0
+  }
+}

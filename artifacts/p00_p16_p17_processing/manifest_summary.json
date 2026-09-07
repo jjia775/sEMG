@@ -1,0 +1,19 @@
+{
+  "participants": [
+    "P00",
+    "P16",
+    "P17"
+  ],
+  "source_manifest": "artifacts\\data_audit_20260907\\manifest.csv",
+  "output_manifest": "artifacts\\p00_p16_p17_processing\\manifest.csv",
+  "file_count": 180,
+  "hands": [
+    "L",
+    "R"
+  ],
+  "grip_counts": {
+    "CYL": 72,
+    "SPH": 108
+  },
+  "sha256": "c34d114cf8f4afcdaa6534778be19172273b9770ee3f4ca3f2b2204855b68b40"
+}

@@ -1,0 +1,332 @@
+{
+  "protocol": "participant_grouped_5fold_12_train_3_test",
+  "folds": 5,
+  "variants": {
+    "softmax": {
+      "protocol": "participant_grouped_5fold_12_train_3_test",
+      "variant": "softmax",
+      "folds": 5,
+      "file_count": 534,
+      "selected_epochs": [
+        12,
+        12,
+        3,
+        6,
+        7
+      ],
+      "participant_mean_accuracy": 0.23244239631336405,
+      "participant_mean_macro_f1": 0.16515803975948903,
+      "pooled": {
+        "accuracy": 0.23220973782771537,
+        "macro_f1": 0.1920662369645422,
+        "balanced_accuracy": 0.23217285211667238,
+        "mean_absolute_class_error": 1.752808988764045,
+        "within_one_class": 0.5037453183520599,
+        "severe_error_over_20mm": 0.28651685393258425,
+        "recall": [
+          0.5340909090909091,
+          0.06741573033707865,
+          0.07865168539325842,
+          0.1111111111111111,
+          0.07954545454545454,
+          0.5222222222222223
+        ],
+        "confusion": [
+          [
+            47,
+            7,
+            5,
+            8,
+            10,
+            11
+          ],
+          [
+            40,
+            6,
+            12,
+            10,
+            4,
+            17
+          ],
+          [
+            39,
+            5,
+            7,
+            9,
+            7,
+            22
+          ],
+          [
+            26,
+            7,
+            5,
+            10,
+            10,
+            32
+          ],
+          [
+            24,
+            5,
+            3,
+            15,
+            7,
+            34
+          ],
+          [
+            15,
+            5,
+            6,
+            9,
+            8,
+            47
+          ]
+        ]
+      }
+    },
+    "coral": {
+      "protocol": "participant_grouped_5fold_12_train_3_test",
+      "variant": "coral",
+      "folds": 5,
+      "file_count": 534,
+      "selected_epochs": [
+        3,
+        12,
+        3,
+        6,
+        9
+      ],
+      "participant_mean_accuracy": 0.21547704386414065,
+      "participant_mean_macro_f1": 0.1710631803188835,
+      "pooled": {
+        "accuracy": 0.2153558052434457,
+        "macro_f1": 0.2133370587385659,
+        "balanced_accuracy": 0.2153132448076268,
+        "mean_absolute_class_error": 1.599250936329588,
+        "within_one_class": 0.5468164794007491,
+        "severe_error_over_20mm": 0.24157303370786518,
+        "recall": [
+          0.3409090909090909,
+          0.14606741573033707,
+          0.16853932584269662,
+          0.17777777777777778,
+          0.13636363636363635,
+          0.32222222222222224
+        ],
+        "confusion": [
+          [
+            30,
+            18,
+            15,
+            14,
+            10,
+            1
+          ],
+          [
+            28,
+            13,
+            16,
+            10,
+            18,
+            4
+          ],
+          [
+            23,
+            11,
+            15,
+            14,
+            18,
+            8
+          ],
+          [
+            16,
+            11,
+            14,
+            16,
+            19,
+            14
+          ],
+          [
+            16,
+            10,
+            9,
+            19,
+            12,
+            22
+          ],
+          [
+            13,
+            6,
+            13,
+            13,
+            16,
+            29
+          ]
+        ]
+      }
+    },
+    "hybrid": {
+      "protocol": "participant_grouped_5fold_12_train_3_test",
+      "variant": "hybrid",
+      "folds": 5,
+      "file_count": 534,
+      "selected_epochs": [
+        4,
+        10,
+        12,
+        5,
+        29
+      ],
+      "participant_mean_accuracy": 0.24170165557262335,
+      "participant_mean_macro_f1": 0.175076136086711,
+      "pooled": {
+        "accuracy": 0.24157303370786518,
+        "macro_f1": 0.22038169785761053,
+        "balanced_accuracy": 0.24176313698785604,
+        "mean_absolute_class_error": 1.6591760299625469,
+        "within_one_class": 0.5411985018726592,
+        "severe_error_over_20mm": 0.26779026217228463,
+        "recall": [
+          0.4772727272727273,
+          0.25842696629213485,
+          0.15730337078651685,
+          0.06666666666666667,
+          0.09090909090909091,
+          0.4
+        ],
+        "confusion": [
+          [
+            42,
+            21,
+            6,
+            7,
+            4,
+            8
+          ],
+          [
+            31,
+            23,
+            9,
+            7,
+            6,
+            13
+          ],
+          [
+            22,
+            25,
+            14,
+            4,
+            6,
+            18
+          ],
+          [
+            10,
+            29,
+            12,
+            6,
+            11,
+            22
+          ],
+          [
+            14,
+            21,
+            8,
+            5,
+            8,
+            32
+          ],
+          [
+            13,
+            20,
+            9,
+            2,
+            10,
+            36
+          ]
+        ]
+      }
+    },
+    "hybrid_groupdro": {
+      "protocol": "participant_grouped_5fold_12_train_3_test",
+      "variant": "hybrid_groupdro",
+      "folds": 5,
+      "file_count": 534,
+      "selected_epochs": [
+        3,
+        24,
+        2,
+        2,
+        10
+      ],
+      "participant_mean_accuracy": 0.23690220174091137,
+      "participant_mean_macro_f1": 0.15537276824719817,
+      "pooled": {
+        "accuracy": 0.23595505617977527,
+        "macro_f1": 0.19969711398370346,
+        "balanced_accuracy": 0.23600092687171337,
+        "mean_absolute_class_error": 1.6722846441947565,
+        "within_one_class": 0.5262172284644194,
+        "severe_error_over_20mm": 0.27153558052434457,
+        "recall": [
+          0.5,
+          0.1348314606741573,
+          0.10112359550561797,
+          0.044444444444444446,
+          0.10227272727272728,
+          0.5333333333333333
+        ],
+        "confusion": [
+          [
+            44,
+            15,
+            8,
+            4,
+            9,
+            8
+          ],
+          [
+            33,
+            12,
+            9,
+            5,
+            8,
+            22
+          ],
+          [
+            31,
+            8,
+            9,
+            5,
+            8,
+            28
+          ],
+          [
+            17,
+            6,
+            15,
+            4,
+            11,
+            37
+          ],
+          [
+            13,
+            9,
+            12,
+            2,
+            9,
+            43
+          ],
+          [
+            9,
+            9,
+            9,
+            1,
+            14,
+            48
+          ]
+        ]
+      }
+    }
+  },
+  "window_count": 35376,
+  "file_count": 534
+}

@@ -1,0 +1,39 @@
+{
+  "protocol": "participant_grouped_5fold_12_train_3_test",
+  "members": [
+    "logistic_regression",
+    "three_level_hybrid_cnn"
+  ],
+  "weighting": "equal_probability",
+  "file_count": 534,
+  "pooled": {
+    "accuracy": 0.4737827715355805,
+    "macro_f1": 0.45921746914575995,
+    "balanced_accuracy": 0.47445439436855813,
+    "mean_absolute_group_error": 0.6647940074906367,
+    "within_one_group": 0.8614232209737828,
+    "opposite_group_error": 0.13857677902621723,
+    "recall": [
+      0.5988700564971752,
+      0.24022346368715083,
+      0.5842696629213483
+    ],
+    "confusion": [
+      [
+        106,
+        33,
+        38
+      ],
+      [
+        64,
+        43,
+        72
+      ],
+      [
+        36,
+        38,
+        104
+      ]
+    ]
+  }
+}

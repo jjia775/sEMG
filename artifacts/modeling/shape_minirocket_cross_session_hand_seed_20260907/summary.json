@@ -1,0 +1,72 @@
+{
+  "protocol": "hand_specific_train_P16_P17_test_P00",
+  "train_sessions": [
+    "P16",
+    "P17"
+  ],
+  "test_session": "P00",
+  "test_used_for_selection": false,
+  "normalization": "window_channel_robust_then_training_channel_zscore",
+  "n_kernels": 5000,
+  "alpha": 0.0001,
+  "temperature": 1.0,
+  "seed": 20260907,
+  "variants": {
+    "shared": {
+      "accuracy": 0.4722222222222222,
+      "balanced_accuracy": 0.47222222222222227,
+      "macro_f1": 0.36114375244810026,
+      "class_recall": [
+        0.4166666666666667,
+        0.0,
+        1.0
+      ],
+      "confusion_matrix": [
+        [
+          5,
+          0,
+          7
+        ],
+        [
+          6,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          12
+        ]
+      ],
+      "sample_count": 36
+    },
+    "size_specific": {
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "macro_f1": 0.4810422842877204,
+      "class_recall": [
+        0.25,
+        0.5833333333333334,
+        0.6666666666666666
+      ],
+      "confusion_matrix": [
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          7,
+          4
+        ],
+        [
+          1,
+          3,
+          8
+        ]
+      ],
+      "sample_count": 36
+    }
+  }
+}
