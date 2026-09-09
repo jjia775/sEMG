@@ -332,3 +332,12 @@
 - 幅值、通道比例、频谱和时间事件特征均携带明显session信息；简单RMS归一化不足以清除偏移。
 - P17-cuboid最近的历史质心是P16-cylinder，此结果与CNN的cuboid失败一致，但不是标签错误的充分证据。
 - 报告：`docs/reports/phase_33_P00_P16_P17_cross_session_data_visualization.md`。
+
+## 2026-09-08：现有数据shape特征优化
+
+- 保持P16＋P17→P00及P00＋P16→P17完整session留出、左右手独立、文件级评价，不增加新采集数据。
+- 阶段CNN、周期静息RMS归一化、跨session SupCon均未稳定超过Robust＋GroupNorm稳定段CNN。
+- 显式提取起点后1 s的四段相对RMS轨迹、通道占比、早晚变化和通道相关性；Logistic在两个方向均为58.33% Accuracy，方向平均Macro-F1为55.59%。
+- 稳定段通道协方差矩阵对数与动态特征组合的RBF-SVM在P00为63.89% Accuracy/64.42% Macro-F1，但P17只有50.00%，暂不作为稳定结论。
+- CNN＋动态Logistic固定1:1融合在P17升至61.11% Accuracy/57.73% Macro-F1，在P00仅Macro-F1轻微改善。
+- 结论：当前有效信息主要来自显式的抓握建立过程和肌肉协同关系；更长训练、简单静息缩放和当前小样本对比学习不是主要突破口。报告：`docs/reports/phase_34_existing_data_shape_feature_optimization.md`。

@@ -1,0 +1,93 @@
+{
+  "evaluation": "cross_session_hand_specific_train_sessions_test_session",
+  "train_participants_as_sessions": [
+    "P00",
+    "P16"
+  ],
+  "test_participant_as_session": "P17",
+  "same_physical_participant": true,
+  "variant": "size_embedding_groupnorm_supcon",
+  "normalization_mode": "window_channel_robust_then_training_channel_zscore",
+  "phase": "stable_all",
+  "epoch_selection": "fixed",
+  "augmentation": "none",
+  "sampling": "shuffle",
+  "dropout": 0.3,
+  "label_smoothing": 0.0,
+  "coral_weight": 0.0,
+  "supcon_weight": 0.1,
+  "supcon_temperature": 0.1,
+  "maximum_epochs": 80,
+  "early_stopping": {
+    "validation": "bidirectional_leave_one_training_session_out_mean_macro_f1",
+    "minimum_selection_epoch": 5,
+    "patience": 10,
+    "minimum_delta": 0.0001,
+    "test_session_used_for_selection": false
+  },
+  "seed": 20260907,
+  "train_file_count": 72,
+  "test_file_count": 36,
+  "hand_results": [
+    {
+      "hand": "L",
+      "train_participants": "P00+P16",
+      "test_participant": "P17",
+      "train_files": 36,
+      "test_files": 18,
+      "train_accuracy": 1.0,
+      "train_macro_f1": 1.0,
+      "selected_epoch": 80,
+      "early_stopped_epoch": 80,
+      "best_cross_session_validation_macro_f1": null,
+      "accuracy": 0.6111111111111112,
+      "macro_f1": 0.5688034188034189,
+      "balanced_accuracy": 0.611111111111111,
+      "accuracy_gap": 0.38888888888888884
+    },
+    {
+      "hand": "R",
+      "train_participants": "P00+P16",
+      "test_participant": "P17",
+      "train_files": 36,
+      "test_files": 18,
+      "train_accuracy": 1.0,
+      "train_macro_f1": 1.0,
+      "selected_epoch": 80,
+      "early_stopped_epoch": 80,
+      "best_cross_session_validation_macro_f1": null,
+      "accuracy": 0.6111111111111112,
+      "macro_f1": 0.5047619047619047,
+      "balanced_accuracy": 0.6111111111111112,
+      "accuracy_gap": 0.38888888888888884
+    }
+  ],
+  "pooled": {
+    "accuracy": 0.6111111111111112,
+    "balanced_accuracy": 0.6111111111111112,
+    "macro_f1": 0.5382716049382715,
+    "class_recall": [
+      0.08333333333333333,
+      0.8333333333333334,
+      0.9166666666666666
+    ],
+    "confusion_matrix": [
+      [
+        1,
+        8,
+        3
+      ],
+      [
+        1,
+        10,
+        1
+      ],
+      [
+        1,
+        0,
+        11
+      ]
+    ],
+    "sample_count": 36
+  }
+}

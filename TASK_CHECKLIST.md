@@ -355,3 +355,19 @@
 - [ ] 冻结方法并采集P18，作为新的未见session一次性验证集。
 
 结论：已定量确认session domain shift大于shape差异，是当前跨session准确率难以提升的主要原因；后续应优先改善采集一致性并增加独立session，而不是继续盲目加深网络。
+
+## 26. 不增加数据的shape特征优化
+
+- [x] 比较onset、transition、early-hold、late-hold阶段CNN。
+- [-] transition CNN：两个跨session方向均约50.93%，未稳定超过稳定段CNN。
+- [-] 周期静息RMS参考归一化：两个方向均下降，不保留。
+- [-] 跨session shape＋size SupCon：均值未提升且随机种子波动增大，不保留。
+- [x] 新增稳定段Riemannian通道协方差特征。
+- [x] 新增抓握起点后1 s的transition dynamics特征。
+- [x] Transition dynamics＋Logistic在两个方向均为58.33% Accuracy，方向平均Macro-F1 55.59%，保留为最稳候选。
+- [~] 协方差＋transition RBF-SVM在P00达到63.89%/64.42%，但P17为50.00%，只作探索性上限。
+- [~] CNN＋transition Logistic固定1:1融合：P17提高到61.11%/57.73%，P00 Accuracy不变，不作为统一默认方案。
+- [x] 输出完整表、融合预测、方法比较图和Phase 34报告。
+- [ ] 冻结Transition dynamics＋Logistic；若未来允许新session，仅做一次性最终验证，不再基于P00/P17挑参数。
+
+结论：在不重新采集的限制下，显式动态与肌肉协同特征比继续增加CNN训练复杂度更有效；当前跨方向最稳结果是58.33% Accuracy，不能把单方向63.89%解释为已验证的稳定准确率。

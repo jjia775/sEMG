@@ -1,0 +1,970 @@
+{
+  "source": "https://ninapro.hevs.ch/instructions/DB2.html",
+  "verified_packages": 40,
+  "packages": [
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s3.zip",
+      "file": "DB2_s3.zip",
+      "bytes": 474557365,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s3/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s3/S3_E1_A1.mat",
+          "bytes": 152908479
+        },
+        {
+          "name": "DB2_s3/S3_E2_A1.mat",
+          "bytes": 254031413
+        },
+        {
+          "name": "DB2_s3/S3_E3_A1.mat",
+          "bytes": 68850326
+        }
+      ]
+    },
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s4.zip",
+      "file": "DB2_s4.zip",
+      "bytes": 476004105,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s4/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s4/S4_E1_A1.mat",
+          "bytes": 166939745
+        },
+        {
+          "name": "DB2_s4/S4_E2_A1.mat",
+          "bytes": 244724093
+        },
+        {
+          "name": "DB2_s4/S4_E3_A1.mat",
+          "bytes": 65660317
+        }
+      ]
+    },
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s1.zip",
+      "file": "DB2_s1.zip",
+      "bytes": 470253519,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s1/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s1/S1_E1_A1.mat",
+          "bytes": 151484686
+        },
+        {
+          "name": "DB2_s1/S1_E2_A1.mat",
+          "bytes": 244409932
+        },
+        {
+          "name": "DB2_s1/S1_E3_A1.mat",
+          "bytes": 75605597
+        }
+      ]
+    },
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s2.zip",
+      "file": "DB2_s2.zip",
+      "bytes": 481502659,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s2/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s2/S2_E1_A1.mat",
+          "bytes": 171951508
+        },
+        {
+          "name": "DB2_s2/S2_E2_A1.mat",
+          "bytes": 235862772
+        },
+        {
+          "name": "DB2_s2/S2_E3_A1.mat",
+          "bytes": 74707428
+        }
+      ]
+    },
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s5.zip",
+      "file": "DB2_s5.zip",
+      "bytes": 454287553,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s5/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s5/S5_E1_A1.mat",
+          "bytes": 162539647
+        },
+        {
+          "name": "DB2_s5/S5_E2_A1.mat",
+          "bytes": 225498659
+        },
+        {
+          "name": "DB2_s5/S5_E3_A1.mat",
+          "bytes": 67633019
+        }
+      ]
+    },
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s8.zip",
+      "file": "DB2_s8.zip",
+      "bytes": 470879111,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s8/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s8/S8_E1_A1.mat",
+          "bytes": 163253192
+        },
+        {
+          "name": "DB2_s8/S8_E2_A1.mat",
+          "bytes": 244446876
+        },
+        {
+          "name": "DB2_s8/S8_E3_A1.mat",
+          "bytes": 64240514
+        }
+      ]
+    },
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s6.zip",
+      "file": "DB2_s6.zip",
+      "bytes": 488806175,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s6/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s6/S6_E1_A1.mat",
+          "bytes": 155774070
+        },
+        {
+          "name": "DB2_s6/S6_E2_A1.mat",
+          "bytes": 267088294
+        },
+        {
+          "name": "DB2_s6/S6_E3_A1.mat",
+          "bytes": 66957413
+        }
+      ]
+    },
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s7.zip",
+      "file": "DB2_s7.zip",
+      "bytes": 456117512,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s7/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s7/S7_E1_A1.mat",
+          "bytes": 140690483
+        },
+        {
+          "name": "DB2_s7/S7_E2_A1.mat",
+          "bytes": 252250059
+        },
+        {
+          "name": "DB2_s7/S7_E3_A1.mat",
+          "bytes": 64479683
+        }
+      ]
+    },
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s11.zip",
+      "file": "DB2_s11.zip",
+      "bytes": 457382948,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s11/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s11/S11_E1_A1.mat",
+          "bytes": 150610833
+        },
+        {
+          "name": "DB2_s11/S11_E2_A1.mat",
+          "bytes": 241051370
+        },
+        {
+          "name": "DB2_s11/S11_E3_A1.mat",
+          "bytes": 67284676
+        }
+      ]
+    },
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s14.zip",
+      "file": "DB2_s14.zip",
+      "bytes": 455451923,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s14/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s14/S14_E1_A1.mat",
+          "bytes": 157841603
+        },
+        {
+          "name": "DB2_s14/S14_E2_A1.mat",
+          "bytes": 230433107
+        },
+        {
+          "name": "DB2_s14/S14_E3_A1.mat",
+          "bytes": 68590503
+        }
+      ]
+    },
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s9.zip",
+      "file": "DB2_s9.zip",
+      "bytes": 455480310,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s9/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s9/S9_E1_A1.mat",
+          "bytes": 151589439
+        },
+        {
+          "name": "DB2_s9/S9_E2_A1.mat",
+          "bytes": 241061222
+        },
+        {
+          "name": "DB2_s9/S9_E3_A1.mat",
+          "bytes": 64091253
+        }
+      ]
+    },
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s13.zip",
+      "file": "DB2_s13.zip",
+      "bytes": 493206489,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s13/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s13/S13_E1_A1.mat",
+          "bytes": 165374731
+        },
+        {
+          "name": "DB2_s13/S13_E2_A1.mat",
+          "bytes": 256901644
+        },
+        {
+          "name": "DB2_s13/S13_E3_A1.mat",
+          "bytes": 72528879
+        }
+      ]
+    },
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s12.zip",
+      "file": "DB2_s12.zip",
+      "bytes": 475052843,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s12/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s12/S12_E1_A1.mat",
+          "bytes": 159833170
+        },
+        {
+          "name": "DB2_s12/S12_E2_A1.mat",
+          "bytes": 232535462
+        },
+        {
+          "name": "DB2_s12/S12_E3_A1.mat",
+          "bytes": 84177879
+        }
+      ]
+    },
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s10.zip",
+      "file": "DB2_s10.zip",
+      "bytes": 491006193,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s10/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s10/S10_E1_A1.mat",
+          "bytes": 174161926
+        },
+        {
+          "name": "DB2_s10/S10_E2_A1.mat",
+          "bytes": 243497409
+        },
+        {
+          "name": "DB2_s10/S10_E3_A1.mat",
+          "bytes": 74476270
+        }
+      ]
+    },
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s15.zip",
+      "file": "DB2_s15.zip",
+      "bytes": 457020856,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s15/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s15/S15_E1_A1.mat",
+          "bytes": 165961241
+        },
+        {
+          "name": "DB2_s15/S15_E2_A1.mat",
+          "bytes": 231084711
+        },
+        {
+          "name": "DB2_s15/S15_E3_A1.mat",
+          "bytes": 61454296
+        }
+      ]
+    },
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s16.zip",
+      "file": "DB2_s16.zip",
+      "bytes": 454982016,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s16/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s16/S16_E1_A1.mat",
+          "bytes": 163799776
+        },
+        {
+          "name": "DB2_s16/S16_E2_A1.mat",
+          "bytes": 224536921
+        },
+        {
+          "name": "DB2_s16/S16_E3_A1.mat",
+          "bytes": 67680957
+        }
+      ]
+    },
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s17.zip",
+      "file": "DB2_s17.zip",
+      "bytes": 417700311,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s17/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s17/S17_E1_A1.mat",
+          "bytes": 154844416
+        },
+        {
+          "name": "DB2_s17/S17_E2_A1.mat",
+          "bytes": 200697469
+        },
+        {
+          "name": "DB2_s17/S17_E3_A1.mat",
+          "bytes": 63552711
+        }
+      ]
+    },
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s18.zip",
+      "file": "DB2_s18.zip",
+      "bytes": 505780960,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s18/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s18/S18_E1_A1.mat",
+          "bytes": 169666851
+        },
+        {
+          "name": "DB2_s18/S18_E2_A1.mat",
+          "bytes": 263067046
+        },
+        {
+          "name": "DB2_s18/S18_E3_A1.mat",
+          "bytes": 74132163
+        }
+      ]
+    },
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s21.zip",
+      "file": "DB2_s21.zip",
+      "bytes": 405746384,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s21/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s21/S21_E1_A1.mat",
+          "bytes": 123845465
+        },
+        {
+          "name": "DB2_s21/S21_E2_A1.mat",
+          "bytes": 228357131
+        },
+        {
+          "name": "DB2_s21/S21_E3_A1.mat",
+          "bytes": 55278168
+        }
+      ]
+    },
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s23.zip",
+      "file": "DB2_s23.zip",
+      "bytes": 485737907,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s23/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s23/S23_E1_A1.mat",
+          "bytes": 191746278
+        },
+        {
+          "name": "DB2_s23/S23_E2_A1.mat",
+          "bytes": 216545988
+        },
+        {
+          "name": "DB2_s23/S23_E3_A1.mat",
+          "bytes": 78895195
+        }
+      ]
+    },
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s19.zip",
+      "file": "DB2_s19.zip",
+      "bytes": 433130564,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s19/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s19/S19_E1_A1.mat",
+          "bytes": 151640106
+        },
+        {
+          "name": "DB2_s19/S19_E2_A1.mat",
+          "bytes": 217033316
+        },
+        {
+          "name": "DB2_s19/S19_E3_A1.mat",
+          "bytes": 65608246
+        }
+      ]
+    },
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s24.zip",
+      "file": "DB2_s24.zip",
+      "bytes": 409753403,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s24/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s24/S24_E1_A1.mat",
+          "bytes": 145192926
+        },
+        {
+          "name": "DB2_s24/S24_E2_A1.mat",
+          "bytes": 207267194
+        },
+        {
+          "name": "DB2_s24/S24_E3_A1.mat",
+          "bytes": 58509596
+        }
+      ]
+    },
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s20.zip",
+      "file": "DB2_s20.zip",
+      "bytes": 430059817,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s20/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s20/S20_E1_A1.mat",
+          "bytes": 142742355
+        },
+        {
+          "name": "DB2_s20/S20_E2_A1.mat",
+          "bytes": 222000201
+        },
+        {
+          "name": "DB2_s20/S20_E3_A1.mat",
+          "bytes": 66621307
+        }
+      ]
+    },
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s22.zip",
+      "file": "DB2_s22.zip",
+      "bytes": 447367679,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s22/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s22/S22_E1_A1.mat",
+          "bytes": 145423616
+        },
+        {
+          "name": "DB2_s22/S22_E2_A1.mat",
+          "bytes": 244570151
+        },
+        {
+          "name": "DB2_s22/S22_E3_A1.mat",
+          "bytes": 58729856
+        }
+      ]
+    },
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s26.zip",
+      "file": "DB2_s26.zip",
+      "bytes": 470859675,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s26/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s26/S26_E1_A1.mat",
+          "bytes": 160284619
+        },
+        {
+          "name": "DB2_s26/S26_E2_A1.mat",
+          "bytes": 234853736
+        },
+        {
+          "name": "DB2_s26/S26_E3_A1.mat",
+          "bytes": 76764556
+        }
+      ]
+    },
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s28.zip",
+      "file": "DB2_s28.zip",
+      "bytes": 423791808,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s28/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s28/S28_E1_A1.mat",
+          "bytes": 143288717
+        },
+        {
+          "name": "DB2_s28/S28_E2_A1.mat",
+          "bytes": 216738022
+        },
+        {
+          "name": "DB2_s28/S28_E3_A1.mat",
+          "bytes": 64927981
+        }
+      ]
+    },
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s25.zip",
+      "file": "DB2_s25.zip",
+      "bytes": 477055193,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s25/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s25/S25_E1_A1.mat",
+          "bytes": 150105428
+        },
+        {
+          "name": "DB2_s25/S25_E2_A1.mat",
+          "bytes": 255279849
+        },
+        {
+          "name": "DB2_s25/S25_E3_A1.mat",
+          "bytes": 72718218
+        }
+      ]
+    },
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s27.zip",
+      "file": "DB2_s27.zip",
+      "bytes": 477191252,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s27/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s27/S27_E1_A1.mat",
+          "bytes": 182017446
+        },
+        {
+          "name": "DB2_s27/S27_E2_A1.mat",
+          "bytes": 226794451
+        },
+        {
+          "name": "DB2_s27/S27_E3_A1.mat",
+          "bytes": 69396471
+        }
+      ]
+    },
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s29.zip",
+      "file": "DB2_s29.zip",
+      "bytes": 424302119,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s29/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s29/S29_E1_A1.mat",
+          "bytes": 152807855
+        },
+        {
+          "name": "DB2_s29/S29_E2_A1.mat",
+          "bytes": 202794339
+        },
+        {
+          "name": "DB2_s29/S29_E3_A1.mat",
+          "bytes": 69984008
+        }
+      ]
+    },
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s30.zip",
+      "file": "DB2_s30.zip",
+      "bytes": 423490193,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s30/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s30/S30_E1_A1.mat",
+          "bytes": 152634329
+        },
+        {
+          "name": "DB2_s30/S30_E2_A1.mat",
+          "bytes": 205742381
+        },
+        {
+          "name": "DB2_s30/S30_E3_A1.mat",
+          "bytes": 66515903
+        }
+      ]
+    },
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s31.zip",
+      "file": "DB2_s31.zip",
+      "bytes": 419920237,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s31/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s31/S31_E1_A1.mat",
+          "bytes": 152172630
+        },
+        {
+          "name": "DB2_s31/S31_E2_A1.mat",
+          "bytes": 204794905
+        },
+        {
+          "name": "DB2_s31/S31_E3_A1.mat",
+          "bytes": 64359923
+        }
+      ]
+    },
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s32.zip",
+      "file": "DB2_s32.zip",
+      "bytes": 437152463,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s32/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s32/S32_E1_A1.mat",
+          "bytes": 166617169
+        },
+        {
+          "name": "DB2_s32/S32_E2_A1.mat",
+          "bytes": 203157945
+        },
+        {
+          "name": "DB2_s32/S32_E3_A1.mat",
+          "bytes": 68922479
+        }
+      ]
+    },
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s33.zip",
+      "file": "DB2_s33.zip",
+      "bytes": 434574348,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s33/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s33/S33_E1_A1.mat",
+          "bytes": 132369563
+        },
+        {
+          "name": "DB2_s33/S33_E2_A1.mat",
+          "bytes": 231282360
+        },
+        {
+          "name": "DB2_s33/S33_E3_A1.mat",
+          "bytes": 72069309
+        }
+      ]
+    },
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s35.zip",
+      "file": "DB2_s35.zip",
+      "bytes": 432044082,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s35/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s35/S35_E1_A1.mat",
+          "bytes": 158478249
+        },
+        {
+          "name": "DB2_s35/S35_E2_A1.mat",
+          "bytes": 212392104
+        },
+        {
+          "name": "DB2_s35/S35_E3_A1.mat",
+          "bytes": 62551883
+        }
+      ]
+    },
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s38.zip",
+      "file": "DB2_s38.zip",
+      "bytes": 422998832,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s38/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s38/S38_E1_A1.mat",
+          "bytes": 153555299
+        },
+        {
+          "name": "DB2_s38/S38_E2_A1.mat",
+          "bytes": 204163735
+        },
+        {
+          "name": "DB2_s38/S38_E3_A1.mat",
+          "bytes": 66664893
+        }
+      ]
+    },
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s36.zip",
+      "file": "DB2_s36.zip",
+      "bytes": 462081876,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s36/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s36/S36_E1_A1.mat",
+          "bytes": 163033906
+        },
+        {
+          "name": "DB2_s36/S36_E2_A1.mat",
+          "bytes": 231134060
+        },
+        {
+          "name": "DB2_s36/S36_E3_A1.mat",
+          "bytes": 69100972
+        }
+      ]
+    },
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s34.zip",
+      "file": "DB2_s34.zip",
+      "bytes": 464773726,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s34/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s34/.DS_Store",
+          "bytes": 6148
+        },
+        {
+          "name": "DB2_s34/S34_E1_A1.mat",
+          "bytes": 175759595
+        },
+        {
+          "name": "DB2_s34/S34_E2_A1.mat",
+          "bytes": 223488807
+        },
+        {
+          "name": "DB2_s34/S34_E3_A1.mat",
+          "bytes": 66641838
+        }
+      ]
+    },
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s40.zip",
+      "file": "DB2_s40.zip",
+      "bytes": 499052512,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s40/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s40/S40_E1_A1.mat",
+          "bytes": 171385710
+        },
+        {
+          "name": "DB2_s40/S40_E2_A1.mat",
+          "bytes": 253744365
+        },
+        {
+          "name": "DB2_s40/S40_E3_A1.mat",
+          "bytes": 75139911
+        }
+      ]
+    },
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s37.zip",
+      "file": "DB2_s37.zip",
+      "bytes": 466154971,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s37/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s37/S37_E1_A1.mat",
+          "bytes": 151178958
+        },
+        {
+          "name": "DB2_s37/S37_E2_A1.mat",
+          "bytes": 229992578
+        },
+        {
+          "name": "DB2_s37/S37_E3_A1.mat",
+          "bytes": 86004423
+        }
+      ]
+    },
+    {
+      "url": "https://ninapro.hevs.ch/files/DB2_Preproc/DB2_s39.zip",
+      "file": "DB2_s39.zip",
+      "bytes": 475922435,
+      "zip_crc_verified": true,
+      "members": [
+        {
+          "name": "DB2_s39/",
+          "bytes": 0
+        },
+        {
+          "name": "DB2_s39/S39_E1_A1.mat",
+          "bytes": 178007262
+        },
+        {
+          "name": "DB2_s39/S39_E2_A1.mat",
+          "bytes": 235935095
+        },
+        {
+          "name": "DB2_s39/S39_E3_A1.mat",
+          "bytes": 62894970
+        }
+      ]
+    }
+  ]
+}

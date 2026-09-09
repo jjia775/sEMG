@@ -6,6 +6,7 @@ import numpy as np
 import torch
 
 from src.semg_pipeline.run_shape_cross_session_hand import (
+    _cross_session_supcon_loss,
     _SessionShiftDataset,
     _coral_loss,
     _early_stopping_state,
@@ -14,6 +15,17 @@ from src.semg_pipeline.run_shape_cross_session_hand import (
 
 
 class CrossSessionEarlyStoppingTests(unittest.TestCase):
+    def test_cross_session_supcon_prefers_matched_embeddings(self) -> None:
+        shapes = torch.tensor([0, 0, 1, 1])
+        sizes = torch.tensor([0, 0, 0, 0])
+        domains = torch.tensor([0, 1, 0, 1])
+        matched = torch.tensor([[1.0, 0.0], [1.0, 0.0], [0.0, 1.0], [0.0, 1.0]])
+        mismatched = torch.tensor([[1.0, 0.0], [0.0, 1.0], [0.0, 1.0], [1.0, 0.0]])
+        self.assertLess(
+            float(_cross_session_supcon_loss(matched, shapes, sizes, domains)),
+            float(_cross_session_supcon_loss(mismatched, shapes, sizes, domains)),
+        )
+
     def test_selects_best_epoch_and_stops_after_patience(self) -> None:
         scores = [0.9, 0.8, 0.30, 0.40, 0.39, 0.38, 0.37]
         epoch, score, should_stop = _early_stopping_state(

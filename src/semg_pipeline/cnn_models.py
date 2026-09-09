@@ -343,6 +343,7 @@ class ShapeVariantModel(nn.Module):
                     "size_embedding_groupnorm",
                     "size_embedding_small_groupnorm",
                     "size_embedding_groupnorm_coral",
+                    "size_embedding_groupnorm_supcon",
                 }
                 else "batch",
             )
@@ -351,7 +352,7 @@ class ShapeVariantModel(nn.Module):
             self.shape_head = nn.Sequential(nn.Dropout(dropout), nn.Linear(width, 3))
         elif variant in {
             "size_embedding", "size_embedding_groupnorm", "size_embedding_small_groupnorm",
-            "size_embedding_groupnorm_coral",
+            "size_embedding_groupnorm_coral", "size_embedding_groupnorm_supcon",
         }:
             self.size_embedding = nn.Embedding(6, 8)
             self.shape_head = nn.Sequential(nn.Dropout(dropout), nn.Linear(width + 8, 3))
@@ -417,10 +418,10 @@ class ShapeVariantModel(nn.Module):
             logits = self.shape_head(embedding)
         elif self.variant in {
             "size_embedding", "size_embedding_groupnorm", "size_embedding_small_groupnorm",
-            "size_embedding_groupnorm_coral",
+            "size_embedding_groupnorm_coral", "size_embedding_groupnorm_supcon",
         }:
             logits = self.shape_head(torch.cat([embedding, self.size_embedding(size_index)], dim=1))
-            if self.variant == "size_embedding_groupnorm_coral":
+            if self.variant in {"size_embedding_groupnorm_coral", "size_embedding_groupnorm_supcon"}:
                 auxiliary = embedding
         elif self.variant in {"size_film", "size_hand_film"}:
             if self.variant == "size_hand_film":

@@ -480,3 +480,13 @@
 - 绝对幅值、通道比例/相关性、频谱和时间事件特征单独识别session均达到81.48%–96.30%，证明偏移不是简单统一增益。
 - P17-cuboid在历史session质心中最接近P16-cylinder，但受强session shift影响，不能据此单独判定标签错误。
 - 结论：跨session域偏移已得到定量确认，是当前shape准确率的主要瓶颈；详细报告见`docs/reports/phase_33_P00_P16_P17_cross_session_data_visualization.md`。
+
+### 2026-09-08：不增加数据的shape特征优化
+
+- 在相同跨session协议下新增onset、transition、early-hold和late-hold阶段CNN。transition在P16＋P17→P00为50.93%±1.60%，但反方向也只有50.93%±3.21%，未稳定超过稳定段CNN。
+- 周期静息RMS参考归一化在两个方向分别为44.44%和53.70%，均下降，说明域偏移不是单一幅值增益。
+- 跨session shape＋size监督对比学习在两个方向分别为49.07%±4.24%和50.93%±8.93%，均未提升且方向B波动明显增大。
+- 新增稳定段Riemannian协方差和起点后1 s的transition dynamics文件级特征。Transition dynamics＋Logistic在两个方向均达到58.33% Accuracy，两方向平均Macro-F1 55.59%，成为方向稳定性最好的候选。
+- 协方差＋transition RBF-SVM在P00达到63.89% Accuracy、64.42% Macro-F1且三类Recall均不低于50%，但在P17只有50.00%，只记录为探索性单方向上限。
+- 稳定CNN与transition Logistic固定1:1融合在P17达到61.11%±0.00% Accuracy、57.73%±1.77% Macro-F1，在P00则为50.00%±2.78%/42.35%±5.62%，互补效果不够稳定。
+- 完整记录见`docs/reports/phase_34_existing_data_shape_feature_optimization.md`。

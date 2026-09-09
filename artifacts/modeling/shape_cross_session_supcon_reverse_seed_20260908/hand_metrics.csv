@@ -1,0 +1,3 @@
+﻿hand,train_participants,test_participant,train_files,test_files,train_accuracy,train_macro_f1,selected_epoch,early_stopped_epoch,best_cross_session_validation_macro_f1,accuracy,macro_f1,balanced_accuracy,accuracy_gap
+L,P00+P16,P17,36,18,1.0,1.0,80,80,,0.4444444444444444,0.33785822021116135,0.4444444444444444,0.5555555555555556
+R,P00+P16,P17,36,18,0.8611111111111112,0.8548094373865699,80,80,,0.4444444444444444,0.3724310776942356,0.4444444444444444,0.41666666666666674

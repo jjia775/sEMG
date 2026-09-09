@@ -1,0 +1,12 @@
+{
+  "config": "configs\\preprocessing.json",
+  "config_sha256": "73b1f7f6e8ed3066aed5de3ca8efb934107c836b656644df8ca36e9ed43f63c2",
+  "generated_at_utc": "2026-08-27T01:06:09.642109+00:00",
+  "manifest": "artifacts\\data_audit\\manifest_frozen.csv",
+  "manifest_sha256": "de905f4b8c87eb00338f92bf3110bc15ccedd437d6f31f4b5e45c2291099adee",
+  "output_sha256": "08ee53d284b842204fb1c7280c1838f5adce5c6cdf9e35d6aab3119f8deac878",
+  "processed_files": 3,
+  "status_counts": {
+    "warning": 3
+  }
+}

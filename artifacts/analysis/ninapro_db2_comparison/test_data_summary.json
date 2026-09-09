@@ -1,0 +1,234 @@
+{
+  "file_count": 159,
+  "read_errors": [
+    {
+      "file": "60-3-cube-commercial-F.hdf5",
+      "error": "Unable to synchronously open file (file signature not found)"
+    },
+    {
+      "file": "70-4-cylinder-commercial-M.hdf5",
+      "error": "Unable to synchronously open file (file signature not found)"
+    },
+    {
+      "file": "70-7-cylinder-commercial-M.hdf5",
+      "error": "Unable to synchronously open file (file signature not found)"
+    }
+  ],
+  "unique_file_hashes": 126,
+  "duplicate_pairs": [
+    {
+      "file": "30-5-cube-commercial-M.hdf5",
+      "same_as": "30-10-cube-commercial-M.hdf5",
+      "sha256": "56d229d8ea5f9dd2dafe231276d8e1b54af18106694d5d9fd8381b2d9372dd9b"
+    },
+    {
+      "file": "30-5-cylinder-commercial-M.hdf5",
+      "same_as": "30-10-cylinder-commercial-M.hdf5",
+      "sha256": "cd6e2c96458d8c8bf603bb6d65125587b9f7ef2e134debe5cb479eb5ca02bf2f"
+    },
+    {
+      "file": "30-5-sphere-commercial-M.hdf5",
+      "same_as": "30-10-sphere-commercial-M.hdf5",
+      "sha256": "e8812ccd5027d79cf5096f10ccdf2756130ae2aa182effd2118108770b99fea3"
+    },
+    {
+      "file": "30-7-cube-commercial-M.hdf5",
+      "same_as": "30-4-cube-commercial-M.hdf5",
+      "sha256": "265cdfc4032a5dd0df77e025f59d88690ed50835db5e8e4cac8c4a9a83aad9a1"
+    },
+    {
+      "file": "30-7-cylinder-commercial-M.hdf5",
+      "same_as": "30-4-cylinder-commercial-M.hdf5",
+      "sha256": "05e16de327d24abd936cb1af0e67253cfcf3f0e1726672e72cde9ad08ec0fba9"
+    },
+    {
+      "file": "30-7-sphere-commercial-M.hdf5",
+      "same_as": "30-4-sphere-commercial-M.hdf5",
+      "sha256": "632cc67ad7bd6b9d54418a52dfcc85d6e6f94d7348093b65383b0cf8ff854b72"
+    },
+    {
+      "file": "40-5-cube-commercial-M.hdf5",
+      "same_as": "40-10-cube-commercial-M.hdf5",
+      "sha256": "3bdef47869f6d500fa23f76aef4d9815733b45907d4a5e2ce48d82d03b9bc140"
+    },
+    {
+      "file": "40-5-cylinder-commercial-M.hdf5",
+      "same_as": "40-10-cylinder-commercial-M.hdf5",
+      "sha256": "4292612035a6d810f0f25e9442a56cc471ee03ad55b9b75e0b56dad2672d9b9d"
+    },
+    {
+      "file": "40-5-sphere-commercial-M.hdf5",
+      "same_as": "40-10-sphere-commercial-M.hdf5",
+      "sha256": "6e660ed0e23e4c7660c77857d4665e10a45ac5b389d9a11b231d0c0a0a9c781d"
+    },
+    {
+      "file": "40-7-cube-commercial-M.hdf5",
+      "same_as": "40-4-cube-commercial-M.hdf5",
+      "sha256": "0d0792e9933d885e4dd2f4fe07579346178219b1edd54ad64a84e0daa1ee9ed4"
+    },
+    {
+      "file": "40-7-cylinder-commercial-M.hdf5",
+      "same_as": "40-4-cylinder-commercial-M.hdf5",
+      "sha256": "f42528f440dc1bc84c086afc7061d2bf1ef0ba7c5c1c7c7298ef3b70d9bdf2df"
+    },
+    {
+      "file": "40-7-sphere-commercial-M.hdf5",
+      "same_as": "40-4-sphere-commercial-M.hdf5",
+      "sha256": "9bf293cc167b4da09e768c7ab8291f66d14c717b21436124c786de2b7c3610b4"
+    },
+    {
+      "file": "50-5-cube-commercial-M.hdf5",
+      "same_as": "50-10-cube-commercial-M.hdf5",
+      "sha256": "f800ca4a42fc9ee429db8a2889696087a2cdab06aa5297d6fc779e54de82f649"
+    },
+    {
+      "file": "50-5-cylinder-commercial-M.hdf5",
+      "same_as": "50-10-cylinder-commercial-M.hdf5",
+      "sha256": "12be9b9a9babeec496dc9228553c94dc70823a6db1cac6923ed85399a5f659ab"
+    },
+    {
+      "file": "50-5-sphere-commercial-M.hdf5",
+      "same_as": "50-10-sphere-commercial-M.hdf5",
+      "sha256": "35f2db6766ef7998b7901e10ea53d15c9d59abf537e1066a1e0e6462b0289044"
+    },
+    {
+      "file": "50-7-cube-commercial-M.hdf5",
+      "same_as": "50-4-cube-commercial-M.hdf5",
+      "sha256": "22c45ea247b8f39c417b955799d60ae54c20401b342a4b3bb928e023ad3a9ed4"
+    },
+    {
+      "file": "50-7-cylinder-commercial-M.hdf5",
+      "same_as": "50-4-cylinder-commercial-M.hdf5",
+      "sha256": "be6b4e6fe159a3ff529a3c873f9c667e3758b02b22fea8b1b8461c48a81c933b"
+    },
+    {
+      "file": "50-7-sphere-commercial-M.hdf5",
+      "same_as": "50-4-sphere-commercial-M.hdf5",
+      "sha256": "980a2a7fa2fc67e0ce48e0ba04df4fd0bf300b01a36df9f9652ade34308f8006"
+    },
+    {
+      "file": "60-5-cube-commercial-M.hdf5",
+      "same_as": "60-10-cube-commercial-M.hdf5",
+      "sha256": "2e4db2156a5d64ea774fcfd147738ed15dc95654eec05450a4ee26dc3b0e6de9"
+    },
+    {
+      "file": "60-5-cylinder-commercial-M.hdf5",
+      "same_as": "60-10-cylinder-commercial-M.hdf5",
+      "sha256": "49173c637db4ca01b75edfc9d359357573b31c7385f25bfd89af2a32a468304a"
+    },
+    {
+      "file": "60-5-sphere-commercial-M.hdf5",
+      "same_as": "60-10-sphere-commercial-M.hdf5",
+      "sha256": "16e3df01a83a53483ad2ba368d22aa03848171efc308465b05a4924ef1cc841b"
+    },
+    {
+      "file": "60-7-cube-commercial-M.hdf5",
+      "same_as": "60-4-cube-commercial-M.hdf5",
+      "sha256": "30932738ba34e84427648ab2e52acf730162f4c586649ab2e291332f0ac73d5e"
+    },
+    {
+      "file": "60-7-cylinder-commercial-M.hdf5",
+      "same_as": "60-4-cylinder-commercial-M.hdf5",
+      "sha256": "380437336992700baad7d5651c43676441f1f362cc7762269cbaf65a676d2538"
+    },
+    {
+      "file": "60-7-sphere-commercial-M.hdf5",
+      "same_as": "60-4-sphere-commercial-M.hdf5",
+      "sha256": "87bd4b7b8c6dba195ceaab3202c533dafaca3913711be3de49b7b88e81f8fb90"
+    },
+    {
+      "file": "70-5-cube-commercial-M.hdf5",
+      "same_as": "70-10-cube-commercial-M.hdf5",
+      "sha256": "75509c07fd51fd168f8df8b8059183fb67aa3937f9eef5342e882a13670124d7"
+    },
+    {
+      "file": "70-5-cylinder-commercial-M.hdf5",
+      "same_as": "70-10-cylinder-commercial-M.hdf5",
+      "sha256": "74a3f9ff8168034de53f5b28d56d566db1ce77a1846d2124eac0cb8a2cdb921b"
+    },
+    {
+      "file": "70-5-sphere-commercial-M.hdf5",
+      "same_as": "70-10-sphere-commercial-M.hdf5",
+      "sha256": "aad1be5ac2a0d5464c1e00d067afb5986dee465edb3d246c305994524f5a1aac"
+    },
+    {
+      "file": "70-7-cube-commercial-M.hdf5",
+      "same_as": "70-4-cube-commercial-M.hdf5",
+      "sha256": "7ee027437e5fe906bd2e8e3a2a8ca8bd5dcb5e0984421486f3ca8a890beeacc9"
+    },
+    {
+      "file": "70-7-cylinder-commercial-M.hdf5",
+      "same_as": "70-4-cylinder-commercial-M.hdf5",
+      "sha256": "2008a396dcd9d19e742f66ef316b15217a08191f5bd6d6dd3f03506abb3f0c12"
+    },
+    {
+      "file": "70-7-sphere-commercial-M.hdf5",
+      "same_as": "70-4-sphere-commercial-M.hdf5",
+      "sha256": "3a35377460adb449077fc0b3e2d2b63d163f3edc161dff63390bf2e3a3d2ca24"
+    },
+    {
+      "file": "80-5-cube-commercial-M.hdf5",
+      "same_as": "80-10-cube-commercial-M.hdf5",
+      "sha256": "a782a4ea5be88cda29f5fd5ce7cc48cc2a940471824e56457c19edeeb9008811"
+    },
+    {
+      "file": "80-5-cylinder-commercial-M.hdf5",
+      "same_as": "80-10-cylinder-commercial-M.hdf5",
+      "sha256": "0102e853131787e8840b4f7301362e266a725fddeeba2e555a2b3b574da23afa"
+    },
+    {
+      "file": "80-5-sphere-commercial-M.hdf5",
+      "same_as": "80-10-sphere-commercial-M.hdf5",
+      "sha256": "cc3da7130fc28a268fa102ba0367ee5d4b8c5ae718f5540fa39d6292b61122e4"
+    },
+    {
+      "file": "80-7-cube-commercial-M.hdf5",
+      "same_as": "80-4-cube-commercial-M.hdf5",
+      "sha256": "a54c238d14ea97686c3e5102cbabd9d39115074ac043e6750415de4d60da0f02"
+    },
+    {
+      "file": "80-7-cylinder-commercial-M.hdf5",
+      "same_as": "80-4-cylinder-commercial-M.hdf5",
+      "sha256": "183da4b897d087950c209db0ebaf4839a769d42446f478bb46c792d21b69851e"
+    },
+    {
+      "file": "80-7-sphere-commercial-M.hdf5",
+      "same_as": "80-4-sphere-commercial-M.hdf5",
+      "sha256": "8f91d496523e03c76c73918cce32d5f0af2b155628b1ae8d1b380ebe0dd01d99"
+    }
+  ],
+  "ids": [
+    "1",
+    "10",
+    "2",
+    "3",
+    "4",
+    "5",
+    "7",
+    "8",
+    "9"
+  ],
+  "channel_counts": {
+    "3": 159
+  },
+  "duration_range_s": [
+    48.46,
+    122.04
+  ],
+  "whole_recording_medians": {
+    "channels": 3.0,
+    "fs": 1200.0,
+    "duration_s": 52.1,
+    "raw_harmonic_pct": 97.31655200376015,
+    "filtered_harmonic_pct": 0.4358141688335764,
+    "raw_low_20_pct": 0.2391932751879436,
+    "raw_above450_pct": 0.0595827381647261,
+    "rms_native": 89.74036637778703,
+    "mav_over_rms": 0.7600683065743179,
+    "median_frequency_hz": 109.0,
+    "mean_frequency_hz": 131.92451099128954,
+    "power20_100_pct": 46.83318270651253,
+    "zcr_per_s": 328.13672363484784,
+    "abs_channel_corr": 0.8373194494368298
+  }
+}

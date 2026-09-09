@@ -16,6 +16,7 @@ from .cnn_data import (
     apply_window_channel_robust_normalization,
     apply_window_joint_rms_normalization,
     fit_channel_normalization,
+    load_shape_phase_window_index,
     load_shape_window_index,
     materialize_windows,
 )
@@ -27,6 +28,7 @@ from .run_shape_within_participant_cv import SIZE_TO_INDEX, _seed
 SHAPE_NAMES = ("cuboid", "cylinder", "sphere")
 NORMALIZATION_MODES = (
     "training_channel_zscore",
+    "cycle_rest_rms_then_training_channel_zscore",
     "window_joint_rms_then_training_channel_zscore",
     "window_channel_rms_then_training_channel_zscore",
     "window_channel_robust_then_training_channel_zscore",
@@ -153,6 +155,8 @@ def _train_epoch(
     criterion: nn.Module,
     device: torch.device,
     coral_weight: float = 0.0,
+    supcon_weight: float = 0.0,
+    supcon_temperature: float = 0.1,
 ) -> None:
     model.train()
     for batch in loader:
@@ -166,6 +170,16 @@ def _train_epoch(
                 if embedding is None or batch_domain is None:
                     raise ValueError("CORAL requires an embedding-returning model and domain labels")
                 loss = loss + coral_weight * _coral_loss(embedding, batch_domain)
+            if supcon_weight > 0:
+                if embedding is None or batch_domain is None:
+                    raise ValueError("Cross-session SupCon requires embeddings and domain labels")
+                loss = loss + supcon_weight * _cross_session_supcon_loss(
+                    embedding,
+                    batch_shape.to(device),
+                    batch_size.to(device),
+                    batch_domain,
+                    supcon_temperature,
+                )
         scaler.scale(loss).backward()
         scaler.unscale_(optimizer)
         nn.utils.clip_grad_norm_(model.parameters(), 5.0)
@@ -192,6 +206,38 @@ def _coral_loss(embedding: torch.Tensor, domains: torch.Tensor) -> torch.Tensor:
     )
 
 
+def _cross_session_supcon_loss(
+    embedding: torch.Tensor,
+    shapes: torch.Tensor,
+    sizes: torch.Tensor,
+    domains: torch.Tensor,
+    temperature: float = 0.1,
+) -> torch.Tensor:
+    """Pull matched shape/size examples together only across sessions."""
+    if temperature <= 0:
+        raise ValueError("SupCon temperature must be positive")
+    normalized = nn.functional.normalize(embedding, dim=1)
+    logits = normalized @ normalized.T / temperature
+    self_mask = torch.eye(len(embedding), dtype=torch.bool, device=embedding.device)
+    positive = (
+        shapes[:, None].eq(shapes[None, :])
+        & sizes[:, None].eq(sizes[None, :])
+        & domains[:, None].ne(domains[None, :])
+        & ~self_mask
+    )
+    logits = logits - logits.max(dim=1, keepdim=True).values.detach()
+    exp_logits = torch.exp(logits).masked_fill(self_mask, 0.0)
+    log_probability = logits - torch.log(exp_logits.sum(dim=1, keepdim=True).clamp_min(1e-12))
+    positive_count = positive.sum(dim=1)
+    valid = positive_count > 0
+    if not bool(valid.any()):
+        return embedding.sum() * 0.0
+    mean_positive_log_probability = (
+        (log_probability * positive).sum(dim=1)[valid] / positive_count[valid]
+    )
+    return -mean_positive_log_probability.mean()
+
+
 @torch.no_grad()
 def _predict(model: nn.Module, loader: DataLoader, device: torch.device) -> np.ndarray:
     model.eval()
@@ -204,7 +250,7 @@ def _predict(model: nn.Module, loader: DataLoader, device: torch.device) -> np.n
 
 
 def _apply_input_normalization(raw: np.ndarray, mode: str) -> np.ndarray:
-    if mode == "training_channel_zscore":
+    if mode in {"training_channel_zscore", "cycle_rest_rms_then_training_channel_zscore"}:
         return raw
     if mode == "window_joint_rms_then_training_channel_zscore":
         return apply_window_joint_rms_normalization(raw)
@@ -226,6 +272,12 @@ def main() -> None:
     parser.add_argument("--test-participant", required=True)
     parser.add_argument("--epochs", type=int, default=80)
     parser.add_argument(
+        "--phase",
+        choices=("stable_all", "onset", "transition", "early_hold", "late_hold"),
+        default="stable_all",
+        help="Signal phase used as CNN input; non-stable modes use one window per cycle.",
+    )
+    parser.add_argument(
         "--epoch-selection", choices=("cross_session", "fixed"), default="cross_session"
     )
     parser.add_argument("--early-stopping-patience", type=int, default=10)
@@ -238,12 +290,15 @@ def main() -> None:
             "ordinary", "size_embedding", "size_embedding_groupnorm",
             "size_embedding_small_groupnorm",
             "size_embedding_groupnorm_coral",
+            "size_embedding_groupnorm_supcon",
         ),
         default="size_embedding",
     )
     parser.add_argument("--dropout", type=float, default=0.3)
     parser.add_argument("--label-smoothing", type=float, default=0.0)
     parser.add_argument("--coral-weight", type=float, default=0.0)
+    parser.add_argument("--supcon-weight", type=float, default=0.0)
+    parser.add_argument("--supcon-temperature", type=float, default=0.1)
     parser.add_argument(
         "--normalization-mode", choices=NORMALIZATION_MODES,
         default="training_channel_zscore",
@@ -269,16 +324,27 @@ def main() -> None:
     _seed(args.seed)
     device = torch.device("cuda")
     _, preprocessing = load_preprocessing_config(args.preprocessing_config)
-    records = load_shape_window_index(
-        args.segments,
-        preprocessing.sampling_rate_hz,
-        0.5,
-        0.25,
-        "SPH",
-        SHAPE_NAMES,
-        {"pass", "warning"},
-        None,
-    )
+    if args.phase == "stable_all":
+        records = load_shape_window_index(
+            args.segments,
+            preprocessing.sampling_rate_hz,
+            0.5,
+            0.25,
+            "SPH",
+            SHAPE_NAMES,
+            {"pass", "warning"},
+            None,
+        )
+    else:
+        records = load_shape_phase_window_index(
+            args.segments,
+            preprocessing.sampling_rate_hz,
+            args.phase,
+            "SPH",
+            SHAPE_NAMES,
+            {"pass", "warning"},
+            None,
+        )
     available = {record.participant_id for record in records}
     missing = set(train_participants + (args.test_participant,)) - available
     if missing:
@@ -294,6 +360,9 @@ def main() -> None:
         ("EDC", "FCR", "FDS", "FCU"),
         True,
         tuple(args.unnamed_logical_channels) if args.unnamed_logical_channels else None,
+        cycle_rest_rms_normalization=(
+            args.normalization_mode == "cycle_rest_rms_then_training_channel_zscore"
+        ),
     )
     raw = _apply_input_normalization(raw, args.normalization_mode)
     shape_y = np.asarray([SHAPE_NAMES.index(record.shape) for record in records], dtype=np.int64)
@@ -375,6 +444,7 @@ def main() -> None:
                     _train_epoch(
                         run["model"], run["fit_loader"], run["optimizer"],
                         run["scaler"], criterion, device, args.coral_weight,
+                        args.supcon_weight, args.supcon_temperature,
                     )
                     validation_probability = _predict(
                         run["model"], run["validation_loader"], device
@@ -429,7 +499,8 @@ def main() -> None:
         scaler = torch.amp.GradScaler("cuda")
         for _ in range(selected_epoch):
             _train_epoch(
-                model, fit_loader, optimizer, scaler, criterion, device, args.coral_weight
+                model, fit_loader, optimizer, scaler, criterion, device,
+                args.coral_weight, args.supcon_weight, args.supcon_temperature,
             )
 
         fit_probability = _predict(model, fit_eval_loader, device)
@@ -452,12 +523,15 @@ def main() -> None:
             "seed": args.seed + hand_position,
             "variant": args.variant,
             "normalization_mode": args.normalization_mode,
+            "phase": args.phase,
             "epoch_selection": args.epoch_selection,
             "augmentation": args.augmentation,
             "sampling": args.sampling,
             "dropout": args.dropout,
             "label_smoothing": args.label_smoothing,
             "coral_weight": args.coral_weight,
+            "supcon_weight": args.supcon_weight,
+            "supcon_temperature": args.supcon_temperature,
             "shape_names": SHAPE_NAMES,
             "size_to_index": SIZE_TO_INDEX,
             "channel_mean": mean,
@@ -505,12 +579,15 @@ def main() -> None:
         "same_physical_participant": True,
         "variant": args.variant,
         "normalization_mode": args.normalization_mode,
+        "phase": args.phase,
         "epoch_selection": args.epoch_selection,
         "augmentation": args.augmentation,
         "sampling": args.sampling,
         "dropout": args.dropout,
         "label_smoothing": args.label_smoothing,
         "coral_weight": args.coral_weight,
+        "supcon_weight": args.supcon_weight,
+        "supcon_temperature": args.supcon_temperature,
         "maximum_epochs": args.epochs,
         "early_stopping": {
             "validation": "bidirectional_leave_one_training_session_out_mean_macro_f1",

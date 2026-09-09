@@ -28,6 +28,17 @@ class WindowRecord:
     cycle_index: int
     start_sample: int
     end_sample: int
+    reference_start_sample: int | None = None
+    reference_end_sample: int | None = None
+
+
+def _rest_reference_bounds(row: dict[str, str], sampling_rate_hz: float) -> tuple[int | None, int | None]:
+    if "nominal_onset_s" not in row:
+        return None, None
+    onset_s = float(row["nominal_onset_s"])
+    start = int(round(max(0.0, onset_s - 1.5) * sampling_rate_hz))
+    end = int(round(max(0.0, onset_s - 0.5) * sampling_rate_hz))
+    return start, end
 
 
 def load_shape_window_index(
@@ -51,6 +62,7 @@ def load_shape_window_index(
                 continue
             if row["segmentation_status"] not in include_status:
                 continue
+            reference_start, reference_end = _rest_reference_bounds(row, sampling_rate_hz)
             for window_number, (start, end) in enumerate(
                 iter_window_bounds(
                     int(row["stable_start_sample"]),
@@ -74,10 +86,79 @@ def load_shape_window_index(
                         cycle_index=int(row["cycle_index"]),
                         start_sample=start,
                         end_sample=end,
+                        reference_start_sample=reference_start,
+                        reference_end_sample=reference_end,
                     )
                 )
     if not records:
         raise ValueError("No CNN windows matched the task filters")
+    return records
+
+
+def load_shape_phase_window_index(
+    segments_path: Path,
+    sampling_rate_hz: float,
+    phase: str,
+    include_grip: str,
+    labels: tuple[str, ...],
+    include_status: set[str],
+    include_sizes_mm: set[int] | None = None,
+) -> list[WindowRecord]:
+    """Build one fixed-duration window per cycle for a named grasp phase.
+
+    ``onset`` covers 100 ms before to 400 ms after detected activation.
+    ``transition`` covers the first second after activation. The hold phases
+    use the first or last 500 ms of the conservative stable region.
+    """
+    if phase not in {"onset", "transition", "early_hold", "late_hold"}:
+        raise ValueError(f"Unknown grasp phase: {phase}")
+    records: list[WindowRecord] = []
+    with segments_path.open(encoding="utf-8-sig", newline="") as handle:
+        for row in csv.DictReader(handle):
+            if row["grip"] != include_grip or row["shape"] not in labels:
+                continue
+            if include_sizes_mm is not None and int(row["size_mm"]) not in include_sizes_mm:
+                continue
+            if row["segmentation_status"] not in include_status:
+                continue
+            reference_start, reference_end = _rest_reference_bounds(row, sampling_rate_hz)
+            onset = int(round(float(row["detected_onset_s"]) * sampling_rate_hz))
+            stable_start = int(row["stable_start_sample"])
+            stable_end = int(row["stable_end_sample"])
+            if phase == "onset":
+                start = onset - int(round(0.1 * sampling_rate_hz))
+                end = start + int(round(0.5 * sampling_rate_hz))
+            elif phase == "transition":
+                start = onset
+                end = start + int(round(1.0 * sampling_rate_hz))
+            elif phase == "early_hold":
+                start = stable_start
+                end = start + int(round(0.5 * sampling_rate_hz))
+            else:
+                end = stable_end
+                start = end - int(round(0.5 * sampling_rate_hz))
+            if start < 0 or end <= start:
+                raise ValueError(f"Invalid {phase} bounds for segment {row['segment_id']}: {start}:{end}")
+            records.append(
+                WindowRecord(
+                    window_id=f'{row["segment_id"]}_{phase}_shape_cnn',
+                    segment_id=row["segment_id"],
+                    file_id=row["file_id"],
+                    relative_path=row["relative_path"],
+                    participant_id=row["participant_id"],
+                    hand=row["hand"],
+                    shape=row["shape"],
+                    size_mm=int(row["size_mm"]),
+                    grip=row["grip"],
+                    cycle_index=int(row["cycle_index"]),
+                    start_sample=start,
+                    end_sample=end,
+                    reference_start_sample=reference_start,
+                    reference_end_sample=reference_end,
+                )
+            )
+    if not records:
+        raise ValueError("No phase-specific CNN windows matched the task filters")
     return records
 
 
@@ -174,6 +255,7 @@ def materialize_windows(
     expected_channels: tuple[str, ...],
     apply_notch: bool,
     unnamed_logical_channels: tuple[int, ...] | None = None,
+    cycle_rest_rms_normalization: bool = False,
 ) -> tuple[np.ndarray, np.ndarray]:
     _, preprocessing_config = load_preprocessing_config(preprocessing_config_path)
     selected = [int(index) for index in indices]
@@ -199,6 +281,16 @@ def materialize_windows(
             window = processed[record.start_sample : record.end_sample]
             if window.shape != (length, len(expected_channels)):
                 raise ValueError(f"Invalid window {record.window_id}: {window.shape}")
+            if cycle_rest_rms_normalization:
+                if record.reference_start_sample is None or record.reference_end_sample is None:
+                    raise ValueError(f"Missing rest reference for {record.window_id}")
+                reference = processed[record.reference_start_sample : record.reference_end_sample]
+                if len(reference) < 4:
+                    raise ValueError(f"Rest reference is too short for {record.window_id}")
+                reference_rms = np.sqrt(np.mean(np.square(reference), axis=0, dtype=np.float64))
+                if np.any(reference_rms <= 1e-6) or not np.isfinite(reference_rms).all():
+                    raise ValueError(f"Invalid rest RMS for {record.window_id}")
+                window = window / reference_rms[None, :]
             x[output_position] = window.T.astype(np.float32, copy=False)
     if not np.isfinite(x).all():
         raise ValueError("Non-finite CNN input detected")

@@ -1,0 +1,240 @@
+{
+  "generated_at_utc": "2026-08-27T03:55:10.538284+00:00",
+  "feature_file": "artifacts\\features\\features_500ms_50pct_overlap.csv",
+  "feature_file_sha256": "1de1f62a3dc74074b7172e43903dd0e1e30c7923a5c3c3fdd761f6a6654718f8",
+  "config": "configs\\modeling_grip_advanced.json",
+  "config_sha256": "ca80f4d6e950793ce0a266820841e6dd5759e1ccdea48a21495a8e0ca99d03d8",
+  "task": {
+    "name": "grip_binary_cuboid_cylinder_advanced",
+    "include_shapes": [
+      "cuboid",
+      "cylinder"
+    ],
+    "target_field": "grip",
+    "negative_label": "CYL",
+    "positive_label": "SPH",
+    "include_segmentation_status": [
+      "pass",
+      "warning"
+    ]
+  },
+  "random_seed": 20260827,
+  "outer_fold_count": 1,
+  "models": [
+    "rbf_svm",
+    "extra_trees",
+    "hist_gradient_boosting"
+  ],
+  "training_subsample": {
+    "rbf_svm": {
+      "max_windows_per_participant_class": 250,
+      "strategy": "deterministic_even_spacing"
+    }
+  },
+  "window_count": 47485,
+  "file_count": 714,
+  "participant_count": 15,
+  "window_class_counts": {
+    "CYL": 23923,
+    "SPH": 23562
+  },
+  "overall_participant_mean_metrics": {
+    "rbf_svm": {
+      "window": {
+        "accuracy": {
+          "mean": 0.6939856653162979,
+          "ci_low": 0.6939856653162979,
+          "ci_high": 0.6939856653162979
+        },
+        "balanced_accuracy": {
+          "mean": 0.6942826521352701,
+          "ci_low": 0.6942826521352701,
+          "ci_high": 0.6942826521352701
+        },
+        "macro_f1": {
+          "mean": 0.6935783302826373,
+          "ci_low": 0.6935783302826373,
+          "ci_high": 0.6935783302826373
+        }
+      },
+      "cycle": {
+        "accuracy": {
+          "mean": 0.7333333333333333,
+          "ci_low": 0.7333333333333333,
+          "ci_high": 0.7333333333333333
+        },
+        "balanced_accuracy": {
+          "mean": 0.7333333333333334,
+          "ci_low": 0.7333333333333334,
+          "ci_high": 0.7333333333333334
+        },
+        "macro_f1": {
+          "mean": 0.7332592386774104,
+          "ci_low": 0.7332592386774104,
+          "ci_high": 0.7332592386774104
+        }
+      },
+      "file": {
+        "accuracy": {
+          "mean": 0.7083333333333334,
+          "ci_low": 0.7083333333333334,
+          "ci_high": 0.7083333333333334
+        },
+        "balanced_accuracy": {
+          "mean": 0.7083333333333333,
+          "ci_low": 0.7083333333333333,
+          "ci_high": 0.7083333333333333
+        },
+        "macro_f1": {
+          "mean": 0.7078260869565217,
+          "ci_low": 0.7078260869565217,
+          "ci_high": 0.7078260869565217
+        },
+        "pooled_confusion_matrix": [
+          [
+            16,
+            8
+          ],
+          [
+            6,
+            18
+          ]
+        ]
+      }
+    },
+    "extra_trees": {
+      "window": {
+        "accuracy": {
+          "mean": 0.6883764412589591,
+          "ci_low": 0.6883764412589591,
+          "ci_high": 0.6883764412589591
+        },
+        "balanced_accuracy": {
+          "mean": 0.6882130126854493,
+          "ci_low": 0.6882130126854493,
+          "ci_high": 0.6882130126854493
+        },
+        "macro_f1": {
+          "mean": 0.6881365551771859,
+          "ci_low": 0.6881365551771859,
+          "ci_high": 0.6881365551771859
+        }
+      },
+      "cycle": {
+        "accuracy": {
+          "mean": 0.7,
+          "ci_low": 0.7,
+          "ci_high": 0.7
+        },
+        "balanced_accuracy": {
+          "mean": 0.7,
+          "ci_low": 0.7,
+          "ci_high": 0.7
+        },
+        "macro_f1": {
+          "mean": 0.6994782608695652,
+          "ci_low": 0.6994782608695652,
+          "ci_high": 0.6994782608695652
+        }
+      },
+      "file": {
+        "accuracy": {
+          "mean": 0.75,
+          "ci_low": 0.75,
+          "ci_high": 0.75
+        },
+        "balanced_accuracy": {
+          "mean": 0.75,
+          "ci_low": 0.75,
+          "ci_high": 0.75
+        },
+        "macro_f1": {
+          "mean": 0.7495652173913043,
+          "ci_low": 0.7495652173913043,
+          "ci_high": 0.7495652173913043
+        },
+        "pooled_confusion_matrix": [
+          [
+            19,
+            5
+          ],
+          [
+            7,
+            17
+          ]
+        ]
+      }
+    },
+    "hist_gradient_boosting": {
+      "window": {
+        "accuracy": {
+          "mean": 0.6967902773449672,
+          "ci_low": 0.6967902773449672,
+          "ci_high": 0.6967902773449672
+        },
+        "balanced_accuracy": {
+          "mean": 0.6968037375771475,
+          "ci_low": 0.6968037375771475,
+          "ci_high": 0.6968037375771475
+        },
+        "macro_f1": {
+          "mean": 0.6967873328697294,
+          "ci_low": 0.6967873328697294,
+          "ci_high": 0.6967873328697294
+        }
+      },
+      "cycle": {
+        "accuracy": {
+          "mean": 0.7,
+          "ci_low": 0.7,
+          "ci_high": 0.7
+        },
+        "balanced_accuracy": {
+          "mean": 0.7,
+          "ci_low": 0.7,
+          "ci_high": 0.7
+        },
+        "macro_f1": {
+          "mean": 0.6999791652198069,
+          "ci_low": 0.6999791652198069,
+          "ci_high": 0.6999791652198069
+        }
+      },
+      "file": {
+        "accuracy": {
+          "mean": 0.7083333333333334,
+          "ci_low": 0.7083333333333334,
+          "ci_high": 0.7083333333333334
+        },
+        "balanced_accuracy": {
+          "mean": 0.7083333333333334,
+          "ci_low": 0.7083333333333334,
+          "ci_high": 0.7083333333333334
+        },
+        "macro_f1": {
+          "mean": 0.7083333333333334,
+          "ci_low": 0.7083333333333334,
+          "ci_high": 0.7083333333333334
+        },
+        "pooled_confusion_matrix": [
+          [
+            17,
+            7
+          ],
+          [
+            7,
+            17
+          ]
+        ]
+      }
+    }
+  },
+  "output_hashes": {
+    "window_predictions.csv.gz": "226339529ad82892bb5f13b5230d5d59ab8360cfa60b288c0099389f56bb065f",
+    "outer_folds.csv": "616209617a52510130cab29b0d03abc1dd58f83b61f99180ffa448d7e57a3ce0",
+    "inner_cv_results.csv": "35157045ac9e9a8460956d7ea8b5613dfac88e706d56a77ae882c9cb39dc4821",
+    "cycle_predictions.csv": "4e934b3a0a7d28e85a0c4bf666a6c2c170794f1700fdd3f983b334625ed1cb16",
+    "file_predictions.csv": "46ae44ec30b685a0e9590073058aa1460d4bb96ecf9b9247f66a5c74910ffe6c",
+    "participant_metrics.csv": "46b897fd0dd9705918232246fcc0ae1ef9bb0865a9b9d248ee33d4bc23a19810"
+  }
+}

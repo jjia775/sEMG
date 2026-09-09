@@ -14,6 +14,7 @@ from src.semg_pipeline.cnn_data import (
     apply_window_joint_rms_normalization,
     choose_validation_participants,
     fit_channel_normalization,
+    load_shape_phase_window_index,
     load_shape_window_index,
     participant_inner_folds,
     participant_loso,
@@ -24,6 +25,28 @@ from src.semg_pipeline.run_shape_within_participant_hand_cv import _balanced_sha
 
 
 class CNNDataTests(unittest.TestCase):
+    def test_phase_index_builds_expected_bounds(self) -> None:
+        header = (
+            "segment_id,file_id,relative_path,participant_id,hand,shape,size_mm,grip,cycle_index,"
+            "segmentation_status,detected_onset_s,nominal_onset_s,stable_start_sample,stable_end_sample\n"
+        )
+        row = "s1,f1,data.hdf5,P00,L,cuboid,30,SPH,1,pass,5.0,5.0,6600,11400\n"
+        with tempfile.TemporaryDirectory() as directory:
+            segments = Path(directory) / "segments.csv"
+            segments.write_text(header + row, encoding="utf-8")
+            expected = {
+                "onset": (5880, 6480),
+                "transition": (6000, 7200),
+                "early_hold": (6600, 7200),
+                "late_hold": (10800, 11400),
+            }
+            for phase, bounds in expected.items():
+                record = load_shape_phase_window_index(
+                    segments, 1200.0, phase, "SPH", ("cuboid",), {"pass"}
+                )[0]
+                self.assertEqual((record.start_sample, record.end_sample), bounds)
+                self.assertEqual((record.reference_start_sample, record.reference_end_sample), (4200, 5400))
+
     def test_participant_hand_folds_cover_files_and_retain_shapes(self) -> None:
         shapes = np.repeat(np.arange(3), 6)
         sizes = np.tile(np.arange(6), 3)
