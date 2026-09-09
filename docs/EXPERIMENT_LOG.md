@@ -341,3 +341,7 @@
 - 稳定段通道协方差矩阵对数与动态特征组合的RBF-SVM在P00为63.89% Accuracy/64.42% Macro-F1，但P17只有50.00%，暂不作为稳定结论。
 - CNN＋动态Logistic固定1:1融合在P17升至61.11% Accuracy/57.73% Macro-F1，在P00仅Macro-F1轻微改善。
 - 结论：当前有效信息主要来自显式的抓握建立过程和肌肉协同关系；更长训练、简单静息缩放和当前小样本对比学习不是主要突破口。报告：`docs/reports/phase_34_existing_data_shape_feature_optimization.md`。
+
+## 2026-09-09：DB2 与 shape 的分类难度诊断
+
+完成 DB2 E2 的 40 人×23 动作×6 重复特征提取，统一 1200 Hz / 500 ms；以固定 LDA 与 ExtraTrees 测量动作、身份与本项目 shape/session 的可分性。DB2 完整重复级同人奇偶测试 BA 为 88.66%/85.92%，跨人 29.00%/25.05%；未见动作上的身份识别为 99.46%/97.07%。本项目三 session 的 shape BA 为 40.74%/46.30%，session 识别 99.07%/96.30%。DB2 跨人/动作距离比为 1.427，我们跨 session/shape 为 1.398；DB2 同次采集内前后重复/动作比为 0.502。类别数控制详见 artifacts/analysis/db2_task_difficulty/report.md。DB2 不提供对应的同人多日期 session 标签，身份结果不能当作真实跨 session 结论。

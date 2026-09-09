@@ -1,0 +1,35 @@
+{
+  "db2_12ch": {
+    "nuisance_distance_median": 20.54962832395378,
+    "class_distance_median": 14.397409732237879,
+    "distance_ratio": 1.4273142673671497,
+    "main_effect_variance_fractions": {
+      "subject": 0.5805218918522532,
+      "gesture": 0.08462839650550247
+    },
+    "residual_fraction": 0.3348497116422443
+  },
+  "db2_first4": {
+    "nuisance_distance_median": 8.481329602107927,
+    "class_distance_median": 6.209807976205472,
+    "distance_ratio": 1.3657957918515988,
+    "main_effect_variance_fractions": {
+      "subject": 0.48573250606524965,
+      "gesture": 0.12297236622470913
+    },
+    "residual_fraction": 0.39129512771004127
+  },
+  "ours_sessions": {
+    "nuisance_distance_median": 8.457281949614362,
+    "class_distance_median": 6.047750625217503,
+    "distance_ratio": 1.398417771121342,
+    "main_effect_variance_fractions": {
+      "subject": 0.192249293171284,
+      "shape": 0.10231678104403683,
+      "hand": 0.1642190838473431,
+      "size_mm": 0.04075663721211062
+    },
+    "residual_fraction": 0.5004582047252255
+  },
+  "db2_early_late_ratio_median": 0.50159559701683
+}

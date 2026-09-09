@@ -1,0 +1,13 @@
+{
+  "rows": 5520,
+  "expected_rows": 5520,
+  "subjects": 40,
+  "gestures": 23,
+  "repetitions": 6,
+  "excluded": [],
+  "full_features": 336,
+  "four_features": 80,
+  "sampling_rate_hz": 1200,
+  "window_ms": 500,
+  "amplitude_unit": "native DB2 numerical units; legacy feature suffix _uv does not assert calibrated microvolts"
+}

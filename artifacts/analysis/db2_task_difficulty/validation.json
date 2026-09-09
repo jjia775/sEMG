@@ -1,0 +1,11 @@
+{
+  "feature_rows": 5520,
+  "complete_subject_gesture_cells": 920,
+  "metrics_recomputed_from_predictions": 27,
+  "python": "3.13.11",
+  "numpy": "2.3.5",
+  "pandas": "2.3.3",
+  "scipy": "1.17.1",
+  "scikit_learn": "1.8.0",
+  "status": "passed"
+}

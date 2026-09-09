@@ -1,0 +1,759 @@
+dataset,task,model,subject,mean,count
+DB2 12ch,gesture_cross_subject,ExtraTrees,S01,0.17391304347826086,23
+DB2 12ch,gesture_cross_subject,ExtraTrees,S02,0.08695652173913043,23
+DB2 12ch,gesture_cross_subject,ExtraTrees,S03,0.34782608695652173,23
+DB2 12ch,gesture_cross_subject,ExtraTrees,S04,0.2608695652173913,23
+DB2 12ch,gesture_cross_subject,ExtraTrees,S05,0.2608695652173913,23
+DB2 12ch,gesture_cross_subject,ExtraTrees,S06,0.34782608695652173,23
+DB2 12ch,gesture_cross_subject,ExtraTrees,S07,0.13043478260869565,23
+DB2 12ch,gesture_cross_subject,ExtraTrees,S08,0.21739130434782608,23
+DB2 12ch,gesture_cross_subject,ExtraTrees,S09,0.391304347826087,23
+DB2 12ch,gesture_cross_subject,ExtraTrees,S10,0.21739130434782608,23
+DB2 12ch,gesture_cross_subject,ExtraTrees,S11,0.30434782608695654,23
+DB2 12ch,gesture_cross_subject,ExtraTrees,S12,0.17391304347826086,23
+DB2 12ch,gesture_cross_subject,ExtraTrees,S13,0.30434782608695654,23
+DB2 12ch,gesture_cross_subject,ExtraTrees,S14,0.21739130434782608,23
+DB2 12ch,gesture_cross_subject,ExtraTrees,S15,0.2608695652173913,23
+DB2 12ch,gesture_cross_subject,ExtraTrees,S16,0.21739130434782608,23
+DB2 12ch,gesture_cross_subject,ExtraTrees,S17,0.21739130434782608,23
+DB2 12ch,gesture_cross_subject,ExtraTrees,S18,0.30434782608695654,23
+DB2 12ch,gesture_cross_subject,ExtraTrees,S19,0.34782608695652173,23
+DB2 12ch,gesture_cross_subject,ExtraTrees,S20,0.13043478260869565,23
+DB2 12ch,gesture_cross_subject,ExtraTrees,S21,0.30434782608695654,23
+DB2 12ch,gesture_cross_subject,ExtraTrees,S22,0.391304347826087,23
+DB2 12ch,gesture_cross_subject,ExtraTrees,S23,0.08695652173913043,23
+DB2 12ch,gesture_cross_subject,ExtraTrees,S24,0.30434782608695654,23
+DB2 12ch,gesture_cross_subject,ExtraTrees,S25,0.21739130434782608,23
+DB2 12ch,gesture_cross_subject,ExtraTrees,S26,0.17391304347826086,23
+DB2 12ch,gesture_cross_subject,ExtraTrees,S27,0.391304347826087,23
+DB2 12ch,gesture_cross_subject,ExtraTrees,S28,0.08695652173913043,23
+DB2 12ch,gesture_cross_subject,ExtraTrees,S29,0.2608695652173913,23
+DB2 12ch,gesture_cross_subject,ExtraTrees,S30,0.4782608695652174,23
+DB2 12ch,gesture_cross_subject,ExtraTrees,S31,0.21739130434782608,23
+DB2 12ch,gesture_cross_subject,ExtraTrees,S32,0.21739130434782608,23
+DB2 12ch,gesture_cross_subject,ExtraTrees,S33,0.17391304347826086,23
+DB2 12ch,gesture_cross_subject,ExtraTrees,S34,0.391304347826087,23
+DB2 12ch,gesture_cross_subject,ExtraTrees,S35,0.17391304347826086,23
+DB2 12ch,gesture_cross_subject,ExtraTrees,S36,0.30434782608695654,23
+DB2 12ch,gesture_cross_subject,ExtraTrees,S37,0.30434782608695654,23
+DB2 12ch,gesture_cross_subject,ExtraTrees,S38,0.21739130434782608,23
+DB2 12ch,gesture_cross_subject,ExtraTrees,S39,0.30434782608695654,23
+DB2 12ch,gesture_cross_subject,ExtraTrees,S40,0.17391304347826086,23
+DB2 12ch,gesture_cross_subject,LDA,S01,0.2608695652173913,23
+DB2 12ch,gesture_cross_subject,LDA,S02,0.34782608695652173,23
+DB2 12ch,gesture_cross_subject,LDA,S03,0.2608695652173913,23
+DB2 12ch,gesture_cross_subject,LDA,S04,0.21739130434782608,23
+DB2 12ch,gesture_cross_subject,LDA,S05,0.30434782608695654,23
+DB2 12ch,gesture_cross_subject,LDA,S06,0.43478260869565216,23
+DB2 12ch,gesture_cross_subject,LDA,S07,0.043478260869565216,23
+DB2 12ch,gesture_cross_subject,LDA,S08,0.30434782608695654,23
+DB2 12ch,gesture_cross_subject,LDA,S09,0.4782608695652174,23
+DB2 12ch,gesture_cross_subject,LDA,S10,0.21739130434782608,23
+DB2 12ch,gesture_cross_subject,LDA,S11,0.34782608695652173,23
+DB2 12ch,gesture_cross_subject,LDA,S12,0.17391304347826086,23
+DB2 12ch,gesture_cross_subject,LDA,S13,0.21739130434782608,23
+DB2 12ch,gesture_cross_subject,LDA,S14,0.2608695652173913,23
+DB2 12ch,gesture_cross_subject,LDA,S15,0.34782608695652173,23
+DB2 12ch,gesture_cross_subject,LDA,S16,0.043478260869565216,23
+DB2 12ch,gesture_cross_subject,LDA,S17,0.2608695652173913,23
+DB2 12ch,gesture_cross_subject,LDA,S18,0.30434782608695654,23
+DB2 12ch,gesture_cross_subject,LDA,S19,0.30434782608695654,23
+DB2 12ch,gesture_cross_subject,LDA,S20,0.08695652173913043,23
+DB2 12ch,gesture_cross_subject,LDA,S21,0.21739130434782608,23
+DB2 12ch,gesture_cross_subject,LDA,S22,0.4782608695652174,23
+DB2 12ch,gesture_cross_subject,LDA,S23,0.043478260869565216,23
+DB2 12ch,gesture_cross_subject,LDA,S24,0.21739130434782608,23
+DB2 12ch,gesture_cross_subject,LDA,S25,0.6086956521739131,23
+DB2 12ch,gesture_cross_subject,LDA,S26,0.34782608695652173,23
+DB2 12ch,gesture_cross_subject,LDA,S27,0.6086956521739131,23
+DB2 12ch,gesture_cross_subject,LDA,S28,0.2608695652173913,23
+DB2 12ch,gesture_cross_subject,LDA,S29,0.34782608695652173,23
+DB2 12ch,gesture_cross_subject,LDA,S30,0.391304347826087,23
+DB2 12ch,gesture_cross_subject,LDA,S31,0.2608695652173913,23
+DB2 12ch,gesture_cross_subject,LDA,S32,0.21739130434782608,23
+DB2 12ch,gesture_cross_subject,LDA,S33,0.43478260869565216,23
+DB2 12ch,gesture_cross_subject,LDA,S34,0.391304347826087,23
+DB2 12ch,gesture_cross_subject,LDA,S35,0.34782608695652173,23
+DB2 12ch,gesture_cross_subject,LDA,S36,0.391304347826087,23
+DB2 12ch,gesture_cross_subject,LDA,S37,0.21739130434782608,23
+DB2 12ch,gesture_cross_subject,LDA,S38,0.30434782608695654,23
+DB2 12ch,gesture_cross_subject,LDA,S39,0.5652173913043478,23
+DB2 12ch,gesture_cross_subject,LDA,S40,0.30434782608695654,23
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S01,0.9130434782608695,138
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S02,0.8260869565217391,138
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S03,0.8260869565217391,138
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S04,0.7608695652173914,138
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S05,0.8623188405797102,138
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S06,0.927536231884058,138
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S07,0.927536231884058,138
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S08,0.9130434782608695,138
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S09,0.8840579710144928,138
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S10,0.8840579710144928,138
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S11,0.8333333333333334,138
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S12,0.7028985507246377,138
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S13,0.9565217391304348,138
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S14,0.8695652173913043,138
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S15,0.8840579710144928,138
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S16,0.7971014492753623,138
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S17,0.8333333333333334,138
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S18,0.8260869565217391,138
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S19,0.9057971014492754,138
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S20,0.9130434782608695,138
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S21,0.8623188405797102,138
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S22,0.8260869565217391,138
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S23,0.8840579710144928,138
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S24,0.7463768115942029,138
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S25,0.8043478260869565,138
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S26,0.8913043478260869,138
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S27,0.8405797101449275,138
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S28,0.8260869565217391,138
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S29,0.8623188405797102,138
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S30,0.9420289855072463,138
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S31,0.8333333333333334,138
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S32,0.9347826086956522,138
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S33,0.8985507246376812,138
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S34,0.8695652173913043,138
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S35,0.8260869565217391,138
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S36,0.7753623188405797,138
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S37,0.8695652173913043,138
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S38,0.8478260869565217,138
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S39,0.8985507246376812,138
+DB2 12ch,gesture_within_subject_alternating,ExtraTrees,S40,0.8840579710144928,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S01,0.9347826086956522,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S02,0.8695652173913043,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S03,0.8478260869565217,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S04,0.8623188405797102,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S05,0.9130434782608695,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S06,0.9565217391304348,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S07,0.9347826086956522,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S08,0.9130434782608695,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S09,0.927536231884058,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S10,0.8913043478260869,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S11,0.8985507246376812,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S12,0.7608695652173914,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S13,0.9710144927536232,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S14,0.8695652173913043,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S15,0.9057971014492754,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S16,0.7536231884057971,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S17,0.8768115942028986,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S18,0.855072463768116,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S19,0.8913043478260869,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S20,0.9057971014492754,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S21,0.9057971014492754,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S22,0.8768115942028986,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S23,0.9130434782608695,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S24,0.7971014492753623,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S25,0.8188405797101449,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S26,0.8840579710144928,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S27,0.8695652173913043,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S28,0.8405797101449275,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S29,0.8695652173913043,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S30,0.9420289855072463,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S31,0.8768115942028986,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S32,0.9130434782608695,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S33,0.9347826086956522,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S34,0.8913043478260869,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S35,0.9202898550724637,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S36,0.8478260869565217,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S37,0.8768115942028986,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S38,0.8913043478260869,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S39,0.9202898550724637,138
+DB2 12ch,gesture_within_subject_alternating,LDA,S40,0.9347826086956522,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S01,0.8333333333333334,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S02,0.717391304347826,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S03,0.7536231884057971,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S04,0.6811594202898551,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S05,0.8188405797101449,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S06,0.8405797101449275,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S07,0.8260869565217391,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S08,0.8405797101449275,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S09,0.8333333333333334,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S10,0.7898550724637681,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S11,0.717391304347826,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S12,0.5652173913043478,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S13,0.8985507246376812,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S14,0.8188405797101449,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S15,0.8115942028985508,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S16,0.644927536231884,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S17,0.8188405797101449,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S18,0.7028985507246377,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S19,0.8913043478260869,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S20,0.8623188405797102,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S21,0.7608695652173914,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S22,0.7101449275362319,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S23,0.8260869565217391,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S24,0.6304347826086957,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S25,0.7536231884057971,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S26,0.8333333333333334,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S27,0.8405797101449275,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S28,0.7971014492753623,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S29,0.782608695652174,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S30,0.8913043478260869,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S31,0.7101449275362319,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S32,0.7536231884057971,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S33,0.8188405797101449,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S34,0.7898550724637681,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S35,0.6811594202898551,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S36,0.6956521739130435,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S37,0.7681159420289855,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S38,0.6956521739130435,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S39,0.7753623188405797,138
+DB2 12ch,gesture_within_subject_early_late,ExtraTrees,S40,0.8840579710144928,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S01,0.8840579710144928,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S02,0.7246376811594203,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S03,0.7391304347826086,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S04,0.7246376811594203,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S05,0.8623188405797102,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S06,0.855072463768116,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S07,0.8695652173913043,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S08,0.8623188405797102,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S09,0.8768115942028986,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S10,0.7971014492753623,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S11,0.7753623188405797,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S12,0.5434782608695652,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S13,0.8840579710144928,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S14,0.8333333333333334,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S15,0.8188405797101449,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S16,0.6304347826086957,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S17,0.8333333333333334,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S18,0.7536231884057971,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S19,0.9130434782608695,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S20,0.8985507246376812,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S21,0.7608695652173914,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S22,0.7681159420289855,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S23,0.8768115942028986,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S24,0.6594202898550725,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S25,0.6956521739130435,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S26,0.8115942028985508,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S27,0.8260869565217391,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S28,0.782608695652174,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S29,0.8188405797101449,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S30,0.9130434782608695,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S31,0.6956521739130435,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S32,0.8188405797101449,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S33,0.8043478260869565,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S34,0.7536231884057971,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S35,0.7391304347826086,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S36,0.7028985507246377,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S37,0.7971014492753623,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S38,0.7536231884057971,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S39,0.8043478260869565,138
+DB2 12ch,gesture_within_subject_early_late,LDA,S40,0.855072463768116,138
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S01,0.9565217391304348,23
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S02,0.9565217391304348,23
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S03,1.0,23
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S04,1.0,23
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S05,1.0,23
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S06,1.0,23
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S07,1.0,23
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S08,1.0,23
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S09,0.8695652173913043,23
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S10,0.9565217391304348,23
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S11,0.9565217391304348,23
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S12,0.9565217391304348,23
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S13,1.0,23
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S14,0.9130434782608695,23
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S15,1.0,23
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S16,1.0,23
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S17,0.9130434782608695,23
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S18,0.9565217391304348,23
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S19,1.0,23
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S20,1.0,23
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S21,0.9565217391304348,23
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S22,1.0,23
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S23,1.0,23
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S24,0.9565217391304348,23
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S25,0.9130434782608695,23
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S26,0.9565217391304348,23
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S27,0.9565217391304348,23
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S28,0.9565217391304348,23
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S29,1.0,23
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S30,1.0,23
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S31,0.9565217391304348,23
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S32,0.9130434782608695,23
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S33,1.0,23
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S34,0.9565217391304348,23
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S35,0.9565217391304348,23
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S36,1.0,23
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S37,1.0,23
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S38,1.0,23
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S39,0.9565217391304348,23
+DB2 12ch,identity_unseen_gestures,ExtraTrees,S40,0.9565217391304348,23
+DB2 12ch,identity_unseen_gestures,LDA,S01,1.0,23
+DB2 12ch,identity_unseen_gestures,LDA,S02,1.0,23
+DB2 12ch,identity_unseen_gestures,LDA,S03,1.0,23
+DB2 12ch,identity_unseen_gestures,LDA,S04,1.0,23
+DB2 12ch,identity_unseen_gestures,LDA,S05,1.0,23
+DB2 12ch,identity_unseen_gestures,LDA,S06,1.0,23
+DB2 12ch,identity_unseen_gestures,LDA,S07,1.0,23
+DB2 12ch,identity_unseen_gestures,LDA,S08,1.0,23
+DB2 12ch,identity_unseen_gestures,LDA,S09,0.9565217391304348,23
+DB2 12ch,identity_unseen_gestures,LDA,S10,0.9565217391304348,23
+DB2 12ch,identity_unseen_gestures,LDA,S11,1.0,23
+DB2 12ch,identity_unseen_gestures,LDA,S12,1.0,23
+DB2 12ch,identity_unseen_gestures,LDA,S13,1.0,23
+DB2 12ch,identity_unseen_gestures,LDA,S14,0.9565217391304348,23
+DB2 12ch,identity_unseen_gestures,LDA,S15,1.0,23
+DB2 12ch,identity_unseen_gestures,LDA,S16,1.0,23
+DB2 12ch,identity_unseen_gestures,LDA,S17,0.9130434782608695,23
+DB2 12ch,identity_unseen_gestures,LDA,S18,1.0,23
+DB2 12ch,identity_unseen_gestures,LDA,S19,1.0,23
+DB2 12ch,identity_unseen_gestures,LDA,S20,1.0,23
+DB2 12ch,identity_unseen_gestures,LDA,S21,1.0,23
+DB2 12ch,identity_unseen_gestures,LDA,S22,1.0,23
+DB2 12ch,identity_unseen_gestures,LDA,S23,1.0,23
+DB2 12ch,identity_unseen_gestures,LDA,S24,1.0,23
+DB2 12ch,identity_unseen_gestures,LDA,S25,1.0,23
+DB2 12ch,identity_unseen_gestures,LDA,S26,1.0,23
+DB2 12ch,identity_unseen_gestures,LDA,S27,1.0,23
+DB2 12ch,identity_unseen_gestures,LDA,S28,1.0,23
+DB2 12ch,identity_unseen_gestures,LDA,S29,1.0,23
+DB2 12ch,identity_unseen_gestures,LDA,S30,1.0,23
+DB2 12ch,identity_unseen_gestures,LDA,S31,1.0,23
+DB2 12ch,identity_unseen_gestures,LDA,S32,1.0,23
+DB2 12ch,identity_unseen_gestures,LDA,S33,1.0,23
+DB2 12ch,identity_unseen_gestures,LDA,S34,1.0,23
+DB2 12ch,identity_unseen_gestures,LDA,S35,1.0,23
+DB2 12ch,identity_unseen_gestures,LDA,S36,1.0,23
+DB2 12ch,identity_unseen_gestures,LDA,S37,1.0,23
+DB2 12ch,identity_unseen_gestures,LDA,S38,1.0,23
+DB2 12ch,identity_unseen_gestures,LDA,S39,1.0,23
+DB2 12ch,identity_unseen_gestures,LDA,S40,1.0,23
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S01,0.2898550724637681,138
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S02,0.18840579710144928,138
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S03,0.2753623188405797,138
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S04,0.2246376811594203,138
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S05,0.21014492753623187,138
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S06,0.38405797101449274,138
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S07,0.11594202898550725,138
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S08,0.2391304347826087,138
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S09,0.34057971014492755,138
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S10,0.2536231884057971,138
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S11,0.2753623188405797,138
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S12,0.2246376811594203,138
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S13,0.3188405797101449,138
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S14,0.2608695652173913,138
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S15,0.2753623188405797,138
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S16,0.21739130434782608,138
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S17,0.16666666666666666,138
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S18,0.21014492753623187,138
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S19,0.2318840579710145,138
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S20,0.15942028985507245,138
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S21,0.3333333333333333,138
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S22,0.2826086956521739,138
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S23,0.06521739130434782,138
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S24,0.2608695652173913,138
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S25,0.2318840579710145,138
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S26,0.18840579710144928,138
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S27,0.34782608695652173,138
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S28,0.2028985507246377,138
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S29,0.32608695652173914,138
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S30,0.391304347826087,138
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S31,0.2391304347826087,138
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S32,0.1956521739130435,138
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S33,0.26811594202898553,138
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S34,0.37681159420289856,138
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S35,0.18840579710144928,138
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S36,0.30434782608695654,138
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S37,0.2753623188405797,138
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S38,0.21739130434782608,138
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S39,0.26811594202898553,138
+DB2 12ch repetitions,gesture_cross_subject,ExtraTrees,S40,0.1956521739130435,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S01,0.43478260869565216,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S02,0.3115942028985507,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S03,0.2971014492753623,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S04,0.2391304347826087,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S05,0.2971014492753623,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S06,0.43478260869565216,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S07,0.043478260869565216,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S08,0.2463768115942029,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S09,0.4420289855072464,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S10,0.1956521739130435,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S11,0.2753623188405797,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S12,0.15942028985507245,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S13,0.2391304347826087,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S14,0.3115942028985507,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S15,0.32608695652173914,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S16,0.014492753623188406,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S17,0.1956521739130435,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S18,0.3333333333333333,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S19,0.2971014492753623,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S20,0.09420289855072464,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S21,0.2826086956521739,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S22,0.3188405797101449,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S23,0.043478260869565216,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S24,0.2971014492753623,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S25,0.4057971014492754,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S26,0.2898550724637681,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S27,0.42028985507246375,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S28,0.34782608695652173,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S29,0.32608695652173914,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S30,0.4057971014492754,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S31,0.21739130434782608,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S32,0.2536231884057971,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S33,0.391304347826087,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S34,0.391304347826087,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S35,0.32608695652173914,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S36,0.32608695652173914,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S37,0.30434782608695654,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S38,0.3115942028985507,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S39,0.47101449275362317,138
+DB2 12ch repetitions,gesture_cross_subject,LDA,S40,0.2826086956521739,138
+DB2 first4,gesture_cross_subject,LDA,S01,0.2608695652173913,23
+DB2 first4,gesture_cross_subject,LDA,S02,0.13043478260869565,23
+DB2 first4,gesture_cross_subject,LDA,S03,0.17391304347826086,23
+DB2 first4,gesture_cross_subject,LDA,S04,0.2608695652173913,23
+DB2 first4,gesture_cross_subject,LDA,S05,0.2608695652173913,23
+DB2 first4,gesture_cross_subject,LDA,S06,0.21739130434782608,23
+DB2 first4,gesture_cross_subject,LDA,S07,0.08695652173913043,23
+DB2 first4,gesture_cross_subject,LDA,S08,0.17391304347826086,23
+DB2 first4,gesture_cross_subject,LDA,S09,0.4782608695652174,23
+DB2 first4,gesture_cross_subject,LDA,S10,0.34782608695652173,23
+DB2 first4,gesture_cross_subject,LDA,S11,0.13043478260869565,23
+DB2 first4,gesture_cross_subject,LDA,S12,0.2608695652173913,23
+DB2 first4,gesture_cross_subject,LDA,S13,0.2608695652173913,23
+DB2 first4,gesture_cross_subject,LDA,S14,0.21739130434782608,23
+DB2 first4,gesture_cross_subject,LDA,S15,0.2608695652173913,23
+DB2 first4,gesture_cross_subject,LDA,S16,0.043478260869565216,23
+DB2 first4,gesture_cross_subject,LDA,S17,0.17391304347826086,23
+DB2 first4,gesture_cross_subject,LDA,S18,0.43478260869565216,23
+DB2 first4,gesture_cross_subject,LDA,S19,0.13043478260869565,23
+DB2 first4,gesture_cross_subject,LDA,S20,0.08695652173913043,23
+DB2 first4,gesture_cross_subject,LDA,S21,0.17391304347826086,23
+DB2 first4,gesture_cross_subject,LDA,S22,0.17391304347826086,23
+DB2 first4,gesture_cross_subject,LDA,S23,0.17391304347826086,23
+DB2 first4,gesture_cross_subject,LDA,S24,0.13043478260869565,23
+DB2 first4,gesture_cross_subject,LDA,S25,0.391304347826087,23
+DB2 first4,gesture_cross_subject,LDA,S26,0.13043478260869565,23
+DB2 first4,gesture_cross_subject,LDA,S27,0.34782608695652173,23
+DB2 first4,gesture_cross_subject,LDA,S28,0.17391304347826086,23
+DB2 first4,gesture_cross_subject,LDA,S29,0.17391304347826086,23
+DB2 first4,gesture_cross_subject,LDA,S30,0.30434782608695654,23
+DB2 first4,gesture_cross_subject,LDA,S31,0.08695652173913043,23
+DB2 first4,gesture_cross_subject,LDA,S32,0.17391304347826086,23
+DB2 first4,gesture_cross_subject,LDA,S33,0.391304347826087,23
+DB2 first4,gesture_cross_subject,LDA,S34,0.17391304347826086,23
+DB2 first4,gesture_cross_subject,LDA,S35,0.30434782608695654,23
+DB2 first4,gesture_cross_subject,LDA,S36,0.21739130434782608,23
+DB2 first4,gesture_cross_subject,LDA,S37,0.08695652173913043,23
+DB2 first4,gesture_cross_subject,LDA,S38,0.2608695652173913,23
+DB2 first4,gesture_cross_subject,LDA,S39,0.21739130434782608,23
+DB2 first4,gesture_cross_subject,LDA,S40,0.17391304347826086,23
+DB2 first4,gesture_within_subject_alternating,LDA,S01,0.7898550724637681,138
+DB2 first4,gesture_within_subject_alternating,LDA,S02,0.7391304347826086,138
+DB2 first4,gesture_within_subject_alternating,LDA,S03,0.6159420289855072,138
+DB2 first4,gesture_within_subject_alternating,LDA,S04,0.5217391304347826,138
+DB2 first4,gesture_within_subject_alternating,LDA,S05,0.8115942028985508,138
+DB2 first4,gesture_within_subject_alternating,LDA,S06,0.782608695652174,138
+DB2 first4,gesture_within_subject_alternating,LDA,S07,0.7391304347826086,138
+DB2 first4,gesture_within_subject_alternating,LDA,S08,0.7898550724637681,138
+DB2 first4,gesture_within_subject_alternating,LDA,S09,0.7101449275362319,138
+DB2 first4,gesture_within_subject_alternating,LDA,S10,0.4927536231884058,138
+DB2 first4,gesture_within_subject_alternating,LDA,S11,0.7681159420289855,138
+DB2 first4,gesture_within_subject_alternating,LDA,S12,0.4927536231884058,138
+DB2 first4,gesture_within_subject_alternating,LDA,S13,0.8478260869565217,138
+DB2 first4,gesture_within_subject_alternating,LDA,S14,0.6376811594202898,138
+DB2 first4,gesture_within_subject_alternating,LDA,S15,0.8115942028985508,138
+DB2 first4,gesture_within_subject_alternating,LDA,S16,0.4855072463768116,138
+DB2 first4,gesture_within_subject_alternating,LDA,S17,0.6811594202898551,138
+DB2 first4,gesture_within_subject_alternating,LDA,S18,0.6521739130434783,138
+DB2 first4,gesture_within_subject_alternating,LDA,S19,0.7028985507246377,138
+DB2 first4,gesture_within_subject_alternating,LDA,S20,0.7681159420289855,138
+DB2 first4,gesture_within_subject_alternating,LDA,S21,0.717391304347826,138
+DB2 first4,gesture_within_subject_alternating,LDA,S22,0.7028985507246377,138
+DB2 first4,gesture_within_subject_alternating,LDA,S23,0.8188405797101449,138
+DB2 first4,gesture_within_subject_alternating,LDA,S24,0.6231884057971014,138
+DB2 first4,gesture_within_subject_alternating,LDA,S25,0.6376811594202898,138
+DB2 first4,gesture_within_subject_alternating,LDA,S26,0.6956521739130435,138
+DB2 first4,gesture_within_subject_alternating,LDA,S27,0.6086956521739131,138
+DB2 first4,gesture_within_subject_alternating,LDA,S28,0.7101449275362319,138
+DB2 first4,gesture_within_subject_alternating,LDA,S29,0.7318840579710145,138
+DB2 first4,gesture_within_subject_alternating,LDA,S30,0.7971014492753623,138
+DB2 first4,gesture_within_subject_alternating,LDA,S31,0.6376811594202898,138
+DB2 first4,gesture_within_subject_alternating,LDA,S32,0.6521739130434783,138
+DB2 first4,gesture_within_subject_alternating,LDA,S33,0.7971014492753623,138
+DB2 first4,gesture_within_subject_alternating,LDA,S34,0.7318840579710145,138
+DB2 first4,gesture_within_subject_alternating,LDA,S35,0.6956521739130435,138
+DB2 first4,gesture_within_subject_alternating,LDA,S36,0.6521739130434783,138
+DB2 first4,gesture_within_subject_alternating,LDA,S37,0.6811594202898551,138
+DB2 first4,gesture_within_subject_alternating,LDA,S38,0.6594202898550725,138
+DB2 first4,gesture_within_subject_alternating,LDA,S39,0.6739130434782609,138
+DB2 first4,gesture_within_subject_alternating,LDA,S40,0.7246376811594203,138
+DB2 first4,gesture_within_subject_early_late,LDA,S01,0.7536231884057971,138
+DB2 first4,gesture_within_subject_early_late,LDA,S02,0.6521739130434783,138
+DB2 first4,gesture_within_subject_early_late,LDA,S03,0.463768115942029,138
+DB2 first4,gesture_within_subject_early_late,LDA,S04,0.427536231884058,138
+DB2 first4,gesture_within_subject_early_late,LDA,S05,0.7101449275362319,138
+DB2 first4,gesture_within_subject_early_late,LDA,S06,0.6594202898550725,138
+DB2 first4,gesture_within_subject_early_late,LDA,S07,0.6811594202898551,138
+DB2 first4,gesture_within_subject_early_late,LDA,S08,0.6884057971014492,138
+DB2 first4,gesture_within_subject_early_late,LDA,S09,0.6739130434782609,138
+DB2 first4,gesture_within_subject_early_late,LDA,S10,0.42028985507246375,138
+DB2 first4,gesture_within_subject_early_late,LDA,S11,0.6811594202898551,138
+DB2 first4,gesture_within_subject_early_late,LDA,S12,0.3695652173913043,138
+DB2 first4,gesture_within_subject_early_late,LDA,S13,0.7246376811594203,138
+DB2 first4,gesture_within_subject_early_late,LDA,S14,0.6231884057971014,138
+DB2 first4,gesture_within_subject_early_late,LDA,S15,0.7536231884057971,138
+DB2 first4,gesture_within_subject_early_late,LDA,S16,0.43478260869565216,138
+DB2 first4,gesture_within_subject_early_late,LDA,S17,0.6521739130434783,138
+DB2 first4,gesture_within_subject_early_late,LDA,S18,0.572463768115942,138
+DB2 first4,gesture_within_subject_early_late,LDA,S19,0.6594202898550725,138
+DB2 first4,gesture_within_subject_early_late,LDA,S20,0.6304347826086957,138
+DB2 first4,gesture_within_subject_early_late,LDA,S21,0.7028985507246377,138
+DB2 first4,gesture_within_subject_early_late,LDA,S22,0.6159420289855072,138
+DB2 first4,gesture_within_subject_early_late,LDA,S23,0.7898550724637681,138
+DB2 first4,gesture_within_subject_early_late,LDA,S24,0.5072463768115942,138
+DB2 first4,gesture_within_subject_early_late,LDA,S25,0.6231884057971014,138
+DB2 first4,gesture_within_subject_early_late,LDA,S26,0.6086956521739131,138
+DB2 first4,gesture_within_subject_early_late,LDA,S27,0.644927536231884,138
+DB2 first4,gesture_within_subject_early_late,LDA,S28,0.6884057971014492,138
+DB2 first4,gesture_within_subject_early_late,LDA,S29,0.6521739130434783,138
+DB2 first4,gesture_within_subject_early_late,LDA,S30,0.6811594202898551,138
+DB2 first4,gesture_within_subject_early_late,LDA,S31,0.5507246376811594,138
+DB2 first4,gesture_within_subject_early_late,LDA,S32,0.5434782608695652,138
+DB2 first4,gesture_within_subject_early_late,LDA,S33,0.7391304347826086,138
+DB2 first4,gesture_within_subject_early_late,LDA,S34,0.644927536231884,138
+DB2 first4,gesture_within_subject_early_late,LDA,S35,0.5797101449275363,138
+DB2 first4,gesture_within_subject_early_late,LDA,S36,0.5797101449275363,138
+DB2 first4,gesture_within_subject_early_late,LDA,S37,0.6231884057971014,138
+DB2 first4,gesture_within_subject_early_late,LDA,S38,0.4855072463768116,138
+DB2 first4,gesture_within_subject_early_late,LDA,S39,0.5217391304347826,138
+DB2 first4,gesture_within_subject_early_late,LDA,S40,0.6376811594202898,138
+DB2 first4,identity_unseen_gestures,LDA,S01,0.782608695652174,23
+DB2 first4,identity_unseen_gestures,LDA,S02,0.9565217391304348,23
+DB2 first4,identity_unseen_gestures,LDA,S03,0.8695652173913043,23
+DB2 first4,identity_unseen_gestures,LDA,S04,1.0,23
+DB2 first4,identity_unseen_gestures,LDA,S05,0.5652173913043478,23
+DB2 first4,identity_unseen_gestures,LDA,S06,0.9565217391304348,23
+DB2 first4,identity_unseen_gestures,LDA,S07,0.9565217391304348,23
+DB2 first4,identity_unseen_gestures,LDA,S08,0.7391304347826086,23
+DB2 first4,identity_unseen_gestures,LDA,S09,0.6956521739130435,23
+DB2 first4,identity_unseen_gestures,LDA,S10,0.782608695652174,23
+DB2 first4,identity_unseen_gestures,LDA,S11,0.7391304347826086,23
+DB2 first4,identity_unseen_gestures,LDA,S12,0.8695652173913043,23
+DB2 first4,identity_unseen_gestures,LDA,S13,0.7391304347826086,23
+DB2 first4,identity_unseen_gestures,LDA,S14,0.9565217391304348,23
+DB2 first4,identity_unseen_gestures,LDA,S15,0.8260869565217391,23
+DB2 first4,identity_unseen_gestures,LDA,S16,0.8695652173913043,23
+DB2 first4,identity_unseen_gestures,LDA,S17,0.9130434782608695,23
+DB2 first4,identity_unseen_gestures,LDA,S18,0.8260869565217391,23
+DB2 first4,identity_unseen_gestures,LDA,S19,0.9130434782608695,23
+DB2 first4,identity_unseen_gestures,LDA,S20,1.0,23
+DB2 first4,identity_unseen_gestures,LDA,S21,0.9565217391304348,23
+DB2 first4,identity_unseen_gestures,LDA,S22,0.9130434782608695,23
+DB2 first4,identity_unseen_gestures,LDA,S23,0.8260869565217391,23
+DB2 first4,identity_unseen_gestures,LDA,S24,0.9130434782608695,23
+DB2 first4,identity_unseen_gestures,LDA,S25,0.782608695652174,23
+DB2 first4,identity_unseen_gestures,LDA,S26,0.9130434782608695,23
+DB2 first4,identity_unseen_gestures,LDA,S27,0.782608695652174,23
+DB2 first4,identity_unseen_gestures,LDA,S28,0.8260869565217391,23
+DB2 first4,identity_unseen_gestures,LDA,S29,0.8695652173913043,23
+DB2 first4,identity_unseen_gestures,LDA,S30,0.6086956521739131,23
+DB2 first4,identity_unseen_gestures,LDA,S31,0.8260869565217391,23
+DB2 first4,identity_unseen_gestures,LDA,S32,0.8695652173913043,23
+DB2 first4,identity_unseen_gestures,LDA,S33,0.5652173913043478,23
+DB2 first4,identity_unseen_gestures,LDA,S34,0.782608695652174,23
+DB2 first4,identity_unseen_gestures,LDA,S35,0.9565217391304348,23
+DB2 first4,identity_unseen_gestures,LDA,S36,0.782608695652174,23
+DB2 first4,identity_unseen_gestures,LDA,S37,0.9130434782608695,23
+DB2 first4,identity_unseen_gestures,LDA,S38,0.8260869565217391,23
+DB2 first4,identity_unseen_gestures,LDA,S39,0.782608695652174,23
+DB2 first4,identity_unseen_gestures,LDA,S40,0.782608695652174,23
+DB2 first4 repetitions,gesture_cross_subject,LDA,S01,0.30434782608695654,138
+DB2 first4 repetitions,gesture_cross_subject,LDA,S02,0.15217391304347827,138
+DB2 first4 repetitions,gesture_cross_subject,LDA,S03,0.14492753623188406,138
+DB2 first4 repetitions,gesture_cross_subject,LDA,S04,0.16666666666666666,138
+DB2 first4 repetitions,gesture_cross_subject,LDA,S05,0.2318840579710145,138
+DB2 first4 repetitions,gesture_cross_subject,LDA,S06,0.2608695652173913,138
+DB2 first4 repetitions,gesture_cross_subject,LDA,S07,0.11594202898550725,138
+DB2 first4 repetitions,gesture_cross_subject,LDA,S08,0.15217391304347827,138
+DB2 first4 repetitions,gesture_cross_subject,LDA,S09,0.30434782608695654,138
+DB2 first4 repetitions,gesture_cross_subject,LDA,S10,0.21014492753623187,138
+DB2 first4 repetitions,gesture_cross_subject,LDA,S11,0.16666666666666666,138
+DB2 first4 repetitions,gesture_cross_subject,LDA,S12,0.21014492753623187,138
+DB2 first4 repetitions,gesture_cross_subject,LDA,S13,0.2463768115942029,138
+DB2 first4 repetitions,gesture_cross_subject,LDA,S14,0.21014492753623187,138
+DB2 first4 repetitions,gesture_cross_subject,LDA,S15,0.2826086956521739,138
+DB2 first4 repetitions,gesture_cross_subject,LDA,S16,0.10144927536231885,138
+DB2 first4 repetitions,gesture_cross_subject,LDA,S17,0.16666666666666666,138
+DB2 first4 repetitions,gesture_cross_subject,LDA,S18,0.2826086956521739,138
+DB2 first4 repetitions,gesture_cross_subject,LDA,S19,0.14492753623188406,138
+DB2 first4 repetitions,gesture_cross_subject,LDA,S20,0.10869565217391304,138
+DB2 first4 repetitions,gesture_cross_subject,LDA,S21,0.15942028985507245,138
+DB2 first4 repetitions,gesture_cross_subject,LDA,S22,0.2028985507246377,138
+DB2 first4 repetitions,gesture_cross_subject,LDA,S23,0.16666666666666666,138
+DB2 first4 repetitions,gesture_cross_subject,LDA,S24,0.18840579710144928,138
+DB2 first4 repetitions,gesture_cross_subject,LDA,S25,0.2608695652173913,138
+DB2 first4 repetitions,gesture_cross_subject,LDA,S26,0.13768115942028986,138
+DB2 first4 repetitions,gesture_cross_subject,LDA,S27,0.2898550724637681,138
+DB2 first4 repetitions,gesture_cross_subject,LDA,S28,0.21739130434782608,138
+DB2 first4 repetitions,gesture_cross_subject,LDA,S29,0.2246376811594203,138
+DB2 first4 repetitions,gesture_cross_subject,LDA,S30,0.2898550724637681,138
+DB2 first4 repetitions,gesture_cross_subject,LDA,S31,0.12318840579710146,138
+DB2 first4 repetitions,gesture_cross_subject,LDA,S32,0.14492753623188406,138
+DB2 first4 repetitions,gesture_cross_subject,LDA,S33,0.3333333333333333,138
+DB2 first4 repetitions,gesture_cross_subject,LDA,S34,0.18840579710144928,138
+DB2 first4 repetitions,gesture_cross_subject,LDA,S35,0.2391304347826087,138
+DB2 first4 repetitions,gesture_cross_subject,LDA,S36,0.2246376811594203,138
+DB2 first4 repetitions,gesture_cross_subject,LDA,S37,0.043478260869565216,138
+DB2 first4 repetitions,gesture_cross_subject,LDA,S38,0.2536231884057971,138
+DB2 first4 repetitions,gesture_cross_subject,LDA,S39,0.2246376811594203,138
+DB2 first4 repetitions,gesture_cross_subject,LDA,S40,0.18115942028985507,138
+DB2 spectrum,gesture_cross_subject,LDA,S01,0.2608695652173913,23
+DB2 spectrum,gesture_cross_subject,LDA,S02,0.2608695652173913,23
+DB2 spectrum,gesture_cross_subject,LDA,S03,0.30434782608695654,23
+DB2 spectrum,gesture_cross_subject,LDA,S04,0.13043478260869565,23
+DB2 spectrum,gesture_cross_subject,LDA,S05,0.17391304347826086,23
+DB2 spectrum,gesture_cross_subject,LDA,S06,0.43478260869565216,23
+DB2 spectrum,gesture_cross_subject,LDA,S07,0.08695652173913043,23
+DB2 spectrum,gesture_cross_subject,LDA,S08,0.08695652173913043,23
+DB2 spectrum,gesture_cross_subject,LDA,S09,0.4782608695652174,23
+DB2 spectrum,gesture_cross_subject,LDA,S10,0.13043478260869565,23
+DB2 spectrum,gesture_cross_subject,LDA,S11,0.30434782608695654,23
+DB2 spectrum,gesture_cross_subject,LDA,S12,0.17391304347826086,23
+DB2 spectrum,gesture_cross_subject,LDA,S13,0.17391304347826086,23
+DB2 spectrum,gesture_cross_subject,LDA,S14,0.21739130434782608,23
+DB2 spectrum,gesture_cross_subject,LDA,S15,0.13043478260869565,23
+DB2 spectrum,gesture_cross_subject,LDA,S16,0.08695652173913043,23
+DB2 spectrum,gesture_cross_subject,LDA,S17,0.08695652173913043,23
+DB2 spectrum,gesture_cross_subject,LDA,S18,0.13043478260869565,23
+DB2 spectrum,gesture_cross_subject,LDA,S19,0.21739130434782608,23
+DB2 spectrum,gesture_cross_subject,LDA,S20,0.043478260869565216,23
+DB2 spectrum,gesture_cross_subject,LDA,S21,0.17391304347826086,23
+DB2 spectrum,gesture_cross_subject,LDA,S22,0.21739130434782608,23
+DB2 spectrum,gesture_cross_subject,LDA,S23,0.17391304347826086,23
+DB2 spectrum,gesture_cross_subject,LDA,S24,0.17391304347826086,23
+DB2 spectrum,gesture_cross_subject,LDA,S25,0.21739130434782608,23
+DB2 spectrum,gesture_cross_subject,LDA,S26,0.13043478260869565,23
+DB2 spectrum,gesture_cross_subject,LDA,S27,0.2608695652173913,23
+DB2 spectrum,gesture_cross_subject,LDA,S28,0.17391304347826086,23
+DB2 spectrum,gesture_cross_subject,LDA,S29,0.17391304347826086,23
+DB2 spectrum,gesture_cross_subject,LDA,S30,0.21739130434782608,23
+DB2 spectrum,gesture_cross_subject,LDA,S31,0.13043478260869565,23
+DB2 spectrum,gesture_cross_subject,LDA,S32,0.17391304347826086,23
+DB2 spectrum,gesture_cross_subject,LDA,S33,0.17391304347826086,23
+DB2 spectrum,gesture_cross_subject,LDA,S34,0.21739130434782608,23
+DB2 spectrum,gesture_cross_subject,LDA,S35,0.21739130434782608,23
+DB2 spectrum,gesture_cross_subject,LDA,S36,0.17391304347826086,23
+DB2 spectrum,gesture_cross_subject,LDA,S37,0.21739130434782608,23
+DB2 spectrum,gesture_cross_subject,LDA,S38,0.34782608695652173,23
+DB2 spectrum,gesture_cross_subject,LDA,S39,0.13043478260869565,23
+DB2 spectrum,gesture_cross_subject,LDA,S40,0.13043478260869565,23
+DB2 spectrum,identity_unseen_gestures,LDA,S01,1.0,23
+DB2 spectrum,identity_unseen_gestures,LDA,S02,0.9565217391304348,23
+DB2 spectrum,identity_unseen_gestures,LDA,S03,1.0,23
+DB2 spectrum,identity_unseen_gestures,LDA,S04,1.0,23
+DB2 spectrum,identity_unseen_gestures,LDA,S05,0.9565217391304348,23
+DB2 spectrum,identity_unseen_gestures,LDA,S06,1.0,23
+DB2 spectrum,identity_unseen_gestures,LDA,S07,0.9565217391304348,23
+DB2 spectrum,identity_unseen_gestures,LDA,S08,0.9130434782608695,23
+DB2 spectrum,identity_unseen_gestures,LDA,S09,0.8260869565217391,23
+DB2 spectrum,identity_unseen_gestures,LDA,S10,0.9565217391304348,23
+DB2 spectrum,identity_unseen_gestures,LDA,S11,0.8695652173913043,23
+DB2 spectrum,identity_unseen_gestures,LDA,S12,1.0,23
+DB2 spectrum,identity_unseen_gestures,LDA,S13,1.0,23
+DB2 spectrum,identity_unseen_gestures,LDA,S14,0.8695652173913043,23
+DB2 spectrum,identity_unseen_gestures,LDA,S15,1.0,23
+DB2 spectrum,identity_unseen_gestures,LDA,S16,1.0,23
+DB2 spectrum,identity_unseen_gestures,LDA,S17,0.8695652173913043,23
+DB2 spectrum,identity_unseen_gestures,LDA,S18,0.9130434782608695,23
+DB2 spectrum,identity_unseen_gestures,LDA,S19,0.9130434782608695,23
+DB2 spectrum,identity_unseen_gestures,LDA,S20,1.0,23
+DB2 spectrum,identity_unseen_gestures,LDA,S21,1.0,23
+DB2 spectrum,identity_unseen_gestures,LDA,S22,1.0,23
+DB2 spectrum,identity_unseen_gestures,LDA,S23,1.0,23
+DB2 spectrum,identity_unseen_gestures,LDA,S24,1.0,23
+DB2 spectrum,identity_unseen_gestures,LDA,S25,0.9565217391304348,23
+DB2 spectrum,identity_unseen_gestures,LDA,S26,0.9565217391304348,23
+DB2 spectrum,identity_unseen_gestures,LDA,S27,0.9130434782608695,23
+DB2 spectrum,identity_unseen_gestures,LDA,S28,0.9565217391304348,23
+DB2 spectrum,identity_unseen_gestures,LDA,S29,1.0,23
+DB2 spectrum,identity_unseen_gestures,LDA,S30,0.9565217391304348,23
+DB2 spectrum,identity_unseen_gestures,LDA,S31,0.9565217391304348,23
+DB2 spectrum,identity_unseen_gestures,LDA,S32,0.9565217391304348,23
+DB2 spectrum,identity_unseen_gestures,LDA,S33,0.9565217391304348,23
+DB2 spectrum,identity_unseen_gestures,LDA,S34,0.9565217391304348,23
+DB2 spectrum,identity_unseen_gestures,LDA,S35,0.9130434782608695,23
+DB2 spectrum,identity_unseen_gestures,LDA,S36,0.9130434782608695,23
+DB2 spectrum,identity_unseen_gestures,LDA,S37,1.0,23
+DB2 spectrum,identity_unseen_gestures,LDA,S38,1.0,23
+DB2 spectrum,identity_unseen_gestures,LDA,S39,0.9565217391304348,23
+DB2 spectrum,identity_unseen_gestures,LDA,S40,0.7391304347826086,23
+Ours 15 people,shape_cross_subject,ExtraTrees,P01,0.3888888888888889,36
+Ours 15 people,shape_cross_subject,ExtraTrees,P02,0.3055555555555556,36
+Ours 15 people,shape_cross_subject,ExtraTrees,P03,0.3548387096774194,31
+Ours 15 people,shape_cross_subject,ExtraTrees,P04,0.3055555555555556,36
+Ours 15 people,shape_cross_subject,ExtraTrees,P05,0.34285714285714286,35
+Ours 15 people,shape_cross_subject,ExtraTrees,P06,0.3611111111111111,36
+Ours 15 people,shape_cross_subject,ExtraTrees,P07,0.5555555555555556,36
+Ours 15 people,shape_cross_subject,ExtraTrees,P08,0.4166666666666667,36
+Ours 15 people,shape_cross_subject,ExtraTrees,P09,0.5,36
+Ours 15 people,shape_cross_subject,ExtraTrees,P10,0.4166666666666667,36
+Ours 15 people,shape_cross_subject,ExtraTrees,P11,0.3611111111111111,36
+Ours 15 people,shape_cross_subject,ExtraTrees,P12,0.3611111111111111,36
+Ours 15 people,shape_cross_subject,ExtraTrees,P13,0.4166666666666667,36
+Ours 15 people,shape_cross_subject,ExtraTrees,P14,0.3888888888888889,36
+Ours 15 people,shape_cross_subject,ExtraTrees,P15,0.5277777777777778,36
+Ours 15 people,shape_cross_subject,LDA,P01,0.3055555555555556,36
+Ours 15 people,shape_cross_subject,LDA,P02,0.4722222222222222,36
+Ours 15 people,shape_cross_subject,LDA,P03,0.3548387096774194,31
+Ours 15 people,shape_cross_subject,LDA,P04,0.3333333333333333,36
+Ours 15 people,shape_cross_subject,LDA,P05,0.2857142857142857,35
+Ours 15 people,shape_cross_subject,LDA,P06,0.3888888888888889,36
+Ours 15 people,shape_cross_subject,LDA,P07,0.3333333333333333,36
+Ours 15 people,shape_cross_subject,LDA,P08,0.3611111111111111,36
+Ours 15 people,shape_cross_subject,LDA,P09,0.4722222222222222,36
+Ours 15 people,shape_cross_subject,LDA,P10,0.4166666666666667,36
+Ours 15 people,shape_cross_subject,LDA,P11,0.3888888888888889,36
+Ours 15 people,shape_cross_subject,LDA,P12,0.4444444444444444,36
+Ours 15 people,shape_cross_subject,LDA,P13,0.3888888888888889,36
+Ours 15 people,shape_cross_subject,LDA,P14,0.3611111111111111,36
+Ours 15 people,shape_cross_subject,LDA,P15,0.5277777777777778,36
+Ours 15 people,shape_within_person_same_files,ExtraTrees,P01,0.8722222222222222,180
+Ours 15 people,shape_within_person_same_files,ExtraTrees,P02,0.9111111111111111,180
+Ours 15 people,shape_within_person_same_files,ExtraTrees,P03,0.832258064516129,155
+Ours 15 people,shape_within_person_same_files,ExtraTrees,P04,0.9,180
+Ours 15 people,shape_within_person_same_files,ExtraTrees,P05,0.92,175
+Ours 15 people,shape_within_person_same_files,ExtraTrees,P06,0.8444444444444444,180
+Ours 15 people,shape_within_person_same_files,ExtraTrees,P07,0.8944444444444445,180
+Ours 15 people,shape_within_person_same_files,ExtraTrees,P08,0.8944444444444445,180
+Ours 15 people,shape_within_person_same_files,ExtraTrees,P09,0.7555555555555555,180
+Ours 15 people,shape_within_person_same_files,ExtraTrees,P10,0.8333333333333334,180
+Ours 15 people,shape_within_person_same_files,ExtraTrees,P11,0.8222222222222222,180
+Ours 15 people,shape_within_person_same_files,ExtraTrees,P12,0.7333333333333333,180
+Ours 15 people,shape_within_person_same_files,ExtraTrees,P13,0.8666666666666667,180
+Ours 15 people,shape_within_person_same_files,ExtraTrees,P14,0.8277777777777777,180
+Ours 15 people,shape_within_person_same_files,ExtraTrees,P15,0.9,180
+Ours 15 people,shape_within_person_same_files,LDA,P01,0.8222222222222222,180
+Ours 15 people,shape_within_person_same_files,LDA,P02,0.9166666666666666,180
+Ours 15 people,shape_within_person_same_files,LDA,P03,0.8258064516129032,155
+Ours 15 people,shape_within_person_same_files,LDA,P04,0.8611111111111112,180
+Ours 15 people,shape_within_person_same_files,LDA,P05,0.8971428571428571,175
+Ours 15 people,shape_within_person_same_files,LDA,P06,0.8388888888888889,180
+Ours 15 people,shape_within_person_same_files,LDA,P07,0.8111111111111111,180
+Ours 15 people,shape_within_person_same_files,LDA,P08,0.7777777777777778,180
+Ours 15 people,shape_within_person_same_files,LDA,P09,0.8333333333333334,180
+Ours 15 people,shape_within_person_same_files,LDA,P10,0.7944444444444444,180
+Ours 15 people,shape_within_person_same_files,LDA,P11,0.6888888888888889,180
+Ours 15 people,shape_within_person_same_files,LDA,P12,0.6833333333333333,180
+Ours 15 people,shape_within_person_same_files,LDA,P13,0.7222222222222222,180
+Ours 15 people,shape_within_person_same_files,LDA,P14,0.7777777777777778,180
+Ours 15 people,shape_within_person_same_files,LDA,P15,0.8555555555555555,180
+Ours 3 sessions,session_unseen_conditions,ExtraTrees,P00,0.9722222222222222,36
+Ours 3 sessions,session_unseen_conditions,ExtraTrees,P16,0.9444444444444444,36
+Ours 3 sessions,session_unseen_conditions,ExtraTrees,P17,0.9722222222222222,36
+Ours 3 sessions,session_unseen_conditions,LDA,P00,1.0,36
+Ours 3 sessions,session_unseen_conditions,LDA,P16,1.0,36
+Ours 3 sessions,session_unseen_conditions,LDA,P17,0.9722222222222222,36
+Ours 3 sessions,shape_cross_session,ExtraTrees,P00,0.3055555555555556,36
+Ours 3 sessions,shape_cross_session,ExtraTrees,P16,0.5277777777777778,36
+Ours 3 sessions,shape_cross_session,ExtraTrees,P17,0.5555555555555556,36
+Ours 3 sessions,shape_cross_session,LDA,P00,0.3611111111111111,36
+Ours 3 sessions,shape_cross_session,LDA,P16,0.3888888888888889,36
+Ours 3 sessions,shape_cross_session,LDA,P17,0.4722222222222222,36
+Ours spectrum,session_unseen_conditions,LDA,P00,0.9722222222222222,36
+Ours spectrum,session_unseen_conditions,LDA,P16,0.8888888888888888,36
+Ours spectrum,session_unseen_conditions,LDA,P17,1.0,36
+Ours spectrum,shape_cross_session,LDA,P00,0.3333333333333333,36
+Ours spectrum,shape_cross_session,LDA,P16,0.4166666666666667,36
+Ours spectrum,shape_cross_session,LDA,P17,0.4722222222222222,36

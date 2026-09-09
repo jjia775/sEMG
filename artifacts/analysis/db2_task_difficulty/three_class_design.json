@@ -1,0 +1,112 @@
+{
+  "seed": 20260909,
+  "db2_subjects": "S01-S15 (numeric order, not selected by performance)",
+  "local_condition": "SPH, right hand, 60 mm (complete 15x3 condition grid)",
+  "triples": [
+    [
+      23,
+      27,
+      31
+    ],
+    [
+      18,
+      23,
+      35
+    ],
+    [
+      19,
+      37,
+      40
+    ],
+    [
+      26,
+      35,
+      38
+    ],
+    [
+      18,
+      30,
+      36
+    ],
+    [
+      19,
+      20,
+      31
+    ],
+    [
+      28,
+      29,
+      32
+    ],
+    [
+      35,
+      36,
+      37
+    ],
+    [
+      18,
+      23,
+      33
+    ],
+    [
+      21,
+      23,
+      40
+    ],
+    [
+      22,
+      23,
+      30
+    ],
+    [
+      28,
+      35,
+      36
+    ],
+    [
+      24,
+      26,
+      33
+    ],
+    [
+      18,
+      19,
+      40
+    ],
+    [
+      27,
+      35,
+      38
+    ],
+    [
+      23,
+      28,
+      37
+    ],
+    [
+      18,
+      28,
+      31
+    ],
+    [
+      26,
+      28,
+      40
+    ],
+    [
+      20,
+      22,
+      31
+    ],
+    [
+      22,
+      23,
+      37
+    ]
+  ],
+  "folds": 5,
+  "train_subjects": 12,
+  "test_subjects": 3,
+  "models": "fixed LDA",
+  "note": "DB2 has no corresponding shape classes. This controls counts and feature dimension, not task semantics or anatomical electrode locations."
+}
